@@ -1,0 +1,100 @@
+{
+  "date": "2025-12-21",
+  "source_week": "weeks/2025-12-15.html#day-2025-12-21",
+  "source_markdown": "weeks/2025-12-15.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Phospholipid complex (phosphatidylcholine)",
+      "course_path": "courses/fc50526d-0aab-5aaf-b75d-5ef3ef269060.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Trace minerals",
+      "course_path": "courses/2fb76149-37f0-5a24-956b-13059199cebd.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/199b8aaa-d908-5b01-aa55-e428bb2ef2f2.html"
+    },
+    {
+      "label": "Brilliant blue FCF",
+      "course_path": "courses/3c27d046-9574-5087-89a9-3ad8d4e55366.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    },
+    {
+      "label": "Zinc",
+      "course_path": "courses/f45ec250-bbf0-50a1-b8a1-d4eeb86b1da5.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 03:20 · Brilliant blue FCF · administration · Uncertain: diary estimate 1 mg; later estimate 0.1 mg · December 21 diary guessed 1 mg. The later account of two sips guessed 0.1 mg per sip (S1-M65162); actual dose unknown. · day · reported_use · primary · intervention_events:PZ57-ADM-3922",
+      "source_ids": [
+        "intervention_events:PZ57-ADM-3922"
+      ],
+      "subject": "Brilliant blue FCF",
+      "action": "administration",
+      "clock_or_report_timestamp": "03:20"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 07:12 · Brilliant blue FCF · administration · another sip · 7.12 take another BB FCF sip · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-3929-d9f5ef53",
+      "source_ids": [
+        "intervention_events:PZ57-S2-3929-d9f5ef53"
+      ],
+      "subject": "Brilliant blue FCF",
+      "action": "administration",
+      "clock_or_report_timestamp": "07:12"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Brilliant blue FCF · trial · inferred diary day · reported_use · primary · intervention_events:S2-L03942-E1",
+      "source_ids": [
+        "intervention_events:S2-L03942-E1"
+      ],
+      "subject": "Brilliant blue FCF",
+      "action": "trial",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-12-21",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-12-21",
+    "score": 1.5,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.5
+    ]
+  }
+}

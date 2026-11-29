@@ -1,0 +1,61 @@
+{
+  "date": "2026-02-07",
+  "source_week": "weeks/2026-02-02.html#day-2026-02-07",
+  "source_markdown": "weeks/2026-02-02.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "D-larazotide",
+      "course_path": "courses/cc92f604-5b8f-509e-a2c3-c47e79dead5f.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Zinc",
+      "course_path": "courses/f45ec250-bbf0-50a1-b8a1-d4eeb86b1da5.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/199b8aaa-d908-5b01-aa55-e428bb2ef2f2.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Magtein · dose · tiny · inferred diary day · reported_use · primary · intervention_events:S2-L04890-E1",
+      "source_ids": [
+        "intervention_events:S2-L04890-E1"
+      ],
+      "subject": "Magtein",
+      "action": "dose",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-02-07",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": null
+}

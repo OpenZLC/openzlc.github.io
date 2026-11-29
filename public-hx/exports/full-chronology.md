@@ -1,6 +1,6 @@
 # Event chronology
 
-Revision 97 · Snapshot 2026-11-26
+Revision 99 · Snapshot 2026-11-26
 
 ## 2021-06 · Vaccination and surgery
 
@@ -846,7 +846,7 @@ Source: response:S1-F45022-1 · S1:45022-45022, S1:45686-45686, S1:45940-45940, 
 
 - [Intervention](../treatment-fde13be9-cd08-5faf-a2e5-7d9a86d7de63.html)
 
-## 2025-08-19 – 2025-09-04 · Liver and pancreatic enzyme normalization
+## 2025-08-19 – 2025-09-04 · Liver and pancreatic enzyme elevation on 19 August; normalized on 4 September
 
 Milestone
 

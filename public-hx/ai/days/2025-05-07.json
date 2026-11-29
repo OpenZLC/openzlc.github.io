@@ -1,0 +1,118 @@
+{
+  "date": "2025-05-07",
+  "source_week": "weeks/2025-05-05.html#day-2025-05-07",
+  "source_markdown": "weeks/2025-05-05.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Bromelain",
+      "course_path": "courses/87cc12f7-6958-5620-a4de-f0a4ff1ad395.html"
+    },
+    {
+      "label": "Burdock root",
+      "course_path": "courses/3921aa27-043d-5a8a-831f-11b7692294b9.html"
+    },
+    {
+      "label": "Citrulline",
+      "course_path": "courses/691ea554-c42b-5dfc-878d-c3038b3032cc.html"
+    },
+    {
+      "label": "Clay minerals",
+      "course_path": "courses/5b736977-ac50-5b88-98aa-4ee352c32801.html"
+    },
+    {
+      "label": "CranRich",
+      "course_path": "courses/04457c8b-3d82-5318-afe6-8aeaa048a88c.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Molybdenum",
+      "course_path": "courses/3359045c-a537-5893-9a4e-64df4910c4a3.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/c78530b3-df04-52f9-8b44-5041c9a09bc2.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/7c95e212-d8b3-50db-a88a-f99fb8269bb4.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · NAD+ solution · dose_decrease · 4 mL · consecutive_sequence_aligned_to_dated_posts · reported_change · primary · intervention_events:S1-C37526-1",
+      "source_ids": [
+        "intervention_events:S1-C37526-1"
+      ],
+      "subject": "NAD+ solution",
+      "action": "dose_decrease",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Regimen aggregate",
+      "account": "Regimen aggregate · NC vitamins and antioxidants · restart · consecutive_sequence_aligned_to_dated_posts · reported_use · primary · intervention_events:S1-C37526-2",
+      "source_ids": [
+        "intervention_events:S1-C37526-2"
+      ],
+      "subject": "NC vitamins and antioxidants",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-05-07",
+    "basis": "daily_total",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-05-07",
+    "score": 1.5,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      1.5
+    ]
+  }
+}

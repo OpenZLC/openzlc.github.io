@@ -1,0 +1,67 @@
+{
+  "date": "2025-01-08",
+  "source_week": "weeks/2025-01-06.html#day-2025-01-08",
+  "source_markdown": "weeks/2025-01-06.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Arterosil",
+      "course_path": "courses/8c636a83-7482-53d6-826d-2e6a3c964b69.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/96d6cecd-250d-5066-87ec-221140b39aee.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/8966c892-354d-5983-94aa-30f80d74f64a.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "L-ornithine",
+      "course_path": "courses/41557d2d-c52f-5211-9795-33d352c0d841.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Arterosil · start · day · reported_use · primary · intervention_events:S3:T:618:1",
+      "source_ids": [
+        "intervention_events:S3:T:618:1"
+      ],
+      "subject": "Arterosil",
+      "action": "start",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Glutathione · start · 2 x 250–500 mg · day · reported_use · primary · intervention_events:S3:T:619:1",
+      "source_ids": [
+        "intervention_events:S3:T:619:1"
+      ],
+      "subject": "Glutathione",
+      "action": "start",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-01-08",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": null
+}

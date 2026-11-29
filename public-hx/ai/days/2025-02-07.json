@@ -1,0 +1,117 @@
+{
+  "date": "2025-02-07",
+  "source_week": "weeks/2025-02-03.html#day-2025-02-07",
+  "source_markdown": "weeks/2025-02-03.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Arterosil",
+      "course_path": "courses/8c636a83-7482-53d6-826d-2e6a3c964b69.html"
+    },
+    {
+      "label": "Berberine",
+      "course_path": "courses/6087aa3f-a7ae-5db3-9d68-e13c248a1673.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/96d6cecd-250d-5066-87ec-221140b39aee.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/92a56ae9-69e0-589d-9026-317b41a6dd28.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/8966c892-354d-5983-94aa-30f80d74f64a.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "L-carnitine",
+      "course_path": "courses/af734740-7545-53af-9e9f-00fc2921f613.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/8719f0ea-39fb-5ea2-91af-c63eec24e40c.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Specialized pro-resolving mediators (SPMs)",
+      "course_path": "courses/b90734f1-7424-5c4b-8089-cdc9a6ff9207.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Specialized pro-resolving mediators (SPMs) · dose_taken · morning · consecutive_sequence_aligned_to_dated_posts · reported_use · primary · intervention_events:PZ73-S1-L17856-FL11-65a94162",
+      "source_ids": [
+        "intervention_events:PZ73-S1-L17856-FL11-65a94162"
+      ],
+      "subject": "Specialized pro-resolving mediators (SPMs)",
+      "action": "dose_taken",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-02-07T09:57:36+01:00 · SPMs · start · consecutive_sequence_aligned_to_dated_posts · reported_use · primary · intervention_events:S1-C17608-1",
+      "source_ids": [
+        "intervention_events:S1-C17608-1"
+      ],
+      "subject": "SPMs",
+      "action": "start",
+      "clock_or_report_timestamp": "2025-02-07T09:57:36+01:00"
+    },
+    {
+      "record_kind": "Regimen aggregate",
+      "account": "Regimen aggregate · 2025-02-07T09:57:36+01:00 · NC vitamins · held · morning · consecutive_sequence_aligned_to_dated_posts · omission_or_hold · primary · intervention_events:S1-C17608-2",
+      "source_ids": [
+        "intervention_events:S1-C17608-2"
+      ],
+      "subject": "NC vitamins",
+      "action": "held",
+      "clock_or_report_timestamp": "2025-02-07T09:57:36+01:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2025-02-07",
+    "basis": "daily_total",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-02-07",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

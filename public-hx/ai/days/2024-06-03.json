@@ -1,0 +1,44 @@
+{
+  "date": "2024-06-03",
+  "source_week": "weeks/2024-06-03.html#day-2024-06-03",
+  "source_markdown": "weeks/2024-06-03.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Daily food · diet · Five eggs / beef confit, Mangalica lard, blueberries, cherries and apple / sheep’s milk curd cheese, extra-virgin olive oil and beef. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-C23-1",
+      "source_ids": [
+        "intervention_events:S5-E-C23-1"
+      ],
+      "subject": "Daily food",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-06-03",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-06-03",
+    "score": 3.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      3.0
+    ]
+  }
+}

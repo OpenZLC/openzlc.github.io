@@ -6,7 +6,7 @@
       "after": "context_cards:CTX-004",
       "from": "2023-10-01",
       "through": "2023-11-30",
-      "heading": "Oct 2023 – Nov 2023",
+      "heading": "Oct 2023 \u2013 Nov 2023",
       "event_anchor": "2023-10-01",
       "boundary_reason": "Approximate month/year anchor; no exact day established.",
       "metrics": [
@@ -48,7 +48,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "31.2 ms",
           "coverage": "30 measured days",
           "link": "wearable.html",
@@ -58,7 +58,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.56 °C",
+          "value": "35.56 \u00b0C",
           "coverage": "8 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -119,7 +119,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "31.2 ms",
               "coverage": "30 measured days",
               "link": "wearable.html",
@@ -129,7 +129,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.56 °C",
+              "value": "35.56 \u00b0C",
               "coverage": "8 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -149,7 +149,7 @@
       "after": "context_cards:CTX-006",
       "from": "2023-12-01",
       "through": "2024-01-31",
-      "heading": "Dec 2023 – Jan 2024",
+      "heading": "Dec 2023 \u2013 Jan 2024",
       "event_anchor": "2023-12-01",
       "boundary_reason": "Approximate month/year anchor; no exact day established.",
       "metrics": [
@@ -191,7 +191,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "31.2 ms",
           "coverage": "62 measured days",
           "link": "wearable.html",
@@ -201,7 +201,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.87 °C",
+          "value": "35.87 \u00b0C",
           "coverage": "55 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -262,7 +262,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "31.2 ms",
               "coverage": "62 measured days",
               "link": "wearable.html",
@@ -272,7 +272,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.87 °C",
+              "value": "35.87 \u00b0C",
               "coverage": "55 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -292,7 +292,7 @@
       "after": "clinical_summary:maraviroc-atorvastatin",
       "from": "2024-02-01",
       "through": "2024-04-16",
-      "heading": "01 Feb 2024 – 16 Apr 2024",
+      "heading": "01 Feb 2024 \u2013 16 Apr 2024",
       "event_anchor": "2024-02-01",
       "boundary_reason": "Approximate month/year anchor; no exact day established.",
       "metrics": [
@@ -334,7 +334,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "33.7 ms",
           "coverage": "76 measured days",
           "link": "wearable.html",
@@ -344,7 +344,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "36.02 °C",
+          "value": "36.02 \u00b0C",
           "coverage": "60 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -405,7 +405,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "33.7 ms",
               "coverage": "76 measured days",
               "link": "wearable.html",
@@ -415,7 +415,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "36.02 °C",
+              "value": "36.02 \u00b0C",
               "coverage": "60 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -435,7 +435,7 @@
       "after": "clinical_summary:liposomal-protocol",
       "from": "2024-04-17",
       "through": "2024-07-02",
-      "heading": "17 Apr 2024 – 02 Jul 2024",
+      "heading": "17 Apr 2024 \u2013 02 Jul 2024",
       "event_anchor": "2024-04-17",
       "boundary_reason": "Documented milestone onset anchor.",
       "metrics": [
@@ -449,7 +449,7 @@
           "numeric": 3.6451612903225805,
           "rating_first": "2024-06-02",
           "rating_last": "2024-07-02",
-          "rating_coverage": "2024-06-02 – 2024-07-02"
+          "rating_coverage": "2024-06-02 \u2013 2024-07-02"
         },
         {
           "source": "watch_sleep",
@@ -489,7 +489,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "36.9 ms",
           "coverage": "77 measured days",
           "link": "wearable.html",
@@ -499,7 +499,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.72 °C",
+          "value": "35.72 \u00b0C",
           "coverage": "74 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -521,7 +521,7 @@
               "numeric": 3.6451612903225805,
               "rating_first": "2024-06-02",
               "rating_last": "2024-07-02",
-              "rating_coverage": "2024-06-02 – 2024-07-02"
+              "rating_coverage": "2024-06-02 \u2013 2024-07-02"
             }
           ]
         },
@@ -573,7 +573,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "36.9 ms",
               "coverage": "77 measured days",
               "link": "wearable.html",
@@ -583,7 +583,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.72 °C",
+              "value": "35.72 \u00b0C",
               "coverage": "74 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -603,7 +603,7 @@
       "after": "context_cards:CTX-026",
       "from": "2024-07-03",
       "through": "2024-10-19",
-      "heading": "03 Jul 2024 – 19 Oct 2024",
+      "heading": "03 Jul 2024 \u2013 19 Oct 2024",
       "event_anchor": "2024-07-03",
       "boundary_reason": "First documented Borrelia results (S4-R12/R13).",
       "metrics": [
@@ -656,7 +656,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "30.5 ms",
           "coverage": "109 measured days",
           "link": "wearable.html",
@@ -666,7 +666,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.55 °C",
+          "value": "35.55 \u00b0C",
           "coverage": "107 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -739,7 +739,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "30.5 ms",
               "coverage": "109 measured days",
               "link": "wearable.html",
@@ -749,7 +749,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.55 °C",
+              "value": "35.55 \u00b0C",
               "coverage": "107 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -769,7 +769,7 @@
       "after": "context_cards:CTX-007",
       "from": "2024-10-29",
       "through": "2025-03-24",
-      "heading": "29 Oct 2024 – 24 Mar 2025",
+      "heading": "29 Oct 2024 \u2013 24 Mar 2025",
       "event_anchor": "2024-10-20",
       "boundary_reason": "Exclude the NADH trial from both adjacent baselines; last dose 2024-10-28 (NADH-I-retrial).",
       "metrics": [
@@ -783,7 +783,7 @@
           "numeric": 1.8235294117647058,
           "rating_first": "2025-02-02",
           "rating_last": "2025-03-24",
-          "rating_coverage": "2025-02-02 – 2025-03-24",
+          "rating_coverage": "2025-02-02 \u2013 2025-03-24",
           "change": {
             "direction": "decline",
             "delta": "-1.66 points",
@@ -828,7 +828,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "31.9 ms",
           "coverage": "147 measured days",
           "link": "wearable.html",
@@ -838,7 +838,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.68 °C",
+          "value": "35.68 \u00b0C",
           "coverage": "138 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -857,7 +857,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "6.2 days / tracked week",
-          "coverage": "50 dates in 8 qualifying weeks (27 Jan 2025–23 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "50 dates in 8 qualifying weeks (27 Jan 2025\u201323 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 6.25
@@ -866,7 +866,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "4.8 days / tracked week",
-          "coverage": "38 dates in 8 qualifying weeks (27 Jan 2025–23 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "38 dates in 8 qualifying weeks (27 Jan 2025\u201323 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 4.75
@@ -887,7 +887,7 @@
               "numeric": 1.8235294117647058,
               "rating_first": "2025-02-02",
               "rating_last": "2025-03-24",
-              "rating_coverage": "2025-02-02 – 2025-03-24",
+              "rating_coverage": "2025-02-02 \u2013 2025-03-24",
               "change": {
                 "direction": "decline",
                 "delta": "-1.66 points",
@@ -898,7 +898,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "6.2 days / tracked week",
-              "coverage": "50 dates in 8 qualifying weeks (27 Jan 2025–23 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "50 dates in 8 qualifying weeks (27 Jan 2025\u201323 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 6.25
@@ -907,7 +907,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "4.8 days / tracked week",
-              "coverage": "38 dates in 8 qualifying weeks (27 Jan 2025–23 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "38 dates in 8 qualifying weeks (27 Jan 2025\u201323 Mar 2025); 20 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 4.75
@@ -962,7 +962,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "31.9 ms",
               "coverage": "147 measured days",
               "link": "wearable.html",
@@ -972,7 +972,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.68 °C",
+              "value": "35.68 \u00b0C",
               "coverage": "138 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -1002,9 +1002,9 @@
       "after": "context_cards:CTX-013",
       "from": "2025-03-29",
       "through": "2025-04-07",
-      "heading": "29 Mar 2025 – 07 Apr 2025",
+      "heading": "29 Mar 2025 \u2013 07 Apr 2025",
       "event_anchor": "2025-03-25",
-      "boundary_reason": "Exclude the 25–28 March inpatient stay from adjacent baselines; discharge report dated 28 March.",
+      "boundary_reason": "Exclude the 25\u201328 March inpatient stay from adjacent baselines; discharge report dated 28 March.",
       "metrics": [
         {
           "source": "score",
@@ -1055,7 +1055,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "38.3 ms",
           "coverage": "10 measured days",
           "link": "wearable.html",
@@ -1065,7 +1065,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.48 °C",
+          "value": "35.48 \u00b0C",
           "coverage": "9 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -1147,7 +1147,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "38.3 ms",
               "coverage": "10 measured days",
               "link": "wearable.html",
@@ -1157,7 +1157,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.48 °C",
+              "value": "35.48 \u00b0C",
               "coverage": "9 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -1187,7 +1187,7 @@
       "after": "clinical_summary:ivabradine-response",
       "from": "2025-04-08",
       "through": "2025-06-20",
-      "heading": "08 Apr 2025 – 20 Jun 2025",
+      "heading": "08 Apr 2025 \u2013 20 Jun 2025",
       "event_anchor": "2025-04-08",
       "boundary_reason": "Documented milestone onset anchor.",
       "metrics": [
@@ -1240,7 +1240,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "43.2 ms",
           "coverage": "74 measured days",
           "link": "wearable.html",
@@ -1250,7 +1250,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.40 °C",
+          "value": "35.40 \u00b0C",
           "coverage": "74 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -1269,7 +1269,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "6.0 days / tracked week",
-          "coverage": "48 dates in 8 qualifying weeks (14 Apr 2025–15 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "48 dates in 8 qualifying weeks (14 Apr 2025\u201315 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 6.0
@@ -1278,7 +1278,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "1.8 days / tracked week",
-          "coverage": "14 dates in 8 qualifying weeks (14 Apr 2025–15 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "14 dates in 8 qualifying weeks (14 Apr 2025\u201315 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 1.75
@@ -1304,7 +1304,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "6.0 days / tracked week",
-              "coverage": "48 dates in 8 qualifying weeks (14 Apr 2025–15 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "48 dates in 8 qualifying weeks (14 Apr 2025\u201315 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 6.0
@@ -1313,7 +1313,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "1.8 days / tracked week",
-              "coverage": "14 dates in 8 qualifying weeks (14 Apr 2025–15 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "14 dates in 8 qualifying weeks (14 Apr 2025\u201315 Jun 2025); 9 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 1.75
@@ -1368,7 +1368,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "43.2 ms",
               "coverage": "74 measured days",
               "link": "wearable.html",
@@ -1378,7 +1378,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.40 °C",
+              "value": "35.40 \u00b0C",
               "coverage": "74 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -1408,7 +1408,7 @@
       "after": "context_cards:CTX-014",
       "from": "2025-06-21",
       "through": "2025-06-30",
-      "heading": "21 Jun 2025 – 30 Jun 2025",
+      "heading": "21 Jun 2025 \u2013 30 Jun 2025",
       "event_anchor": "2025-06-21",
       "boundary_reason": "Acute rapamycin-associated crash interval, beginning with the single dose; not a post-recovery baseline.",
       "metrics": [
@@ -1461,7 +1461,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "39.2 ms",
           "coverage": "10 measured days",
           "link": "wearable.html",
@@ -1471,7 +1471,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.28 °C",
+          "value": "35.28 \u00b0C",
           "coverage": "8 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -1571,7 +1571,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "39.2 ms",
               "coverage": "10 measured days",
               "link": "wearable.html",
@@ -1581,7 +1581,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.28 °C",
+              "value": "35.28 \u00b0C",
               "coverage": "8 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -1611,7 +1611,7 @@
       "after": "context_cards:CTX-015",
       "from": "2025-07-01",
       "through": "2025-08-18",
-      "heading": "01 Jul 2025 – 18 Aug 2025",
+      "heading": "01 Jul 2025 \u2013 18 Aug 2025",
       "event_anchor": "2025-07-01",
       "boundary_reason": "Onset anchor: ensitrelvir started 1 July (S2-I-S2-L00418-E1).",
       "metrics": [
@@ -1664,7 +1664,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "47.3 ms",
           "coverage": "49 measured days",
           "link": "wearable.html",
@@ -1674,7 +1674,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.38 °C",
+          "value": "35.38 \u00b0C",
           "coverage": "46 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -1693,7 +1693,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "4.8 days / tracked week",
-          "coverage": "29 dates in 6 qualifying weeks (07 Jul 2025–17 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "29 dates in 6 qualifying weeks (07 Jul 2025\u201317 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 4.833333333333333
@@ -1702,7 +1702,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "1.8 days / tracked week",
-          "coverage": "11 dates in 6 qualifying weeks (07 Jul 2025–17 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "11 dates in 6 qualifying weeks (07 Jul 2025\u201317 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 1.8333333333333333
@@ -1728,7 +1728,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "4.8 days / tracked week",
-              "coverage": "29 dates in 6 qualifying weeks (07 Jul 2025–17 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "29 dates in 6 qualifying weeks (07 Jul 2025\u201317 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 4.833333333333333
@@ -1737,7 +1737,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "1.8 days / tracked week",
-              "coverage": "11 dates in 6 qualifying weeks (07 Jul 2025–17 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "11 dates in 6 qualifying weeks (07 Jul 2025\u201317 Aug 2025); 6 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 1.8333333333333333
@@ -1792,7 +1792,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "47.3 ms",
               "coverage": "49 measured days",
               "link": "wearable.html",
@@ -1802,7 +1802,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.38 °C",
+              "value": "35.38 \u00b0C",
               "coverage": "46 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -1832,7 +1832,7 @@
       "after": "context_cards:CTX-016",
       "from": "2025-08-19",
       "through": "2025-08-31",
-      "heading": "19 Aug 2025 – 31 Aug 2025",
+      "heading": "19 Aug 2025 \u2013 31 Aug 2025",
       "event_anchor": "2025-08-19",
       "boundary_reason": "Documented milestone onset anchor.",
       "metrics": [
@@ -1885,7 +1885,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "52.9 ms",
           "coverage": "13 measured days",
           "link": "wearable.html",
@@ -1895,7 +1895,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.37 °C",
+          "value": "35.37 \u00b0C",
           "coverage": "10 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -1977,7 +1977,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "52.9 ms",
               "coverage": "13 measured days",
               "link": "wearable.html",
@@ -1987,7 +1987,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.37 °C",
+              "value": "35.37 \u00b0C",
               "coverage": "10 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -2017,7 +2017,7 @@
       "after": "clinical_summary:amatica-testing",
       "from": "2025-09-01",
       "through": "2025-11-17",
-      "heading": "01 Sep 2025 – 17 Nov 2025",
+      "heading": "01 Sep 2025 \u2013 17 Nov 2025",
       "event_anchor": "2025-09-01",
       "boundary_reason": "Documented milestone onset anchor.",
       "metrics": [
@@ -2070,7 +2070,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "53.9 ms",
           "coverage": "54 measured days",
           "link": "wearable.html",
@@ -2080,7 +2080,7 @@
         {
           "source": "sleeping_wrist_temperature",
           "title": "Wrist skin temperature",
-          "value": "35.27 °C",
+          "value": "35.27 \u00b0C",
           "coverage": "30 measured days",
           "link": "wearable.html",
           "domain": "cardiovascular",
@@ -2099,7 +2099,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "6.5 days / tracked week",
-          "coverage": "72 dates in 11 qualifying weeks (01 Sep 2025–16 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "72 dates in 11 qualifying weeks (01 Sep 2025\u201316 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 6.545454545454546
@@ -2108,7 +2108,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "1.0 days / tracked week",
-          "coverage": "11 dates in 11 qualifying weeks (01 Sep 2025–16 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "11 dates in 11 qualifying weeks (01 Sep 2025\u201316 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 1.0
@@ -2134,7 +2134,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "6.5 days / tracked week",
-              "coverage": "72 dates in 11 qualifying weeks (01 Sep 2025–16 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "72 dates in 11 qualifying weeks (01 Sep 2025\u201316 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 6.545454545454546
@@ -2143,7 +2143,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "1.0 days / tracked week",
-              "coverage": "11 dates in 11 qualifying weeks (01 Sep 2025–16 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "11 dates in 11 qualifying weeks (01 Sep 2025\u201316 Nov 2025); 11 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 1.0
@@ -2198,7 +2198,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "53.9 ms",
               "coverage": "54 measured days",
               "link": "wearable.html",
@@ -2208,7 +2208,7 @@
             {
               "source": "sleeping_wrist_temperature",
               "title": "Wrist skin temperature",
-              "value": "35.27 °C",
+              "value": "35.27 \u00b0C",
               "coverage": "30 measured days",
               "link": "wearable.html",
               "domain": "cardiovascular",
@@ -2238,7 +2238,7 @@
       "after": "context_cards:CTX-017",
       "from": "2025-11-18",
       "through": "2025-12-08",
-      "heading": "18 Nov 2025 – 08 Dec 2025",
+      "heading": "18 Nov 2025 \u2013 08 Dec 2025",
       "event_anchor": "2025-11-18",
       "boundary_reason": "First spore probiotic trial (X-I-spore); this anchors the transition, not proven wrist-fatigue onset.",
       "metrics": [
@@ -2287,7 +2287,7 @@
         },
         {
           "source": "hrv_sdnn",
-          "title": "HRV · SDNN",
+          "title": "HRV \u00b7 SDNN",
           "value": "37.6 ms",
           "coverage": "5 measured days",
           "link": "wearable.html",
@@ -2366,7 +2366,7 @@
             },
             {
               "source": "hrv_sdnn",
-              "title": "HRV · SDNN",
+              "title": "HRV \u00b7 SDNN",
               "value": "37.6 ms",
               "coverage": "5 measured days",
               "link": "wearable.html",
@@ -2397,7 +2397,7 @@
       "after": "context_cards:CTX-027",
       "from": "2025-12-09",
       "through": "2026-06-28",
-      "heading": "09 Dec 2025 – 28 Jun 2026",
+      "heading": "09 Dec 2025 \u2013 28 Jun 2026",
       "event_anchor": "2025-12-09",
       "boundary_reason": "Documented milestone onset anchor.",
       "metrics": [
@@ -2425,7 +2425,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "6.8 days / tracked week",
-          "coverage": "190 dates in 28 qualifying weeks (15 Dec 2025–28 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "190 dates in 28 qualifying weeks (15 Dec 2025\u201328 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 6.785714285714286
@@ -2434,7 +2434,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "2.3 days / tracked week",
-          "coverage": "64 dates in 28 qualifying weeks (15 Dec 2025–28 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "64 dates in 28 qualifying weeks (15 Dec 2025\u201328 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 2.2857142857142856
@@ -2460,7 +2460,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "6.8 days / tracked week",
-              "coverage": "190 dates in 28 qualifying weeks (15 Dec 2025–28 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "190 dates in 28 qualifying weeks (15 Dec 2025\u201328 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 6.785714285714286
@@ -2469,7 +2469,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "2.3 days / tracked week",
-              "coverage": "64 dates in 28 qualifying weeks (15 Dec 2025–28 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "64 dates in 28 qualifying weeks (15 Dec 2025\u201328 Jun 2026); 28 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 2.2857142857142856
@@ -2508,7 +2508,7 @@
       "after": "context_cards:CTX-020",
       "from": "2026-06-29",
       "through": "2026-10-18",
-      "heading": "29 Jun 2026 – 18 Oct 2026",
+      "heading": "29 Jun 2026 \u2013 18 Oct 2026",
       "event_anchor": "2026-06-29",
       "boundary_reason": "First Ledifos course (X-I-ledifos); ongoing antiviral-treatment interval.",
       "metrics": [
@@ -2536,7 +2536,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "4.8 days / tracked week",
-          "coverage": "76 dates in 16 qualifying weeks (29 Jun 2026–18 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "76 dates in 16 qualifying weeks (29 Jun 2026\u201318 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 4.75,
@@ -2550,7 +2550,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "1.2 days / tracked week",
-          "coverage": "20 dates in 16 qualifying weeks (29 Jun 2026–18 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "20 dates in 16 qualifying weeks (29 Jun 2026\u201318 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 1.25,
@@ -2581,7 +2581,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "4.8 days / tracked week",
-              "coverage": "76 dates in 16 qualifying weeks (29 Jun 2026–18 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "76 dates in 16 qualifying weeks (29 Jun 2026\u201318 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 4.75,
@@ -2595,7 +2595,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "1.2 days / tracked week",
-              "coverage": "20 dates in 16 qualifying weeks (29 Jun 2026–18 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "20 dates in 16 qualifying weeks (29 Jun 2026\u201318 Oct 2026); 16 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 1.25,
@@ -2639,7 +2639,7 @@
       "after": "context_cards:CTX-021",
       "from": "2026-10-27",
       "through": "2026-11-23",
-      "heading": "27 Oct 2026 – 23 Nov 2026",
+      "heading": "27 Oct 2026 \u2013 23 Nov 2026",
       "event_anchor": "2026-10-19",
       "boundary_reason": "Separate the two clonazepam trial dates, 19 and 26 October, from the post-trial interval.",
       "metrics": [
@@ -2667,7 +2667,7 @@
           "source": "pem",
           "title": "PEM-family documented days",
           "value": "4.0 days / tracked week",
-          "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026–22 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
           "numeric": 4.0
@@ -2676,7 +2676,7 @@
           "source": "crash",
           "title": "Crash-documented days",
           "value": "0.7 days / tracked week",
-          "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026–22 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+          "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
           "numeric": 0.6666666666666666
@@ -2702,7 +2702,7 @@
               "source": "pem",
               "title": "PEM-family documented days",
               "value": "4.0 days / tracked week",
-              "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026–22 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
               "numeric": 4.0
@@ -2711,7 +2711,7 @@
               "source": "crash",
               "title": "Crash-documented days",
               "value": "0.7 days / tracked week",
-              "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026–22 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+              "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
               "numeric": 0.6666666666666666
@@ -2851,7 +2851,7 @@
       "event_anchor": "2025-03-25",
       "from": "2025-03-29",
       "through": "2025-04-07",
-      "boundary_reason": "Exclude the 25–28 March inpatient stay from adjacent baselines; discharge report dated 28 March.",
+      "boundary_reason": "Exclude the 25\u201328 March inpatient stay from adjacent baselines; discharge report dated 28 March.",
       "rated_days": 9,
       "mean_score": 1.5777777777777777,
       "rating_first": "2025-03-29",

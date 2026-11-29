@@ -1,0 +1,97 @@
+{
+  "date": "2025-07-28",
+  "source_week": "weeks/2025-07-28.html#day-2025-07-28",
+  "source_markdown": "weeks/2025-07-28.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Charcoal",
+      "course_path": "courses/6cef1b4e-9034-58fb-83b0-6b056ae419da.html"
+    },
+    {
+      "label": "Ensitrelvir",
+      "course_path": "courses/b54e987f-623b-5a6b-9e8a-5bf3a58dd77b.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/f6f1746b-4a32-5bb3-b0dc-03e8a10ee3c3.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/11a7e1ee-b31f-5cb5-9270-438599487ba8.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Na-R-ALA",
+      "course_path": "courses/4bd57dd7-01f8-5fca-ad96-0b2d5bfdbe28.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "Potassium malate",
+      "course_path": "courses/c40acc97-f407-5c75-b381-7e1ef239d5ed.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/12d343a3-e968-53d5-a42c-5c81d4bdaa0c.html"
+    },
+    {
+      "label": "SLU-PP-332",
+      "course_path": "courses/43476409-9ae6-580e-b53b-24f5543da5b4.html"
+    },
+    {
+      "label": "Spermidine",
+      "course_path": "courses/fe93434e-a34d-5b78-a5e1-ae0fb1335b21.html"
+    },
+    {
+      "label": "Modified citrus pectin",
+      "course_path": "courses/397e8511-cddd-58ea-9882-722a7e6051ff.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-07-28",
+    "basis": "daily_total",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-07-28",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

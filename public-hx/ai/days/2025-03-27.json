@@ -1,0 +1,64 @@
+{
+  "date": "2025-03-27",
+  "source_week": "weeks/2025-03-24.html#day-2025-03-27",
+  "source_markdown": "weeks/2025-03-24.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "1-MNA",
+      "course_path": "courses/pz57-1mna-march.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "BioFisetin",
+      "course_path": "courses/3659a7af-bcb9-507a-8bd8-64a8302aa81d.html"
+    },
+    {
+      "label": "CranRich",
+      "course_path": "courses/04457c8b-3d82-5318-afe6-8aeaa048a88c.html"
+    },
+    {
+      "label": "DHM",
+      "course_path": "courses/859faff3-2aab-53b8-87aa-3b3b5a7f429d.html"
+    },
+    {
+      "label": "NC broccoli extract",
+      "course_path": "courses/2e069d4e-1649-50c2-be72-67737eab2630.html"
+    },
+    {
+      "label": "NC curcumin",
+      "course_path": "courses/41bfe325-edd8-528d-80ff-e98eef20ad6f.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/c78530b3-df04-52f9-8b44-5041c9a09bc2.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-27T10:05:28+01:00 · Berberine HCl · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C29849-1",
+      "source_ids": [
+        "intervention_events:S1-C29849-1"
+      ],
+      "subject": "Berberine HCl",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-27T10:05:28+01:00"
+    }
+  ],
+  "bowel_count": null,
+  "daily_rating": null
+}

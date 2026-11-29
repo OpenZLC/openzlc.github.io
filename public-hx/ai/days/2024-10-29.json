@@ -1,0 +1,28 @@
+{
+  "date": "2024-10-29",
+  "source_week": "weeks/2024-10-28.html#day-2024-10-29",
+  "source_markdown": "weeks/2024-10-28.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · slow-release NADH · last_reported_in_course · See Q-014. Transcribed date remains accessible in this source record. · day · source_account · retrospective_timing_uncertain · timing_and_permanence · see_reconciliation · The reviewer dates the restarted course October 25–28 inclusive. The October 26 message refers to the previous night; the patient reported being off NADH by October 30. Subsequent improvement and relapse remain documented. · Previous reconstruction: The patient reported on October 26 that NADH had been resumed the previous night. On October 29 he described being stuck in bed and weak. On October 30 he confirmed he had stopped. The precise last dose is unknown. He reported he was no longer bedridden on November 9 and 12 and described being close to his own baseline on December 4. January 8 recollection describes a subsequent relapse. The retrospective history places the restart on October 28 after a two-day break and attributes a permanent drop to NADH. The contemporaneous messages support an earlier restart and document recovery and relapse. The initial dose and contributions of NADH, magnesium, exertion and concurrent changes are uncertain. · Q-014 · intervention_events:S3:T:506:2",
+      "source_ids": [
+        "intervention_events:S3:T:506:2"
+      ],
+      "subject": "slow-release NADH",
+      "action": "last_reported_in_course",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-10-29",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": null
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-05-06",
+  "source_week": "weeks/2026-05-04.html#day-2026-05-06",
+  "source_markdown": "weeks/2026-05-04.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium acetyl-taurate",
+      "course_path": "courses/c9171bd1-6214-509e-a15d-fb8dd907ce6b.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Vitamin B12 (form unspecified) · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L06414-E1",
+      "source_ids": [
+        "intervention_events:S2-L06414-E1"
+      ],
+      "subject": "Vitamin B12 (form unspecified)",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-05-06",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": null
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-04-02",
+  "source_week": "weeks/2026-03-30.html#day-2026-04-02",
+  "source_markdown": "weeks/2026-03-30.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/8ec78b2c-81a2-5eba-88b2-da3757409124.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/7818e72d-8bb6-529f-90b3-6ff87c19be74.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Magnesium oxide",
+      "course_path": "courses/267ac6eb-8bc0-581a-b003-44a39448de92.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Imidazenil",
+      "course_path": "courses/f8b51cc2-077d-5bad-8d5d-0b21baf7cb86.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 01:33 · Imidazenil · administration · 0.1 mL · day · reported_use · primary · intervention_events:PZ57-ADM-5833",
+      "source_ids": [
+        "intervention_events:PZ57-ADM-5833"
+      ],
+      "subject": "Imidazenil",
+      "action": "administration",
+      "clock_or_report_timestamp": "01:33"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Imidazenil · trial · 0.1 mL · inferred diary day · reported_use · primary · intervention_events:S2-L05849-E1",
+      "source_ids": [
+        "intervention_events:S2-L05849-E1"
+      ],
+      "subject": "Imidazenil",
+      "action": "trial",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-04-02",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2026-04-02",
+    "score": 1.4,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.4
+    ]
+  }
+}

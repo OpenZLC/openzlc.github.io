@@ -1,0 +1,166 @@
+{
+  "date": "2025-03-13",
+  "source_week": "weeks/2025-03-10.html#day-2025-03-13",
+  "source_markdown": "weeks/2025-03-10.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/e1f20d37-4216-5927-be04-fac3fd506c32.html"
+    },
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Arterosil",
+      "course_path": "courses/8c636a83-7482-53d6-826d-2e6a3c964b69.html"
+    },
+    {
+      "label": "Berberine",
+      "course_path": "courses/6087aa3f-a7ae-5db3-9d68-e13c248a1673.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "BioFisetin",
+      "course_path": "courses/3659a7af-bcb9-507a-8bd8-64a8302aa81d.html"
+    },
+    {
+      "label": "CranRich",
+      "course_path": "courses/04457c8b-3d82-5318-afe6-8aeaa048a88c.html"
+    },
+    {
+      "label": "DHM",
+      "course_path": "courses/859faff3-2aab-53b8-87aa-3b3b5a7f429d.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/96d6cecd-250d-5066-87ec-221140b39aee.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/92a56ae9-69e0-589d-9026-317b41a6dd28.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/8966c892-354d-5983-94aa-30f80d74f64a.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "Liposomal NMN",
+      "course_path": "courses/bc96c0be-cc5a-50c4-8465-4ec82465883a.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/51108ae7-c760-5aa6-9b83-e5760c4f8587.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Molybdenum",
+      "course_path": "courses/213d6109-bd1c-5468-bf18-d7a82e0dc233.html"
+    },
+    {
+      "label": "Molybdenum",
+      "course_path": "courses/3359045c-a537-5893-9a4e-64df4910c4a3.html"
+    },
+    {
+      "label": "NC broccoli extract",
+      "course_path": "courses/2e069d4e-1649-50c2-be72-67737eab2630.html"
+    },
+    {
+      "label": "NC curcumin",
+      "course_path": "courses/41bfe325-edd8-528d-80ff-e98eef20ad6f.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/8719f0ea-39fb-5ea2-91af-c63eec24e40c.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "ProdromeGlia plasmalogens",
+      "course_path": "courses/a2631582-7678-5c56-b7ca-f5cbd207846a.html"
+    },
+    {
+      "label": "ProdromeGlia plasmalogens",
+      "course_path": "courses/aae1c13f-6162-5c2d-8d4c-1e3c332a9a5e.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Specialized pro-resolving mediators (SPMs)",
+      "course_path": "courses/b90734f1-7424-5c4b-8089-cdc9a6ff9207.html"
+    },
+    {
+      "label": "Zinc",
+      "course_path": "courses/38d2290c-544f-56fd-99c3-a0237e9c68af.html"
+    },
+    {
+      "label": "Zinc",
+      "course_path": "courses/f45ec250-bbf0-50a1-b8a1-d4eeb86b1da5.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Huperzine A · dose_decrease · 200 mcg · consecutive_sequence_aligned_to_dated_posts · reported_change · primary · intervention_events:S1-C27378-1",
+      "source_ids": [
+        "intervention_events:S1-C27378-1"
+      ],
+      "subject": "Huperzine A",
+      "action": "dose_decrease",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Arterosil · ran_out · consecutive_sequence_aligned_to_dated_posts · omission_or_hold · primary · intervention_events:S1-C27378-2",
+      "source_ids": [
+        "intervention_events:S1-C27378-2"
+      ],
+      "subject": "Arterosil",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-03-13",
+    "basis": "no_confirmed_count",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2025-03-13",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

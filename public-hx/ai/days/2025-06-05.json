@@ -1,0 +1,217 @@
+{
+  "date": "2025-06-05",
+  "source_week": "weeks/2025-06-02.html#day-2025-06-05",
+  "source_markdown": "weeks/2025-06-02.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Burdock root",
+      "course_path": "courses/3921aa27-043d-5a8a-831f-11b7692294b9.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/7c95e212-d8b3-50db-a88a-f99fb8269bb4.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Urolithin A · dose · 500 mg · inferred diary day · reported_use · primary · intervention_events:S2-L00018-E1",
+      "source_ids": [
+        "intervention_events:S2-L00018-E1"
+      ],
+      "subject": "Urolithin A",
+      "action": "dose",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Glutathione · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L00018-E2",
+      "source_ids": [
+        "intervention_events:S2-L00018-E2"
+      ],
+      "subject": "Glutathione",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Regimen context",
+      "account": "Regimen context · 2025-06-05T15:47:37+02:00 · Partial PEM mixture · stop · explicit_label_conflicts_with_day_after_treatment_start · reported_boundary · primary · intervention_events:S1-C40423-1",
+      "source_ids": [
+        "intervention_events:S1-C40423-1"
+      ],
+      "subject": "Partial PEM mixture",
+      "action": "stop",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Memantine · dose_decrease · explicit_label_conflicts_with_day_after_treatment_start · reported_change · primary · intervention_events:S1-C40423-2",
+      "source_ids": [
+        "intervention_events:S1-C40423-2"
+      ],
+      "subject": "Memantine",
+      "action": "dose_decrease",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Regimen aggregate",
+      "account": "Regimen aggregate · 2025-06-05T15:47:37+02:00 · NC products · stop · explicit_label_conflicts_with_day_after_treatment_start · reported_boundary · primary · intervention_events:S1-C40423-3",
+      "source_ids": [
+        "intervention_events:S1-C40423-3"
+      ],
+      "subject": "NC products",
+      "action": "stop",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Clay minerals · stop · explicit_label_conflicts_with_day_after_treatment_start · reported_boundary · primary · intervention_events:S1-C40423-4",
+      "source_ids": [
+        "intervention_events:S1-C40423-4"
+      ],
+      "subject": "Clay minerals",
+      "action": "stop",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · DHM · restart · 1.4 g · ambiguous_one_day_within_anchored_block · reported_use · primary · intervention_events:S1-C40488-1",
+      "source_ids": [
+        "intervention_events:S1-C40488-1"
+      ],
+      "subject": "DHM",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · D-ribose · dose_taken · 1 g · ambiguous_one_day_within_anchored_block · reported_use · primary · intervention_events:S1-C40488-2",
+      "source_ids": [
+        "intervention_events:S1-C40488-2"
+      ],
+      "subject": "D-ribose",
+      "action": "dose_taken",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · D-ribose · dose_taken · 2 x 2 g · ambiguous_one_day_within_anchored_block · reported_use · primary · intervention_events:S1-C40504-1",
+      "source_ids": [
+        "intervention_events:S1-C40504-1"
+      ],
+      "subject": "D-ribose",
+      "action": "dose_taken",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Spermidine · start · 150 mg as reported · day_anchored_to_June_4_and_May_28_spermidine_report · reported_use · primary · intervention_events:S1-C40553-1",
+      "source_ids": [
+        "intervention_events:S1-C40553-1"
+      ],
+      "subject": "Spermidine",
+      "action": "start",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Molybdenum · ran_out · day_anchored_to_June_4_and_May_28_spermidine_report · omission_or_hold · primary · intervention_events:S1-C40570-1",
+      "source_ids": [
+        "intervention_events:S1-C40570-1"
+      ],
+      "subject": "Molybdenum",
+      "action": "ran_out",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Spermidine · dose_taken · 200 mg as reported · day_anchored_to_June_4_and_May_28_spermidine_report · reported_use · primary · intervention_events:S1-C40570-2",
+      "source_ids": [
+        "intervention_events:S1-C40570-2"
+      ],
+      "subject": "Spermidine",
+      "action": "dose_taken",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Citrulline · ran_out · day_anchored_to_June_4_and_May_28_spermidine_report · omission_or_hold · primary · intervention_events:S1-C40606-1",
+      "source_ids": [
+        "intervention_events:S1-C40606-1"
+      ],
+      "subject": "Citrulline",
+      "action": "ran_out",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Ivabradine · held · 2nd dose · day_anchored_to_June_4_and_May_28_spermidine_report · omission_or_hold · primary · intervention_events:S1-C40606-2",
+      "source_ids": [
+        "intervention_events:S1-C40606-2"
+      ],
+      "subject": "Ivabradine",
+      "action": "held",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-06-05T15:47:37+02:00 · Spermidine · ran_out · day_anchored_to_June_4_and_May_28_spermidine_report · omission_or_hold · primary · intervention_events:S1-C40660-1",
+      "source_ids": [
+        "intervention_events:S1-C40660-1"
+      ],
+      "subject": "Spermidine",
+      "action": "ran_out",
+      "clock_or_report_timestamp": "2025-06-05T15:47:37+02:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2025-06-05",
+    "basis": "daily_total",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-06-05",
+    "score": 1.7,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.7
+    ]
+  }
+}

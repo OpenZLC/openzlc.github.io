@@ -1,0 +1,76 @@
+{
+  "date": "2025-10-01",
+  "source_week": "weeks/2025-09-29.html#day-2025-10-01",
+  "source_markdown": "weeks/2025-09-29.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Famotidine",
+      "course_path": "courses/204d1260-3a6c-501d-b82a-d498707b57b4.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Meldonium",
+      "course_path": "courses/f6b0b188-ac00-558b-9ba5-d17ee4d490ee.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/2a96366c-8b27-50f7-bd57-f3b7df4c2204.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/ab29154e-fcde-5cfb-8416-da3013ce002e.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · PepZin · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L02420-E1",
+      "source_ids": [
+        "intervention_events:S2-L02420-E1"
+      ],
+      "subject": "PepZin",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-10-01",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-10-01",
+    "score": 1.9,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.9
+    ]
+  }
+}

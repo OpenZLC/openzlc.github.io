@@ -1,0 +1,65 @@
+{
+  "date": "2025-12-24",
+  "source_week": "weeks/2025-12-22.html#day-2025-12-24",
+  "source_markdown": "weeks/2025-12-22.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Phospholipid complex (phosphatidylcholine)",
+      "course_path": "courses/fc50526d-0aab-5aaf-b75d-5ef3ef269060.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Trace minerals",
+      "course_path": "courses/2fb76149-37f0-5a24-956b-13059199cebd.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/199b8aaa-d908-5b01-aa55-e428bb2ef2f2.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    },
+    {
+      "label": "Zinc",
+      "course_path": "courses/f45ec250-bbf0-50a1-b8a1-d4eeb86b1da5.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-12-24",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-12-24",
+    "score": 1.4,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.4
+    ]
+  }
+}

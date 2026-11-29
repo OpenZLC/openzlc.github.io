@@ -1,0 +1,72 @@
+{
+  "date": "2024-10-22",
+  "source_week": "weeks/2024-10-21.html#day-2024-10-22",
+  "source_markdown": "weeks/2024-10-21.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    },
+    {
+      "label": "NC broccoli extract",
+      "course_path": "courses/a9e44a7f-c831-51c1-ab58-d60e767a8dac.html"
+    },
+    {
+      "label": "NC F2 (testosterone-support preparation)",
+      "course_path": "courses/e0810802-3d11-5f02-8ece-8b0f19a94c3b.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · corrected source account · slow-release NADH · start · See Q-S5-NADH-START for the explicit tracker start. · day · source_account · source_account_reconciled · event_date · The S5 calendar diary dates NADH initiation to the evening of October 21, 2024, excess NADH to October 22, and the first documented physical crash to October 23. Magnesium followed NADH by about five hours. The exact onset across the night of October 22–23 is unresolved. · The reviewer specifies October 20–21 and October 25–28, 2024, inclusive. The tracker records an evening start October 21 and recalls a dose October 22. The retrospective history gives later dates. These accounts disagree on exposure timing. · Previous reconstruction: The S5 calendar diary dates NADH initiation to the evening of October 21, 2024, excess NADH to October 22, and the first documented physical crash to October 23. Magnesium followed NADH by about five hours. The exact onset across the night of October 22–23 is unresolved. S6 clarifies phenotype. Retrospective reports supply additional symptoms. Magnesium poisoning was a patient hypothesis. Exact dose and mechanism remain uncertain. S3:symptom:013 separately describes later CNS shutdown without muscle fatigue. S5 does not name a restart. S1-M1899 supports an inferred October 25 night restart. The later S3 account places it October 28–29. An October 23 all-lipo hold does not specify NADH. · Q-S5-NADH-START / initial start date · The reviewer specifies October 20–21 and October 25–28, 2024, inclusive. The tracker records an evening start October 21 and recalls a dose October 22. The retrospective history gives later dates. These accounts disagree on exposure timing. · Previous reconstruction: The S5 calendar diary dates NADH initiation to the evening of October 21, 2024, excess NADH to October 22, and the first documented physical crash to October 23. Magnesium followed NADH by about five hours. The exact onset across the night of October 22–23 is unresolved. S6 clarifies phenotype. Retrospective reports supply additional symptoms. Magnesium poisoning was a patient hypothesis. Exact dose and mechanism remain uncertain. S3:symptom:013 separately describes later CNS shutdown without muscle fatigue. S5 does not name a restart. S1-M1899 supports an inferred October 25 night restart. The later S3 account places it October 28–29. An October 23 all-lipo hold does not specify NADH. · Q-S5-NADH-START · intervention_events:S3:T:503:1",
+      "source_ids": [
+        "intervention_events:S3:T:503:1"
+      ],
+      "subject": "corrected source account",
+      "action": "slow-release NADH",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · NADH (formulation unspecified) · reported_use · Unquantified amount described as excessive · October 23 recalls intake on the previous day. Product formulation and numeric dose unrecorded. Conflicts with the revised October 20–21 first course. · explicit narrative date or previous-day recollection · source_account · contradicted_date · intervention_events:S5-E-NARRATIVE-EO15-5",
+      "source_ids": [
+        "intervention_events:S5-E-NARRATIVE-EO15-5"
+      ],
+      "subject": "NADH (formulation unspecified)",
+      "action": "reported_use",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Magnesium (formulation unspecified) · reported_use · October 23 recalls magnesium five hours after NADH taken on October 22. The event date is anchored to that NADH exposure; whether the magnesium dose crossed midnight is unstated. Quantity and formulation unstated. · anchored to prior NADH exposure; midnight boundary unresolved · reported_use · primary · intervention_events:S5-E-NARRATIVE-EO15-6",
+      "source_ids": [
+        "intervention_events:S5-E-NARRATIVE-EO15-6"
+      ],
+      "subject": "Magnesium (formulation unspecified)",
+      "action": "reported_use",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-10-22",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-10-22",
+    "score": 5.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      5.0
+    ]
+  }
+}

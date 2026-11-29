@@ -1,0 +1,144 @@
+{
+  "date": "2025-08-07",
+  "source_week": "weeks/2025-08-04.html#day-2025-08-07",
+  "source_markdown": "weeks/2025-08-04.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Charcoal",
+      "course_path": "courses/6cef1b4e-9034-58fb-83b0-6b056ae419da.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/f6f1746b-4a32-5bb3-b0dc-03e8a10ee3c3.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/11a7e1ee-b31f-5cb5-9270-438599487ba8.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Na-R-ALA",
+      "course_path": "courses/4bd57dd7-01f8-5fca-ad96-0b2d5bfdbe28.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/12d343a3-e968-53d5-a42c-5c81d4bdaa0c.html"
+    },
+    {
+      "label": "Spermidine",
+      "course_path": "courses/fe93434e-a34d-5b78-a5e1-ae0fb1335b21.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · KPV · miss · inferred diary day · omission_or_hold · primary · intervention_events:S2-L01023-E1",
+      "source_ids": [
+        "intervention_events:S2-L01023-E1"
+      ],
+      "subject": "KPV",
+      "action": "miss",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Electrolyte drink · dose · 2 · inferred diary day · reported_use · primary · intervention_events:S2-L01023-E2",
+      "source_ids": [
+        "intervention_events:S2-L01023-E2"
+      ],
+      "subject": "Electrolyte drink",
+      "action": "dose",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Magtein · dose · inferred diary day · reported_use · primary · intervention_events:S2-L01023-E3",
+      "source_ids": [
+        "intervention_events:S2-L01023-E3"
+      ],
+      "subject": "Magtein",
+      "action": "dose",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Nicotine patch · miss · inferred diary day · omission_or_hold · primary · intervention_events:S2-L01023-E4",
+      "source_ids": [
+        "intervention_events:S2-L01023-E4"
+      ],
+      "subject": "Nicotine patch",
+      "action": "miss",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · restart · larger dose once before sleep · inferred diary day · reported_use · primary · intervention_events:S2-L01023-E5",
+      "source_ids": [
+        "intervention_events:S2-L01023-E5"
+      ],
+      "subject": "Enterosgel",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · frequency_change · single 15 g dose before evening · day · reported_change · primary · intervention_events:S3:T:694:1",
+      "source_ids": [
+        "intervention_events:S3:T:694:1"
+      ],
+      "subject": "Enterosgel",
+      "action": "frequency_change",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Glycine · pause · day · omission_or_hold · primary · intervention_events:S3:T:695:1",
+      "source_ids": [
+        "intervention_events:S3:T:695:1"
+      ],
+      "subject": "Glycine",
+      "action": "pause",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-08-07",
+    "basis": "daily_total",
+    "documented_count": 0,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-08-07",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

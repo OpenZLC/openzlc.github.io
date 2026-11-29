@@ -1,0 +1,92 @@
+{
+  "date": "2025-08-18",
+  "source_week": "weeks/2025-08-18.html#day-2025-08-18",
+  "source_markdown": "weeks/2025-08-18.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Bacopa",
+      "course_path": "courses/2fb90004-53f7-599b-b937-78bf07ba72d9.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Charcoal",
+      "course_path": "courses/6cef1b4e-9034-58fb-83b0-6b056ae419da.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/11a7e1ee-b31f-5cb5-9270-438599487ba8.html"
+    },
+    {
+      "label": "Magnesium bisglycinate",
+      "course_path": "courses/12201a12-fb5b-593b-a27e-fd25ba83bb98.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Magnesium oxide",
+      "course_path": "courses/fe981dfc-a533-5c79-8be3-b1112ec6d5eb.html"
+    },
+    {
+      "label": "Na-R-ALA",
+      "course_path": "courses/4bd57dd7-01f8-5fca-ad96-0b2d5bfdbe28.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Spermidine",
+      "course_path": "courses/fe93434e-a34d-5b78-a5e1-ae0fb1335b21.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/ab29154e-fcde-5cfb-8416-da3013ce002e.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Rice noodles with chicken and vegetables · diet · inferred diary day · reported_use · primary · intervention_events:S2-L01248-E1",
+      "source_ids": [
+        "intervention_events:S2-L01248-E1"
+      ],
+      "subject": "Rice noodles with chicken and vegetables",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-08-18",
+    "basis": "daily_total",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2025-08-18",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

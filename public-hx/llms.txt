@@ -1,15 +1,22 @@
 # Clinical record
 
-Snapshot Revision 97. Last diary entry 2026-11-23.
+Snapshot Revision 99. Last diary entry 2026-11-23.
 <!-- AI-INDEX-START -->
 ## Start here: small, static HTML evidence pages
 
 - [AI reading guide](ai/index.html) — Route a specific clinical question without JavaScript.
 - [Treatment directory](ai/treatments/index.html) — Search names and aliases; individual source-linked records.
-- [Treatment course directory](ai/courses/index.html) — Direct course dossiers and Markdown.
+- [Treatment course directory](ai/courses/index.html) — Compact courses, doses, outcomes, score windows and full evidence.
+- [Reconciled treatment dates](ai/courses/reconciliation.html) — Reviewed course boundaries and disputed actions.
 - [Symptom directory](ai/symptoms/index.html) — Definitions, history and occurrences.
-- [Reviewed treatment worsening](ai/responses/index.html) — Cross-treatment narratives.
+- [Cross-treatment outcomes](ai/responses/outcomes.html) — Benefits, worsening, mixed and uncertain results.
+- [Neurological symptoms and treatment responses](ai/responses/neurological.html) — Consolidated cognitive, sensory, PEM and fatigue-related accounts.
+- [Consolidated treatment-response evidence](ai/responses/evidence.html) — Source-grouped accounts, with a structured export.
+- [Reviewed symptom relationships](ai/responses/symptom-relationships.html) — Reviewed onset, recurrence, worsening and uncertainty.
+- [Reviewed treatment worsening](ai/responses/index.html) — Specific worsening index.
 - [Biomarker directory](ai/biomarkers/index.html) and [test reports](ai/reports/index.html) — Exact result tables.
+- [Liver and pancreatic enzyme history](ai/biomarkers/liver-pancreatic.html) — All reported values and dates.
+- [March 2025 neurology hospitalization](ai/reports/neurology-2025-03.html) — Findings and linked report sections.
 - [Date and period directory](ai/dates/index.html) — Monthly coverage and individual days.
 - [Regimen and scores](ai/measurements.html) — Dated confirmed stack and arithmetic means.
 - [Curated chronology](ai/chronology.html) — Significant events.

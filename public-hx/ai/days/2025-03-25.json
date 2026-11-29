@@ -1,0 +1,93 @@
+{
+  "date": "2025-03-25",
+  "source_week": "weeks/2025-03-24.html#day-2025-03-25",
+  "source_markdown": "weeks/2025-03-24.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/c78530b3-df04-52f9-8b44-5041c9a09bc2.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Regimen context",
+      "account": "Regimen context · All supplements · stop · as reported on hospital visit; individual agents unspecified · previous_day_reporting_convention · reported_boundary · primary · intervention_events:S1-C29796-1",
+      "source_ids": [
+        "intervention_events:S1-C29796-1"
+      ],
+      "subject": "All supplements",
+      "action": "stop",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-25T19:06:26+01:00 · Specialized pro-resolving mediators (SPMs) · missed · evening · consecutive_sequence_aligned_to_dated_posts · omission_or_hold · primary · intervention_events:PZ73-S1-L29705-FL9-65a94162",
+      "source_ids": [
+        "intervention_events:PZ73-S1-L29705-FL9-65a94162"
+      ],
+      "subject": "Specialized pro-resolving mediators (SPMs)",
+      "action": "missed",
+      "clock_or_report_timestamp": "2025-03-25T19:06:26+01:00"
+    },
+    {
+      "record_kind": "Regimen aggregate",
+      "account": "Regimen aggregate · 2025-03-25T19:06:26+01:00 · NC products · restart · consecutive_sequence_aligned_to_dated_posts · reported_use · primary · intervention_events:S1-C29705-1",
+      "source_ids": [
+        "intervention_events:S1-C29705-1"
+      ],
+      "subject": "NC products",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-25T19:06:26+01:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-25T19:06:26+01:00 · Berberine · formulation_change · Thorne to Berbevis plus HCl; source transcribes 275 ng and 1 g · consecutive_sequence_aligned_to_dated_posts · reported_change · primary · intervention_events:S1-C29705-2",
+      "source_ids": [
+        "intervention_events:S1-C29705-2"
+      ],
+      "subject": "Berberine",
+      "action": "formulation_change",
+      "clock_or_report_timestamp": "2025-03-25T19:06:26+01:00"
+    },
+    {
+      "record_kind": "Regimen aggregate",
+      "account": "Regimen aggregate · 2025-03-25T19:06:46+01:00 · NC products · stop · before tests · consecutive_sequence_aligned_to_dated_posts · reported_boundary · primary · intervention_events:S1-C29747-1",
+      "source_ids": [
+        "intervention_events:S1-C29747-1"
+      ],
+      "subject": "NC products",
+      "action": "stop",
+      "clock_or_report_timestamp": "2025-03-25T19:06:46+01:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2025-03-25",
+    "basis": "daily_total",
+    "documented_count": 2,
+    "count_for_frequency": 2
+  },
+  "daily_rating": {
+    "period_start": "2025-03-25",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

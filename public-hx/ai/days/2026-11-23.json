@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-23",
+  "source_week": "weeks/2026-11-23.html#day-2026-11-23",
+  "source_markdown": "weeks/2026-11-23.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 18:15 · Aspirin · administration · 500 mg · 18.15 take aspirin 500mg · explicit date and time · reported_use · primary · intervention_events:R70-A-105",
+      "source_ids": [
+        "intervention_events:R70-A-105"
+      ],
+      "subject": "Aspirin",
+      "action": "administration",
+      "clock_or_report_timestamp": "18:15"
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Inulin · start · One inulin/probiotic product started alongside the NC protocol. The brand and exact final dose are unknown. · date retrospectively confirmed by patient · reported_use · patient_report · intervention_events:PZ54-E-INULIN-2024-04-17",
+      "source_ids": [
+        "intervention_events:PZ54-E-INULIN-2024-04-17"
+      ],
+      "subject": "2026-11-23",
+      "action": "Inulin",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Probiotic (product unspecified) · start · Second description of the same inulin/probiotic product per the later patient review. · date retrospectively confirmed by patient · corroborating · corroborating · intervention_events:PZ54-E-PROBIOTIC-2024-04-17",
+      "source_ids": [
+        "intervention_events:PZ54-E-PROBIOTIC-2024-04-17"
+      ],
+      "subject": "2026-11-23",
+      "action": "Probiotic (product unspecified)",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Sports Research Omega-3 Krill Oil · reported_schedule · 2–4 softgels daily · Patient's retrospective description of the schedule used during this course. Individual administration dates are unknown. · Retrospective course-level schedule · reported_schedule · patient_report · intervention_events:PZ57-KRILL-OIL-SCHEDULE",
+      "source_ids": [
+        "intervention_events:PZ57-KRILL-OIL-SCHEDULE"
+      ],
+      "subject": "2026-11-23",
+      "action": "Sports Research Omega-3 Krill Oil",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Rg3 nasal spray · reported_schedule · 1–2 sprays per nostril per application, 3–4 applications daily · Patient's retrospective description of the schedule used during this course. Individual administration dates are unknown. · Retrospective course-level schedule · reported_schedule · patient_report · intervention_events:PZ57-RG3-SCHEDULE",
+      "source_ids": [
+        "intervention_events:PZ57-RG3-SCHEDULE"
+      ],
+      "subject": "2026-11-23",
+      "action": "Rg3 nasal spray",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Tolerin · single_dose · One injection; dose unknown · Historical approximate administration; not an exact-day report. No adverse event reported. Product identity and suspected toxicity unverified. · approximate retrospective month · reported_use · primary · intervention_events:PZ60-TOLERIN-1",
+      "source_ids": [
+        "intervention_events:PZ60-TOLERIN-1"
+      ],
+      "subject": "2026-11-23",
+      "action": "Tolerin",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-23 · Tolerin · single_dose · One injection; dose unknown · Historical approximate administration; not an exact-day report. No adverse event reported. Product identity and suspected toxicity unverified. · approximate retrospective month · reported_use · primary · intervention_events:PZ60-TOLERIN-2",
+      "source_ids": [
+        "intervention_events:PZ60-TOLERIN-2"
+      ],
+      "subject": "2026-11-23",
+      "action": "Tolerin",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "bowel_count": {
+    "date": "2026-11-23",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2026-11-23",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2-R70-20261117"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

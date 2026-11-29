@@ -1,0 +1,29 @@
+{
+  "date": "2025-01-05",
+  "source_week": "weeks/2024-12-30.html#day-2025-01-05",
+  "source_markdown": "weeks/2024-12-30.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "KPV",
+      "course_path": "courses/8966c892-354d-5983-94aa-30f80d74f64a.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "L-ornithine",
+      "course_path": "courses/41557d2d-c52f-5211-9795-33d352c0d841.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": null,
+  "daily_rating": null
+}

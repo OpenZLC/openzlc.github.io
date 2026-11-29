@@ -1,6 +1,6 @@
 # Clinical overview
 
-Revision 97 · Snapshot 2026-11-26
+Revision 99 · Snapshot 2026-11-26
 
 ## Patient overview
 
@@ -383,7 +383,7 @@ S3:728-731 · * 22: stop all fat consumption, only eat boiled rice, boiled egg w
 Sept:
 * liver and pancreas markers within normal range again, pain mostly disappeared […]
 
-## 2025-08-19 – 2025-09-04 · Liver and pancreatic enzyme normalization
+## 2025-08-19 – 2025-09-04 · Liver and pancreatic enzyme elevation on 19 August; normalized on 4 September
 
 Milestone
 

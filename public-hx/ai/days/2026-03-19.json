@@ -1,0 +1,104 @@
+{
+  "date": "2026-03-19",
+  "source_week": "weeks/2026-03-16.html#day-2026-03-19",
+  "source_markdown": "weeks/2026-03-16.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/8ec78b2c-81a2-5eba-88b2-da3757409124.html"
+    },
+    {
+      "label": "D-larazotide",
+      "course_path": "courses/cc92f604-5b8f-509e-a2c3-c47e79dead5f.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/195cec67-4ceb-5f59-a92e-e8d244ea1bc8.html"
+    },
+    {
+      "label": "Famotidine",
+      "course_path": "courses/ac82a88a-c849-518f-ab38-3fdf403d7d57.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/7818e72d-8bb6-529f-90b3-6ff87c19be74.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Magnesium oxide",
+      "course_path": "courses/267ac6eb-8bc0-581a-b003-44a39448de92.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 14:00 · Enterosgel · administration · 14 take enterosgel · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-5591-b83129aa",
+      "source_ids": [
+        "intervention_events:PZ57-S2-5591-b83129aa"
+      ],
+      "subject": "Enterosgel",
+      "action": "administration",
+      "clock_or_report_timestamp": "14:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Magnesium oxide · increase · 200 → 400 mg · inferred diary day · reported_change · primary · intervention_events:S2-L05576-E1",
+      "source_ids": [
+        "intervention_events:S2-L05576-E1"
+      ],
+      "subject": "Magnesium oxide",
+      "action": "increase",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · restart · inferred diary day · reported_use · primary · intervention_events:S2-L05601-E1",
+      "source_ids": [
+        "intervention_events:S2-L05601-E1"
+      ],
+      "subject": "Enterosgel",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-03-19",
+    "basis": "individual_entries",
+    "documented_count": 2,
+    "count_for_frequency": 2
+  },
+  "daily_rating": {
+    "period_start": "2026-03-19",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

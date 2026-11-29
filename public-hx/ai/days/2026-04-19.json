@@ -1,0 +1,84 @@
+{
+  "date": "2026-04-19",
+  "source_week": "weeks/2026-04-13.html#day-2026-04-19",
+  "source_markdown": "weeks/2026-04-13.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/8ec78b2c-81a2-5eba-88b2-da3757409124.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium acetyl-taurate",
+      "course_path": "courses/c9171bd1-6214-509e-a15d-fb8dd907ce6b.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Magnesium oxide",
+      "course_path": "courses/267ac6eb-8bc0-581a-b003-44a39448de92.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "KL-1333",
+      "course_path": "courses/e984f27a-8d8a-55ae-a8c5-498c4aacd719.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 18:27 · KL-1333 · administration · tiny test dose, probably <1 mg · 18.27 · vehicle: cellulose · inferred diary day · reported_use · primary · intervention_events:CUR-S2-ADM-6099",
+      "source_ids": [
+        "intervention_events:CUR-S2-ADM-6099"
+      ],
+      "subject": "KL-1333",
+      "action": "administration",
+      "clock_or_report_timestamp": "18:27"
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-04-19",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2026-04-19",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

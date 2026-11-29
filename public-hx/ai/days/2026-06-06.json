@@ -1,0 +1,71 @@
+{
+  "date": "2026-06-06",
+  "source_week": "weeks/2026-06-01.html#day-2026-06-06",
+  "source_markdown": "weeks/2026-06-01.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Lithium orotate",
+      "course_path": "courses/5ca14bc3-968a-555c-9969-dc4c77bd96ae.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "Vitamin B12",
+      "course_path": "courses/59ea5405-f7ba-52d8-a0f8-56ffd5eed2e6.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 02:30 · Lithium orotate · administration · 10 mg · day · reported_use · primary · intervention_events:PZ57-ADM-6881",
+      "source_ids": [
+        "intervention_events:PZ57-ADM-6881"
+      ],
+      "subject": "Lithium orotate",
+      "action": "administration",
+      "clock_or_report_timestamp": "02:30"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Lithium orotate · trial · 10 mg · inferred diary day · reported_use · primary · intervention_events:S2-L06894-E1",
+      "source_ids": [
+        "intervention_events:S2-L06894-E1"
+      ],
+      "subject": "Lithium orotate",
+      "action": "trial",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-06-06",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": null
+}

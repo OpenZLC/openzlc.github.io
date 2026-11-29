@@ -1,0 +1,113 @@
+{
+  "date": "2026-04-24",
+  "source_week": "weeks/2026-04-20.html#day-2026-04-24",
+  "source_markdown": "weeks/2026-04-20.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/8ec78b2c-81a2-5eba-88b2-da3757409124.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium acetyl-taurate",
+      "course_path": "courses/c9171bd1-6214-509e-a15d-fb8dd907ce6b.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Magnesium oxide",
+      "course_path": "courses/267ac6eb-8bc0-581a-b003-44a39448de92.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "KL-1333",
+      "course_path": "courses/a5840efa-3957-5202-98ac-0e903017f2a8.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 02:01 · KL-1333 · administration · very small test dose · 2.01 · vehicle: water · inferred diary day · reported_use · primary · intervention_events:CUR-S2-ADM-6184",
+      "source_ids": [
+        "intervention_events:CUR-S2-ADM-6184"
+      ],
+      "subject": "KL-1333",
+      "action": "administration",
+      "clock_or_report_timestamp": "02:01"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 14:57 · KL-1333 · administration · tiny, slightly larger dose · 14.57 · inferred diary day · reported_use · primary · intervention_events:CUR-S2-ADM-6193",
+      "source_ids": [
+        "intervention_events:CUR-S2-ADM-6193"
+      ],
+      "subject": "KL-1333",
+      "action": "administration",
+      "clock_or_report_timestamp": "14:57"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 19:42 · KL-1333 · administration · another tiny dose · 19.42 · inferred diary day · reported_use · primary · intervention_events:CUR-S2-ADM-6198",
+      "source_ids": [
+        "intervention_events:CUR-S2-ADM-6198"
+      ],
+      "subject": "KL-1333",
+      "action": "administration",
+      "clock_or_report_timestamp": "19:42"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · KL1333 · trial_summary · ≤1 mg · inferred diary day · source_account · source_account_reconciled · intervention_events:S2-L06203-E1",
+      "source_ids": [
+        "intervention_events:S2-L06203-E1"
+      ],
+      "subject": "KL1333",
+      "action": "trial_summary",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Copper bisglycinate · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L06203-E2",
+      "source_ids": [
+        "intervention_events:S2-L06203-E2"
+      ],
+      "subject": "Copper bisglycinate",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-04-24",
+    "basis": "individual_entries",
+    "documented_count": 2,
+    "count_for_frequency": 2
+  },
+  "daily_rating": null
+}

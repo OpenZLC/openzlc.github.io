@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-15",
+  "source_week": "weeks/2026-10-12.html#day-2026-10-15",
+  "source_markdown": "weeks/2026-10-12.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Adenosyl B12",
+      "course_path": "courses/6fc75e7f-06dc-53dc-bfe2-63d6a0ffcb32.html"
+    },
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/b983d52d-3a30-5358-be8a-4151438a3e4c.html"
+    },
+    {
+      "label": "Darvoni",
+      "course_path": "courses/76cbb139-c278-5a89-871b-c5efe0eecd7b.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "Thymogen",
+      "course_path": "courses/9bf09bae-e1d8-5d77-ae91-7375108f214c.html"
+    },
+    {
+      "label": "Vitamin B12",
+      "course_path": "courses/59ea5405-f7ba-52d8-a0f8-56ffd5eed2e6.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 06:00 · Aspirin · administration · 500 mg · 6 take 500mg aspirin + l-theanine · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-8655-7e1ea408",
+      "source_ids": [
+        "intervention_events:PZ57-S2-8655-7e1ea408"
+      ],
+      "subject": "Aspirin",
+      "action": "administration",
+      "clock_or_report_timestamp": "06:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · L-theanine · administration · 6 take 500mg aspirin + l-theanine · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-8655-dbde5ff1",
+      "source_ids": [
+        "intervention_events:PZ57-S2-8655-dbde5ff1"
+      ],
+      "subject": "L-theanine",
+      "action": "administration",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-10-15",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2026-10-15",
+    "score": 1.5,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.5
+    ]
+  }
+}

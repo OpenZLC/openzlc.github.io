@@ -1,0 +1,49 @@
+{
+  "date": "2024-08-21",
+  "source_week": "weeks/2024-08-19.html#day-2024-08-21",
+  "source_markdown": "weeks/2024-08-19.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Doxycycline",
+      "course_path": "courses/9f6044d9-9a71-5f6c-9789-571dbeade170.html"
+    },
+    {
+      "label": "Humic acid",
+      "course_path": "courses/b953c7e9-b9af-56d2-9bb6-cef5a9370d01.html"
+    },
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    },
+    {
+      "label": "NC broccoli extract",
+      "course_path": "courses/a9e44a7f-c831-51c1-ab58-d60e767a8dac.html"
+    },
+    {
+      "label": "NC F2 (testosterone-support preparation)",
+      "course_path": "courses/e0810802-3d11-5f02-8ece-8b0f19a94c3b.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-08-21",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-08-21",
+    "score": 4.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      4.0
+    ]
+  }
+}

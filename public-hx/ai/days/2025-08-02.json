@@ -1,0 +1,176 @@
+{
+  "date": "2025-08-02",
+  "source_week": "weeks/2025-07-28.html#day-2025-08-02",
+  "source_markdown": "weeks/2025-07-28.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Charcoal",
+      "course_path": "courses/6cef1b4e-9034-58fb-83b0-6b056ae419da.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/f6f1746b-4a32-5bb3-b0dc-03e8a10ee3c3.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/11a7e1ee-b31f-5cb5-9270-438599487ba8.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Modified citrus pectin",
+      "course_path": "courses/397e8511-cddd-58ea-9882-722a7e6051ff.html"
+    },
+    {
+      "label": "Na-R-ALA",
+      "course_path": "courses/4bd57dd7-01f8-5fca-ad96-0b2d5bfdbe28.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/12d343a3-e968-53d5-a42c-5c81d4bdaa0c.html"
+    },
+    {
+      "label": "Spermidine",
+      "course_path": "courses/fe93434e-a34d-5b78-a5e1-ae0fb1335b21.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 13:00 · Enterosgel · administration · 13 take enterosgel and KPV to ward off herx crash · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-923-b83129aa",
+      "source_ids": [
+        "intervention_events:PZ57-S2-923-b83129aa"
+      ],
+      "subject": "Enterosgel",
+      "action": "administration",
+      "clock_or_report_timestamp": "13:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 16:40 · Modified citrus pectin · administration · 2.2 g · 16.40 take 2.2g MCP · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-925-5f2fecaf",
+      "source_ids": [
+        "intervention_events:PZ57-S2-925-5f2fecaf"
+      ],
+      "subject": "Modified citrus pectin",
+      "action": "administration",
+      "clock_or_report_timestamp": "16:40"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · KPV · administration · 13 take enterosgel and KPV to ward off herx crash · timed diary entry; reconstructed calendar day · reported_use · primary · intervention_events:PZ57-S2-923-1dd4afe1",
+      "source_ids": [
+        "intervention_events:PZ57-S2-923-1dd4afe1"
+      ],
+      "subject": "KPV",
+      "action": "administration",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · increase · 2× from 1× · inferred diary day · reported_change · primary · intervention_events:S2-L00919-E1",
+      "source_ids": [
+        "intervention_events:S2-L00919-E1"
+      ],
+      "subject": "Enterosgel",
+      "action": "increase",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · KPV · restart · 2×/day · inferred diary day · reported_use · primary · intervention_events:S2-L00919-E2",
+      "source_ids": [
+        "intervention_events:S2-L00919-E2"
+      ],
+      "subject": "KPV",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Nicotine patch · timing · inferred diary day · reported_change · primary · intervention_events:S2-L00919-E3",
+      "source_ids": [
+        "intervention_events:S2-L00919-E3"
+      ],
+      "subject": "Nicotine patch",
+      "action": "timing",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Acacia · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L00919-E4",
+      "source_ids": [
+        "intervention_events:S2-L00919-E4"
+      ],
+      "subject": "Acacia",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Modified citrus pectin · dose · 2 g · inferred diary day · reported_use · primary · intervention_events:S2-L00919-E5",
+      "source_ids": [
+        "intervention_events:S2-L00919-E5"
+      ],
+      "subject": "Modified citrus pectin",
+      "action": "dose",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · increase · 2 x 7.5 g · day · source_account · corroborating · intervention_events:S3:T:689:1",
+      "source_ids": [
+        "intervention_events:S3:T:689:1"
+      ],
+      "subject": "Enterosgel",
+      "action": "increase",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-08-02",
+    "basis": "daily_total",
+    "documented_count": 3,
+    "count_for_frequency": 3
+  },
+  "daily_rating": {
+    "period_start": "2025-08-02",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

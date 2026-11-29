@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-20",
+  "source_week": "weeks/2026-11-16.html#day-2026-11-20",
+  "source_markdown": "weeks/2026-11-16.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 21:15 · Aspirin · administration · 500 mg · 21.15 take aspirin 500mg · explicit date and time · reported_use · primary · intervention_events:R70-A-053",
+      "source_ids": [
+        "intervention_events:R70-A-053"
+      ],
+      "subject": "Aspirin",
+      "action": "administration",
+      "clock_or_report_timestamp": "21:15"
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-20 · NADH · last_dose · Inclusive date supplied in the reviewer correction. · day; reviewer correction · reported_boundary · primary · intervention_events:PZ14-NADH-first-last",
+      "source_ids": [
+        "intervention_events:PZ14-NADH-first-last"
+      ],
+      "subject": "2026-11-20",
+      "action": "NADH",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-20 · NADH · last_dose · Inclusive date supplied in the reviewer correction. · day; reviewer correction · reported_boundary · primary · intervention_events:PZ14-NADH-retrial-last",
+      "source_ids": [
+        "intervention_events:PZ14-NADH-retrial-last"
+      ],
+      "subject": "2026-11-20",
+      "action": "NADH",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2026-11-20 · NADH · start · Inclusive date supplied in the reviewer correction. · day; reviewer correction · reported_boundary · primary · intervention_events:PZ14-NADH-start",
+      "source_ids": [
+        "intervention_events:PZ14-NADH-start"
+      ],
+      "subject": "2026-11-20",
+      "action": "NADH",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "bowel_count": {
+    "date": "2026-11-20",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2026-11-20",
+    "score": 1.9,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2-R70-20261117"
+    ],
+    "recorded_values": [
+      1.9
+    ]
+  }
+}

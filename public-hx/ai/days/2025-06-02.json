@@ -1,0 +1,73 @@
+{
+  "date": "2025-06-02",
+  "source_week": "weeks/2025-06-02.html#day-2025-06-02",
+  "source_markdown": "weeks/2025-06-02.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Burdock root",
+      "course_path": "courses/3921aa27-043d-5a8a-831f-11b7692294b9.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Spermidine",
+      "course_path": "courses/24860d76-4210-5b8d-a070-92ceb16d15f6.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/7c95e212-d8b3-50db-a88a-f99fb8269bb4.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-06-02",
+    "basis": "daily_total",
+    "documented_count": 0,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-06-02",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

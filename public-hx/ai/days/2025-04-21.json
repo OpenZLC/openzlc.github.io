@@ -1,0 +1,140 @@
+{
+  "date": "2025-04-21",
+  "source_week": "weeks/2025-04-21.html#day-2025-04-21",
+  "source_markdown": "weeks/2025-04-21.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "1-MNA",
+      "course_path": "courses/pz57-1mna-march.html"
+    },
+    {
+      "label": "Acacia fibre",
+      "course_path": "courses/0300e233-10eb-5810-b1fb-4c2792e1f985.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Berberine phytosome",
+      "course_path": "courses/pz59-berbevis-march30.html"
+    },
+    {
+      "label": "Bromelain",
+      "course_path": "courses/87cc12f7-6958-5620-a4de-f0a4ff1ad395.html"
+    },
+    {
+      "label": "Burdock root",
+      "course_path": "courses/3921aa27-043d-5a8a-831f-11b7692294b9.html"
+    },
+    {
+      "label": "Citrulline",
+      "course_path": "courses/691ea554-c42b-5dfc-878d-c3038b3032cc.html"
+    },
+    {
+      "label": "Clay minerals",
+      "course_path": "courses/5b736977-ac50-5b88-98aa-4ee352c32801.html"
+    },
+    {
+      "label": "CranRich",
+      "course_path": "courses/04457c8b-3d82-5318-afe6-8aeaa048a88c.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Memantine",
+      "course_path": "courses/44c6d6b6-7a07-5f35-8221-508dbac9bb35.html"
+    },
+    {
+      "label": "Molybdenum",
+      "course_path": "courses/3359045c-a537-5893-9a4e-64df4910c4a3.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/c78530b3-df04-52f9-8b44-5041c9a09bc2.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "ProdromeGlia plasmalogens",
+      "course_path": "courses/aae1c13f-6162-5c2d-8d4c-1e3c332a9a5e.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Specialized pro-resolving mediators (SPMs)",
+      "course_path": "courses/b90734f1-7424-5c4b-8089-cdc9a6ff9207.html"
+    },
+    {
+      "label": "SS-31",
+      "course_path": "courses/52d5fecc-9cdc-5821-809b-15e037443e12.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-04-21T14:47:03+02:00 · SS-31 · dose_taken · 25 mg · consecutive_sequence_aligned_to_dated_posts · reported_use · primary · intervention_events:S1-C35054-1",
+      "source_ids": [
+        "intervention_events:S1-C35054-1"
+      ],
+      "subject": "SS-31",
+      "action": "dose_taken",
+      "clock_or_report_timestamp": "2025-04-21T14:47:03+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-04-21T14:47:38+02:00 · Magnesium L-threonate · missed · evening · consecutive_sequence_aligned_to_dated_posts · omission_or_hold · primary · intervention_events:PZ73-S1-L35068-FL4-089d2d33",
+      "source_ids": [
+        "intervention_events:PZ73-S1-L35068-FL4-089d2d33"
+      ],
+      "subject": "Magnesium L-threonate",
+      "action": "missed",
+      "clock_or_report_timestamp": "2025-04-21T14:47:38+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-04-21T14:47:38+02:00 · Glycine · missed · evening · consecutive_sequence_aligned_to_dated_posts · omission_or_hold · primary · intervention_events:PZ73-S1-L35068-FL4-48ef78ec",
+      "source_ids": [
+        "intervention_events:PZ73-S1-L35068-FL4-48ef78ec"
+      ],
+      "subject": "Glycine",
+      "action": "missed",
+      "clock_or_report_timestamp": "2025-04-21T14:47:38+02:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2025-04-21",
+    "basis": "daily_total",
+    "documented_count": 0,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-04-21",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

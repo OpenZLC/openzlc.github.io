@@ -1,0 +1,44 @@
+{
+  "date": "2024-10-26",
+  "source_week": "weeks/2024-10-21.html#day-2024-10-26",
+  "source_markdown": "weeks/2024-10-21.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "NC NADH-containing formulation (composition unverified)",
+      "course_path": "courses/a070ea34-22cf-5ff7-a89b-0d5e45914b69.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2024-10-26T23:53:46+02:00 · slow-release NADH · restart · Restart reported the following evening; time and quantity unrecorded. · day inferred from “last night” in October 26 message · reported_use · primary · intervention_events:S1-DIRECT-1899",
+      "source_ids": [
+        "intervention_events:S1-DIRECT-1899"
+      ],
+      "subject": "slow-release NADH",
+      "action": "restart",
+      "clock_or_report_timestamp": "2024-10-26T23:53:46+02:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2024-10-26",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-10-26",
+    "score": 3.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      3.0
+    ]
+  }
+}

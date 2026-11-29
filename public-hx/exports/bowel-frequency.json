@@ -1,5 +1,5 @@
 {
-  "revision_id": "Revision 97",
+  "revision_id": "Revision 99",
   "from": "2026-10-25",
   "through": "2026-11-23",
   "unit": "bowel movements",
@@ -16,156 +16,187 @@
     {
       "date": "2026-10-25",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-10-26",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-10-27",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-10-28",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-10-29",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-10-30",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-10-31",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-01",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-02",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-03",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-04",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-05",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-06",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-07",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-08",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-09",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-10",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-11",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-12",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-13",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-14",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-15",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-16",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-17",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-18",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-19",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-20",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-21",
       "basis": "zero_by_omission",
-      "documented_count": 0
+      "documented_count": null,
+      "count_for_frequency": 0
     },
     {
       "date": "2026-11-22",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     },
     {
       "date": "2026-11-23",
       "basis": "individual_entries",
-      "documented_count": 1
+      "documented_count": 1,
+      "count_for_frequency": 1
     }
   ],
   "method": "In systematic S1/S2 diaries and their dated continuations a missing BM entry counts as zero according to the logging convention. The older 2024 S5 checklist did not systematically track bowel frequency: an omitted entry is unknown, not zero. A recorded daily total supersedes individual entries. Explicitly uncertain, untracked or conflicting counts are excluded. Dates with no diary are excluded and are never assigned zero.",
   "coverage": "Only diary-covered dates; untracked older S5 dates are excluded. Zero by omission applies only to systematic S1/S2 diaries and their dated continuations.",
+  "daily_count_fields": "documented_count is directly recorded or quantified; count_for_frequency includes the systematic diary zero-by-omission convention. Null means not directly quantified.",
   "source_methods": [
     "structured stool daily summaries",
     "individual BM entries",

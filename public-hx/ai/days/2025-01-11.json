@@ -1,0 +1,58 @@
+{
+  "date": "2025-01-11",
+  "source_week": "weeks/2025-01-06.html#day-2025-01-11",
+  "source_markdown": "weeks/2025-01-06.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Arterosil",
+      "course_path": "courses/8c636a83-7482-53d6-826d-2e6a3c964b69.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/96d6cecd-250d-5066-87ec-221140b39aee.html"
+    },
+    {
+      "label": "Glutathione",
+      "course_path": "courses/0f2a4e91-62fb-561a-a729-30ab3c6f3d31.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/92a56ae9-69e0-589d-9026-317b41a6dd28.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/8966c892-354d-5983-94aa-30f80d74f64a.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "L-carnitine",
+      "course_path": "courses/af734740-7545-53af-9e9f-00fc2921f613.html"
+    },
+    {
+      "label": "L-ornithine",
+      "course_path": "courses/41557d2d-c52f-5211-9795-33d352c0d841.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-01-11",
+    "basis": "no_confirmed_count",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": null
+}

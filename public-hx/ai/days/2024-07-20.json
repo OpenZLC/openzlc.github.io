@@ -1,0 +1,54 @@
+{
+  "date": "2024-07-20",
+  "source_week": "weeks/2024-07-15.html#day-2024-07-20",
+  "source_markdown": "weeks/2024-07-15.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · DEKA · stop · Supply exhausted. Exact final dose is unspecified. · explicit calendar day; time if stated in note · reported_boundary · primary · intervention_events:S5-E-AX14-1",
+      "source_ids": [
+        "intervention_events:S5-E-AX14-1"
+      ],
+      "subject": "DEKA",
+      "action": "stop",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Peach · diet · Őszibarack specifically denotes peach. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AX14-2",
+      "source_ids": [
+        "intervention_events:S5-E-AX14-2"
+      ],
+      "subject": "Peach",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-07-20",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-07-20",
+    "score": 2.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      2.0
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-03",
+  "source_week": "weeks/2026-11-02.html#day-2026-11-03",
+  "source_markdown": "weeks/2026-11-02.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/b983d52d-3a30-5358-be8a-4151438a3e4c.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/pz67-rupatadine-in-use-by-2026-10-16.html"
+    },
+    {
+      "label": "Thymogen",
+      "course_path": "courses/9bf09bae-e1d8-5d77-ae91-7375108f214c.html"
+    },
+    {
+      "label": "Velpanat",
+      "course_path": "courses/1a4bc091-e430-5bac-be0f-576c927c1f77.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Thymogen · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L08942-E1",
+      "source_ids": [
+        "intervention_events:S2-L08942-E1"
+      ],
+      "subject": "Thymogen",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-11-03",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2026-11-03",
+    "score": 1.6,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.6
+    ]
+  }
+}

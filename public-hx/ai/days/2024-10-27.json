@@ -1,0 +1,33 @@
+{
+  "date": "2024-10-27",
+  "source_week": "weeks/2024-10-21.html#day-2024-10-27",
+  "source_markdown": "weeks/2024-10-21.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "NC NADH-containing formulation (composition unverified)",
+      "course_path": "courses/a070ea34-22cf-5ff7-a89b-0d5e45914b69.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-10-27",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-10-27",
+    "score": 4.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      4.0
+    ]
+  }
+}

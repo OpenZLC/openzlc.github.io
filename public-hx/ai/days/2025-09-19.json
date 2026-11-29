@@ -1,0 +1,108 @@
+{
+  "date": "2025-09-19",
+  "source_week": "weeks/2025-09-15.html#day-2025-09-19",
+  "source_markdown": "weeks/2025-09-15.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/886577a8-0201-5ae0-bcda-ad78a6252ea1.html"
+    },
+    {
+      "label": "Enterosgel",
+      "course_path": "courses/195cec67-4ceb-5f59-a92e-e8d244ea1bc8.html"
+    },
+    {
+      "label": "Famotidine",
+      "course_path": "courses/204d1260-3a6c-501d-b82a-d498707b57b4.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/5976e02c-8945-5844-b123-b94b67e74f05.html"
+    },
+    {
+      "label": "Meldonium",
+      "course_path": "courses/f6b0b188-ac00-558b-9ba5-d17ee4d490ee.html"
+    },
+    {
+      "label": "PHGG",
+      "course_path": "courses/dfccdbca-2be2-58a0-a27f-a6c09bd6bad2.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/ab29154e-fcde-5cfb-8416-da3013ce002e.html"
+    },
+    {
+      "label": "Magnosolv",
+      "course_path": "courses/37839629-0d78-5a32-98bb-0ae11b241763.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Enterosgel · start · ½ spoon evening · inferred diary day · reported_use · primary · intervention_events:S2-L02101-E1",
+      "source_ids": [
+        "intervention_events:S2-L02101-E1"
+      ],
+      "subject": "Enterosgel",
+      "action": "start",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Vitamin D3/K2 · ran_out · inferred diary day · omission_or_hold · primary · intervention_events:S2-L02101-E2",
+      "source_ids": [
+        "intervention_events:S2-L02101-E2"
+      ],
+      "subject": "Vitamin D3/K2",
+      "action": "ran_out",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · PHGG · miss · evening · inferred diary day · omission_or_hold · primary · intervention_events:S2-L02101-E3",
+      "source_ids": [
+        "intervention_events:S2-L02101-E3"
+      ],
+      "subject": "PHGG",
+      "action": "miss",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-09-19",
+    "basis": "daily_total",
+    "documented_count": 2,
+    "count_for_frequency": 2
+  },
+  "daily_rating": {
+    "period_start": "2025-09-19",
+    "score": 1.8,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.8
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2024-06-30",
+  "source_week": "weeks/2024-06-24.html#day-2024-06-30",
+  "source_markdown": "weeks/2024-06-24.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Alginite",
+      "course_path": "courses/4a289d25-8c41-51aa-94be-f0f906db3cef.html"
+    },
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Breakfast meal · diet · 7 egg yolks (ts) and blueberries. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AD17-1",
+      "source_ids": [
+        "intervention_events:S5-E-AD17-1"
+      ],
+      "subject": "Breakfast meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Lunch meal · diet · 7 raw egg yolks (ts) and blueberries. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AD18-1",
+      "source_ids": [
+        "intervention_events:S5-E-AD18-1"
+      ],
+      "subject": "Lunch meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Dinner meal · diet · 6 egg yolks (ts). · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AD19-1",
+      "source_ids": [
+        "intervention_events:S5-E-AD19-1"
+      ],
+      "subject": "Dinner meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · H2 (route and units unspecified) · reported_use · 2 + 1 · The history separately mentions molecular hydrogen inhalation, but this cell does not identify its route or units. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AD22-1",
+      "source_ids": [
+        "intervention_events:S5-E-AD22-1"
+      ],
+      "subject": "H2 (route and units unspecified)",
+      "action": "reported_use",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Kender+ · reported_use · Administration recorded at 12:30 in the narrative, followed by symptoms. Quantity unstated. · explicit narrative date or previous-day recollection · reported_use · primary · intervention_events:S5-E-NARRATIVE-AD15-3",
+      "source_ids": [
+        "intervention_events:S5-E-NARRATIVE-AD15-3"
+      ],
+      "subject": "Kender+",
+      "action": "reported_use",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-06-30",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-06-30",
+    "score": 4.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      4.0
+    ]
+  }
+}

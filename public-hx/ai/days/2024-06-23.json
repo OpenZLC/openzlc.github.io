@@ -1,0 +1,58 @@
+{
+  "date": "2024-06-23",
+  "source_week": "weeks/2024-06-17.html#day-2024-06-23",
+  "source_markdown": "weeks/2024-06-17.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Alginite",
+      "course_path": "courses/4a289d25-8c41-51aa-94be-f0f906db3cef.html"
+    },
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Daily food · diet · Breakfast skipped. Other food was usual, with fresh goat cheese. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-W23-1",
+      "source_ids": [
+        "intervention_events:S5-E-W23-1"
+      ],
+      "subject": "Daily food",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Breakfast · missed · Meal explicitly skipped. · explicit calendar day; time if stated in note · omission_or_hold · primary · intervention_events:S5-E-W23-2",
+      "source_ids": [
+        "intervention_events:S5-E-W23-2"
+      ],
+      "subject": "Breakfast",
+      "action": "missed",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-06-23",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-06-23",
+    "score": 5.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      5.0
+    ]
+  }
+}

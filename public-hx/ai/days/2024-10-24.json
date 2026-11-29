@@ -1,0 +1,28 @@
+{
+  "date": "2024-10-24",
+  "source_week": "weeks/2024-10-21.html#day-2024-10-24",
+  "source_markdown": "weeks/2024-10-21.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-10-24",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-10-24",
+    "score": 3.0,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      3.0
+    ]
+  }
+}

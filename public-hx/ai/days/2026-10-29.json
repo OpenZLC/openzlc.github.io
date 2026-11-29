@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-29",
+  "source_week": "weeks/2026-10-26.html#day-2026-10-29",
+  "source_markdown": "weeks/2026-10-26.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Copper bisglycinate",
+      "course_path": "courses/b983d52d-3a30-5358-be8a-4151438a3e4c.html"
+    },
+    {
+      "label": "Darvoni",
+      "course_path": "courses/76cbb139-c278-5a89-871b-c5efe0eecd7b.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Methylfolate (5-MTHF)",
+      "course_path": "courses/951b6402-ebd0-51d7-b85f-d2c662d1ed19.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Riboflavin (vitamin B2)",
+      "course_path": "courses/d096fddb-7998-5e78-aa87-c688ca00241e.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/pz67-rupatadine-in-use-by-2026-10-16.html"
+    },
+    {
+      "label": "Thymogen",
+      "course_path": "courses/9bf09bae-e1d8-5d77-ae91-7375108f214c.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-10-29",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": null
+}

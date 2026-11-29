@@ -1,0 +1,57 @@
+{
+  "date": "2025-09-02",
+  "source_week": "weeks/2025-09-01.html#day-2025-09-02",
+  "source_markdown": "weeks/2025-09-01.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/7c72146b-04d5-5b08-97c7-270bbd0b42bc.html"
+    },
+    {
+      "label": "Ivabradine",
+      "course_path": "courses/665ec725-8ce1-565a-b72e-479f93f2cc34.html"
+    },
+    {
+      "label": "Magnesium bisglycinate",
+      "course_path": "courses/12201a12-fb5b-593b-a27e-fd25ba83bb98.html"
+    },
+    {
+      "label": "Potassium chloride",
+      "course_path": "courses/4981417b-8ddc-5fe8-af16-93d42d1cec97.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/2a96366c-8b27-50f7-bd57-f3b7df4c2204.html"
+    },
+    {
+      "label": "Zinc L-carnosine",
+      "course_path": "courses/ab29154e-fcde-5cfb-8416-da3013ce002e.html"
+    }
+  ],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2025-09-02",
+    "basis": "daily_total",
+    "documented_count": 0,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2025-09-02",
+    "score": 1.8,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S2"
+    ],
+    "recorded_values": [
+      1.8
+    ]
+  }
+}

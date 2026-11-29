@@ -1,0 +1,177 @@
+{
+  "date": "2025-03-30",
+  "source_week": "weeks/2025-03-24.html#day-2025-03-30",
+  "source_markdown": "weeks/2025-03-24.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "1-MNA",
+      "course_path": "courses/pz57-1mna-march.html"
+    },
+    {
+      "label": "Berberine HCl",
+      "course_path": "courses/4782338b-197d-57d6-9075-647bd45ff8ba.html"
+    },
+    {
+      "label": "Berberine phytosome",
+      "course_path": "courses/pz59-berbevis-march30.html"
+    },
+    {
+      "label": "BioFisetin",
+      "course_path": "courses/3659a7af-bcb9-507a-8bd8-64a8302aa81d.html"
+    },
+    {
+      "label": "Bromelain",
+      "course_path": "courses/87cc12f7-6958-5620-a4de-f0a4ff1ad395.html"
+    },
+    {
+      "label": "CranRich",
+      "course_path": "courses/04457c8b-3d82-5318-afe6-8aeaa048a88c.html"
+    },
+    {
+      "label": "DHM",
+      "course_path": "courses/859faff3-2aab-53b8-87aa-3b3b5a7f429d.html"
+    },
+    {
+      "label": "Glycine",
+      "course_path": "courses/b18276f0-d233-5c69-b121-6044de8ec4df.html"
+    },
+    {
+      "label": "KPV",
+      "course_path": "courses/5c6972f8-f974-5e54-9a8b-28a587a1baf5.html"
+    },
+    {
+      "label": "Magnesium L-threonate",
+      "course_path": "courses/594be1d6-1907-56b4-80ff-4d98451cf176.html"
+    },
+    {
+      "label": "Molybdenum",
+      "course_path": "courses/3359045c-a537-5893-9a4e-64df4910c4a3.html"
+    },
+    {
+      "label": "NC broccoli extract",
+      "course_path": "courses/2e069d4e-1649-50c2-be72-67737eab2630.html"
+    },
+    {
+      "label": "NC curcumin",
+      "course_path": "courses/41bfe325-edd8-528d-80ff-e98eef20ad6f.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/c78530b3-df04-52f9-8b44-5041c9a09bc2.html"
+    },
+    {
+      "label": "Nicotine patch",
+      "course_path": "courses/0eb7330a-27a7-55df-a6fc-dd75cdc971b0.html"
+    },
+    {
+      "label": "Omega-3",
+      "course_path": "courses/fc27a15d-b43f-5394-9bc4-49641d4ceeb9.html"
+    },
+    {
+      "label": "Rupatadine",
+      "course_path": "courses/74d6aeb5-fc24-577f-bb7f-b1d9194c40a9.html"
+    },
+    {
+      "label": "Specialized pro-resolving mediators (SPMs)",
+      "course_path": "courses/b90734f1-7424-5c4b-8089-cdc9a6ff9207.html"
+    },
+    {
+      "label": "PEA/luteolin",
+      "course_path": "courses/183acef1-e435-508e-b7eb-c6eb79920861.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · PEA/luteolin · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30213-1",
+      "source_ids": [
+        "intervention_events:S1-C30213-1"
+      ],
+      "subject": "PEA/luteolin",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · SPMs · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30213-2",
+      "source_ids": [
+        "intervention_events:S1-C30213-2"
+      ],
+      "subject": "SPMs",
+      "action": "restart",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-30T12:32:28+02:00 · Bromelain · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30182-1",
+      "source_ids": [
+        "intervention_events:S1-C30182-1"
+      ],
+      "subject": "Bromelain",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-30T12:32:28+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-30T12:32:28+02:00 · KPV · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30182-2",
+      "source_ids": [
+        "intervention_events:S1-C30182-2"
+      ],
+      "subject": "KPV",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-30T12:32:28+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-30T12:32:28+02:00 · Omega-3 · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30182-3",
+      "source_ids": [
+        "intervention_events:S1-C30182-3"
+      ],
+      "subject": "Omega-3",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-30T12:32:28+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-30T12:32:28+02:00 · Glycine · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30182-4",
+      "source_ids": [
+        "intervention_events:S1-C30182-4"
+      ],
+      "subject": "Glycine",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-30T12:32:28+02:00"
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · 2025-03-30T12:32:28+02:00 · Magtein · restart · previous_day_reporting_convention · reported_use · primary · intervention_events:S1-C30182-5",
+      "source_ids": [
+        "intervention_events:S1-C30182-5"
+      ],
+      "subject": "Magtein",
+      "action": "restart",
+      "clock_or_report_timestamp": "2025-03-30T12:32:28+02:00"
+    }
+  ],
+  "bowel_count": {
+    "date": "2025-03-30",
+    "basis": "daily_total",
+    "documented_count": 2,
+    "count_for_frequency": 2
+  },
+  "daily_rating": {
+    "period_start": "2025-03-30",
+    "score": 1.5,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S1"
+    ],
+    "recorded_values": [
+      1.5
+    ]
+  }
+}

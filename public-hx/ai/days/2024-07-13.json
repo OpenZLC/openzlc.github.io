@@ -1,0 +1,64 @@
+{
+  "date": "2024-07-13",
+  "source_week": "weeks/2024-07-08.html#day-2024-07-13",
+  "source_markdown": "weeks/2024-07-08.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [
+    {
+      "label": "Inulin",
+      "course_path": "courses/93b6d95c-c17b-579d-9bb4-4dfe2997a757.html"
+    }
+  ],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Breakfast meal · diet · Same breakfast as previously recorded. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AQ17-1",
+      "source_ids": [
+        "intervention_events:S5-E-AQ17-1"
+      ],
+      "subject": "Breakfast meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Lunch meal · diet · Same lunch as previously recorded. · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AQ18-1",
+      "source_ids": [
+        "intervention_events:S5-E-AQ18-1"
+      ],
+      "subject": "Lunch meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    },
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Dinner meal · diet · Eggs omitted. Only carrot and coconut oil (ko). · explicit calendar day; time if stated in note · reported_use · primary · intervention_events:S5-E-AQ19-1",
+      "source_ids": [
+        "intervention_events:S5-E-AQ19-1"
+      ],
+      "subject": "Dinner meal",
+      "action": "diet",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2024-07-13",
+    "basis": "not_tracked",
+    "documented_count": null,
+    "count_for_frequency": null
+  },
+  "daily_rating": {
+    "period_start": "2024-07-13",
+    "score": 4.5,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "S5"
+    ],
+    "recorded_values": [
+      4.5
+    ]
+  }
+}
