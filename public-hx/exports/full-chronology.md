@@ -1,6 +1,6 @@
 # Event chronology
 
-Revision Revision 95 · Snapshot 2026-11-26
+Revision 97 · Snapshot 2026-11-26
 
 ## 2021-06 · Vaccination and surgery
 
