@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: openzlc.github.io
+  baseUrl: openzlc.github.io/vault
   ignorePatterns:
     - private
     - templates

@@ -1,5 +1,5 @@
 ---
-title: OpenZLC
+title: OpenZLC Knowledge Vault
 ---
 This is a collection of knowledge on COVID, Long COVID, ME/CFS, health optimization, longevity, and other related topics based on latest research, hard-to-find expert opinion and my own and friends' anecdotes from extensive experiments.
 

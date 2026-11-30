@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#141816">
+  <meta name="description" content="An index of sites.">
+  <title>Index</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #141816;
+      --text: #e7e3d6;
+      --muted: #a3a69b;
+      --line: #373e35;
+      --accent: #bca575;
+      --hover: #1d241e;
+      --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+      --serif: Georgia, 'Times New Roman', serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 48px 28px;
+      font-family: var(--mono);
+      -webkit-font-smoothing: antialiased;
+    }
+    main { width: min(100%, 640px); }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .sigil {
+      display: flex;
+      align-items: center;
+      color: var(--accent);
+      font-size: 12px;
+      letter-spacing: .16em;
+    }
+    .edition {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+.hero {
+  padding: 44px 0 45px;
+}
+
+.hero-epigraph {
+  margin: 0;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.hero-quote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(20px, 4vw, 28px);
+  line-height: 1.5;
+  letter-spacing: -.015em;
+  white-space: pre-line;
+  color: var(--text);
+  margin: 0;
+}
+
+.hero-attribution {
+  margin-top: 16px;
+  text-align: right;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .035em;
+  color: var(--muted);
+  opacity: .8;
+}
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(32px, 12vw, 64px);
+      line-height: .92;
+      letter-spacing: -.065em;
+      margin: 0;
+    }
+    h1 span { color: var(--accent); }
+    .nav-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 15px;
+    }
+    .nav-label::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+    }
+    nav { border-top: 1px solid var(--line); }
+    .destination {
+      position: relative;
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 15px;
+      min-height: 94px;
+      padding: 18px 14px 18px 0;
+      border-bottom: 1px solid var(--line);
+      color: inherit;
+      text-decoration: none;
+      transition: background-color .18s, color .18s, padding .18s;
+    }
+    .destination:hover, .destination:focus-visible {
+      background: var(--hover);
+      padding-left: 12px;
+      color: var(--accent);
+    }
+    .destination:focus-visible {
+      outline: 1px solid var(--accent);
+      outline-offset: -1px;
+    }
+    .number {
+      font-size: 11px;
+      letter-spacing: .07em;
+      color: var(--accent);
+      align-self: start;
+      margin-top: 7px;
+    }
+    .destination-name {
+      display: block;
+      font-family: var(--serif);
+      font-size: 30px;
+      line-height: 1.05;
+      font-weight: 400;
+      letter-spacing: -.035em;
+    }
+    .destination-path {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .035em;
+      margin-top: 8px;
+    }
+    .arrow {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      transition: transform .18s;
+    }
+    .destination:hover .arrow, .destination:focus-visible .arrow {
+      transform: translateX(3px);
+    }
+    .endmark {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 24px;
+      gap: 4px;
+    }
+    .endmark span { width: 4px; height: 4px; background: var(--line); }
+    .endmark span:last-child { background: var(--accent); }
+    @media (max-width: 420px) {
+      body { padding: 32px 22px; }
+      .hero { padding: 46px 0 38px; }
+      .destination { grid-template-columns: 26px minmax(0, 1fr) auto; gap: 10px; }
+      .destination-name { font-size: 28px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div class="sigil">
+        <span>OpenZLC</span>
+      </div>
+      <span class="edition">00 / Index</span>
+    </header>
+
+    <section class="hero" aria-label="Epigraph">
+      <figure class="hero-epigraph">
+        <blockquote class="hero-quote">To suffer woes which Hope thinks infinite;
+To forgive wrongs darker than death or night;
+To defy Power, which seems omnipotent.</blockquote>
+        <figcaption class="hero-attribution">
+          — Percy Bysshe Shelley
+        </figcaption>
+      </figure>
+    </section>
+
+    <h2 class="nav-label" id="destinations">Destinations</h2>
+    <nav aria-labelledby="destinations">
+      <a class="destination" href="./vault/">
+        <span class="number" aria-hidden="true">01</span>
+        <span><span class="destination-name">Knowledge Vault</span><span class="destination-path">/vault</span></span>
+        <svg class="arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 7h10v2H2z M8 3h2v2H8z M10 5h2v2h-2z M12 7h2v2h-2z M10 9h2v2h-2z M8 11h2v2H8z"/></svg>
+      </a>
+      <a class="destination" href="./hx/">
+        <span class="number" aria-hidden="true">02</span>
+        <span><span class="destination-name">Clinical History</span><span class="destination-path">/hx</span></span>
+        <svg class="arrow" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 7h10v2H2z M8 3h2v2H8z M10 5h2v2h-2z M12 7h2v2h-2z M10 9h2v2h-2z M8 11h2v2H8z"/></svg>
+      </a>
+      <!-- For a future site, duplicate a destination link and update its number, label, and href. -->
+    </nav>
+
+    <div class="endmark" aria-hidden="true"><span></span><span></span><span></span></div>
+  </main>
+</body>
+</html>
