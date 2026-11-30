@@ -7,6 +7,22 @@
   "course_windows": [],
   "observation_date_actions": [],
   "reporting_date_actions": [],
-  "bowel_count": null,
-  "daily_rating": null
+  "bowel_count": {
+    "date": "2026-11-25",
+    "basis": "zero_by_omission",
+    "documented_count": null,
+    "count_for_frequency": 0
+  },
+  "daily_rating": {
+    "period_start": "2026-11-25",
+    "score": 1.8,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "import-source:b5be9156effa731c579423ae89997ae4"
+    ],
+    "recorded_values": [
+      1.8
+    ]
+  }
 }

@@ -2638,8 +2638,8 @@
       "id": "interval-status-18",
       "after": "context_cards:CTX-021",
       "from": "2026-10-27",
-      "through": "2026-11-23",
-      "heading": "27 Oct 2026 \u2013 23 Nov 2026",
+      "through": "2026-11-30",
+      "heading": "27 Oct 2026 \u2013 30 Nov 2026",
       "event_anchor": "2026-10-19",
       "boundary_reason": "Separate the two clonazepam trial dates, 19 and 26 October, from the post-trial interval.",
       "metrics": [
@@ -2647,39 +2647,93 @@
           "source": "score",
           "title": "Mean daily rating",
           "value": "1.70 / 10",
-          "coverage": "20 rated days",
+          "coverage": "23 rated days",
           "link": "scores.html",
           "domain": "function",
           "numeric": 1.7,
           "rating_first": "2026-10-28",
-          "rating_last": "2026-11-23"
+          "rating_last": "2026-11-26"
+        },
+        {
+          "source": "watch_sleep",
+          "title": "Watch-measured sleep",
+          "value": "6 h 07 min/night",
+          "coverage": "7 measured nights",
+          "link": "wearable.html#chart-sleep",
+          "domain": "sleep",
+          "numeric": 367.3666666666667
+        },
+        {
+          "source": "watch_deep",
+          "title": "Deep sleep",
+          "value": "1 h 15 min/night",
+          "coverage": "7 staged nights",
+          "link": "wearable.html#chart-sleep",
+          "domain": "sleep",
+          "numeric": 74.60000000000001
+        },
+        {
+          "source": "heart_rate",
+          "title": "Sampled heart rate",
+          "value": "71 bpm",
+          "coverage": "8 measured days",
+          "link": "wearable.html",
+          "domain": "cardiovascular",
+          "numeric": 71.0
+        },
+        {
+          "source": "resting_heart_rate",
+          "title": "Resting heart rate",
+          "value": "65 bpm",
+          "coverage": "6 measured days",
+          "link": "wearable.html",
+          "domain": "cardiovascular",
+          "numeric": 65.0
+        },
+        {
+          "source": "hrv_sdnn",
+          "title": "HRV \u00b7 SDNN",
+          "value": "37.8 ms",
+          "coverage": "7 measured days",
+          "link": "wearable.html",
+          "domain": "cardiovascular",
+          "numeric": 37.8131
+        },
+        {
+          "source": "sleeping_wrist_temperature",
+          "title": "Wrist skin temperature",
+          "value": "35.65 \u00b0C",
+          "coverage": "6 measured days",
+          "link": "wearable.html",
+          "domain": "cardiovascular",
+          "numeric": 35.65355
         },
         {
           "source": "bowel",
           "title": "Recorded bowel movements",
-          "value": "0.46 / diary day",
-          "coverage": "28 countable diary days",
+          "value": "0.53 / diary day",
+          "coverage": "34 countable diary days",
           "link": "bowels.html#bowel-chart",
           "domain": "bowel",
-          "numeric": 0.4642857142857143
+          "numeric": 0.5294117647058824
         },
         {
           "source": "pem",
           "title": "PEM-family documented days",
-          "value": "4.0 days / tracked week",
-          "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+          "value": "4.2 days / tracked week",
+          "coverage": "17 dates in 4 qualifying weeks (02 Nov 2026\u201329 Nov 2026); 4 complete weeks in interval. Mentions, not attack counts",
           "link": "pem-patterns.html",
           "domain": "function",
-          "numeric": 4.0
+          "numeric": 4.25
         },
         {
           "source": "crash",
           "title": "Crash-documented days",
-          "value": "0.7 days / tracked week",
-          "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+          "value": "0.5 days / tracked week",
+          "coverage": "2 dates in 4 qualifying weeks (02 Nov 2026\u201329 Nov 2026); 4 complete weeks in interval. Mentions, not attack counts",
           "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
           "domain": "function",
-          "numeric": 0.6666666666666666
+          "numeric": 0.5
         }
       ],
       "domains": [
@@ -2691,42 +2745,98 @@
               "source": "score",
               "title": "Mean daily rating",
               "value": "1.70 / 10",
-              "coverage": "20 rated days",
+              "coverage": "23 rated days",
               "link": "scores.html",
               "domain": "function",
               "numeric": 1.7,
               "rating_first": "2026-10-28",
-              "rating_last": "2026-11-23"
+              "rating_last": "2026-11-26"
             },
             {
               "source": "pem",
               "title": "PEM-family documented days",
-              "value": "4.0 days / tracked week",
-              "coverage": "12 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+              "value": "4.2 days / tracked week",
+              "coverage": "17 dates in 4 qualifying weeks (02 Nov 2026\u201329 Nov 2026); 4 complete weeks in interval. Mentions, not attack counts",
               "link": "pem-patterns.html",
               "domain": "function",
-              "numeric": 4.0
+              "numeric": 4.25
             },
             {
               "source": "crash",
               "title": "Crash-documented days",
-              "value": "0.7 days / tracked week",
-              "coverage": "2 dates in 3 qualifying weeks (02 Nov 2026\u201322 Nov 2026); 3 complete weeks in interval. Mentions, not attack counts",
+              "value": "0.5 days / tracked week",
+              "coverage": "2 dates in 4 qualifying weeks (02 Nov 2026\u201329 Nov 2026); 4 complete weeks in interval. Mentions, not attack counts",
               "link": "symptoms.html#symptom:bbec37b1-1b89-58f4-aaf2-214943a25d60",
               "domain": "function",
-              "numeric": 0.6666666666666666
+              "numeric": 0.5
             }
           ]
         },
         {
           "key": "sleep",
           "label": "Sleep",
-          "metrics": []
+          "metrics": [
+            {
+              "source": "watch_sleep",
+              "title": "Watch-measured sleep",
+              "value": "6 h 07 min/night",
+              "coverage": "7 measured nights",
+              "link": "wearable.html#chart-sleep",
+              "domain": "sleep",
+              "numeric": 367.3666666666667
+            },
+            {
+              "source": "watch_deep",
+              "title": "Deep sleep",
+              "value": "1 h 15 min/night",
+              "coverage": "7 staged nights",
+              "link": "wearable.html#chart-sleep",
+              "domain": "sleep",
+              "numeric": 74.60000000000001
+            }
+          ]
         },
         {
           "key": "cardiovascular",
           "label": "Heart & HRV",
-          "metrics": []
+          "metrics": [
+            {
+              "source": "heart_rate",
+              "title": "Sampled heart rate",
+              "value": "71 bpm",
+              "coverage": "8 measured days",
+              "link": "wearable.html",
+              "domain": "cardiovascular",
+              "numeric": 71.0
+            },
+            {
+              "source": "resting_heart_rate",
+              "title": "Resting heart rate",
+              "value": "65 bpm",
+              "coverage": "6 measured days",
+              "link": "wearable.html",
+              "domain": "cardiovascular",
+              "numeric": 65.0
+            },
+            {
+              "source": "hrv_sdnn",
+              "title": "HRV \u00b7 SDNN",
+              "value": "37.8 ms",
+              "coverage": "7 measured days",
+              "link": "wearable.html",
+              "domain": "cardiovascular",
+              "numeric": 37.8131
+            },
+            {
+              "source": "sleeping_wrist_temperature",
+              "title": "Wrist skin temperature",
+              "value": "35.65 \u00b0C",
+              "coverage": "6 measured days",
+              "link": "wearable.html",
+              "domain": "cardiovascular",
+              "numeric": 35.65355
+            }
+          ]
         },
         {
           "key": "bowel",
@@ -2735,11 +2845,11 @@
             {
               "source": "bowel",
               "title": "Recorded bowel movements",
-              "value": "0.46 / diary day",
-              "coverage": "28 countable diary days",
+              "value": "0.53 / diary day",
+              "coverage": "34 countable diary days",
               "link": "bowels.html#bowel-chart",
               "domain": "bowel",
-              "numeric": 0.4642857142857143
+              "numeric": 0.5294117647058824
             }
           ]
         }
@@ -2949,12 +3059,12 @@
       "milestone": "context_cards:CTX-021",
       "event_anchor": "2026-10-19",
       "from": "2026-10-27",
-      "through": "2026-11-23",
+      "through": "2026-11-30",
       "boundary_reason": "Separate the two clonazepam trial dates, 19 and 26 October, from the post-trial interval.",
-      "rated_days": 20,
+      "rated_days": 23,
       "mean_score": 1.7,
       "rating_first": "2026-10-28",
-      "rating_last": "2026-11-23"
+      "rating_last": "2026-11-26"
     }
   ]
 }

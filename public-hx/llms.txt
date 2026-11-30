@@ -1,6 +1,6 @@
 # Clinical record
 
-Snapshot Revision 99. Last diary entry 2026-11-23.
+Snapshot Revision 102. Last diary entry 2026-11-30.
 <!-- AI-INDEX-START -->
 ## Start here: small, static HTML evidence pages
 
@@ -32,7 +32,7 @@ For a first visit, start with the patient summary. For a specific question, read
 - [Patient summary](exports/patient-summary.md) — Short introduction with dated evidence.
 - [Clinical overview](exports/clinical-overview.md) — Selected milestones with source references.
 - [Full chronology](exports/full-chronology.md) — Reviewed clinical episodes, significant treatment outcomes and investigations.
-- [Latest diary week](weeks/2026-11-23.md) — Includes the last diary entry on 2026-11-23. For another date use the Monday of its week in the filename.
+- [Latest diary week](weeks/2026-11-30.md) — Includes the last diary entry on 2026-11-30. For another date use the Monday of its week in the filename.
 - [Calendar intervals](exports/timetable-spans.json) — Timed spans with recorded or inferred boundaries and links to the underlying records.
 - [Current stack](exports/current-stack.json) — Reported doses, schedules and the date of the review.
 - [Recent diet](exports/current-diet.json) — Meals documented in the 30 calendar days ending at the latest diary date, with dated sources.

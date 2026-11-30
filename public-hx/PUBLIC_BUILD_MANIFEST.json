@@ -2,9 +2,9 @@
   "publication_mode": "public-aliased-preview",
   "privacy_policy_version": 2,
   "source_database_included": false,
-  "indexed_sensitive_activity_events_checked": 138,
+  "indexed_sensitive_activity_events_checked": 139,
   "redacted_text_files": 335,
-  "audited_text_files": 6423,
+  "audited_text_files": 6453,
   "self_stimulation_sources_whole_line_redacted": 167,
   "alias_counts_by_category": {
     "legacy_activity_labels": 108,
@@ -13,5 +13,5 @@
   },
   "requires_human_privacy_review": true,
   "localization_asset_audited": true,
-  "ai_retrieval_assets_audited": 4363
+  "ai_retrieval_assets_audited": 4386
 }

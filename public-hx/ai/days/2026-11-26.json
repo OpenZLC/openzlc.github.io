@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-26",
+  "source_week": "weeks/2026-11-23.html#day-2026-11-26",
+  "source_markdown": "weeks/2026-11-23.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [
+    {
+      "record_kind": "Intervention",
+      "account": "Intervention · Magnosolv · start · 1 sachet (365 mg elemental magnesium) · Start magnosolv. User clarification, 2026-11-30: “magnosolv: 1 dose, you can look up the ingredients.” One dose is interpreted as one standard sachet; frequency and course end were not specified. · unknown · reported_change · primary · intervention_events:import:c0b52c125dcdf43076c39f3435e8e2ae",
+      "source_ids": [
+        "intervention_events:import:c0b52c125dcdf43076c39f3435e8e2ae"
+      ],
+      "subject": "Magnosolv",
+      "action": "start",
+      "clock_or_report_timestamp": null
+    }
+  ],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-11-26",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": {
+    "period_start": "2026-11-26",
+    "score": 1.8,
+    "scored_days": 1,
+    "conflicting_days": 0,
+    "source_ids": [
+      "import-source:b5be9156effa731c579423ae89997ae4"
+    ],
+    "recorded_values": [
+      1.8
+    ]
+  }
+}

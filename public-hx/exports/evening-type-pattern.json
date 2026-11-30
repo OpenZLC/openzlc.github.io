@@ -1,5 +1,5 @@
 {
-  "revision_id": "Revision 99",
+  "revision_id": "Revision 102",
   "name": "Evening-type sensory waves",
   "patient_report": "Recurs near-daily, including without identified exertion; named after the 2024 NADH period, precise first occurrence uncertain.",
   "records_are": "Explicit diary mentions; no negative evidence assigned to dates without mention and no independent crash counts.",
@@ -1045,6 +1045,51 @@
       "source_id": "R70-OBS-086",
       "diary_date": "2026-11-22",
       "wording": "21- evening peminess",
+      "assertion": "active",
+      "count_class": "documented_segment"
+    },
+    {
+      "occurrence_id": "event:9f2e459c46bacac1184fdd0671ea91bc",
+      "source_table": "diary_observations",
+      "source_id": "observation:4093416ea23ee942c8f8befe843b313b",
+      "diary_date": "2026-11-26",
+      "wording": "evening symptoms getting stronger",
+      "assertion": "continuing",
+      "count_class": "continuing_or_partial"
+    },
+    {
+      "occurrence_id": "event:dfec7025e15e8d0a4a45b40e78ebe4b8",
+      "source_table": "diary_observations",
+      "source_id": "observation:43d381519d9e0c6446922a142c239d1c",
+      "diary_date": "2026-11-26",
+      "wording": "18- evening type symptoms",
+      "assertion": "active",
+      "count_class": "documented_segment"
+    },
+    {
+      "occurrence_id": "event:d4bfc272c0e72833250f91c252c214d9",
+      "source_table": "diary_observations",
+      "source_id": "observation:9f59f0b3a43973c9b131141f69011016",
+      "diary_date": "2026-11-26",
+      "wording": "evening symptoms, stronger sinus sensations",
+      "assertion": "active",
+      "count_class": "documented_segment"
+    },
+    {
+      "occurrence_id": "event:d13936d6f70c3ae1eabf6628867551e6",
+      "source_table": "diary_observations",
+      "source_id": "observation:64539bb9397f5d4d86eb18b219158cbb",
+      "diary_date": "2026-11-27",
+      "wording": "Evening symptoms",
+      "assertion": "active",
+      "count_class": "documented_segment"
+    },
+    {
+      "occurrence_id": "event:699e5724ec3b6a5c2ceb3daa54f997c6",
+      "source_table": "diary_observations",
+      "source_id": "observation:1f1b0ea7c91de045a652ecf0359e6ac8",
+      "diary_date": "2026-11-29",
+      "wording": "really strong evening symptoms / 30m ago",
       "assertion": "active",
       "count_class": "documented_segment"
     }

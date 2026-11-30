@@ -47,7 +47,7 @@
   },
   "bounds": [
     "2023-11-01",
-    "2025-12-07"
+    "2026-11-30"
   ],
   "periods": {
     "day": [
@@ -12460,6 +12460,142 @@
         "resting_heart_rate_n": 0,
         "hrv_sdnn_n": 1,
         "sleeping_wrist_temperature_n": 0
+      },
+      {
+        "date": "2026-11-23",
+        "watch_sleep_hours": null,
+        "sleep_core_h": null,
+        "sleep_deep_h": null,
+        "sleep_rem_h": null,
+        "sleep_other_h": null,
+        "heart_rate": 83.5,
+        "resting_heart_rate": null,
+        "hrv_sdnn": null,
+        "sleeping_wrist_temperature": null,
+        "sleep_n": 0,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 0,
+        "hrv_sdnn_n": 0,
+        "sleeping_wrist_temperature_n": 0
+      },
+      {
+        "date": "2026-11-24",
+        "watch_sleep_hours": 7.8669,
+        "sleep_core_h": 4.7133,
+        "sleep_deep_h": 1.2433,
+        "sleep_rem_h": 1.9103,
+        "sleep_other_h": 0.0,
+        "heart_rate": 67.0,
+        "resting_heart_rate": 63.0,
+        "hrv_sdnn": 56.8554,
+        "sleeping_wrist_temperature": 36.0749,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
+      },
+      {
+        "date": "2026-11-25",
+        "watch_sleep_hours": 4.9886,
+        "sleep_core_h": 2.1772,
+        "sleep_deep_h": 1.3014,
+        "sleep_rem_h": 1.51,
+        "sleep_other_h": 0.0,
+        "heart_rate": 70.0,
+        "resting_heart_rate": 64.0,
+        "hrv_sdnn": 31.9387,
+        "sleeping_wrist_temperature": 35.8094,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
+      },
+      {
+        "date": "2026-11-26",
+        "watch_sleep_hours": 5.3219,
+        "sleep_core_h": 2.945,
+        "sleep_deep_h": 1.1092,
+        "sleep_rem_h": 1.2678,
+        "sleep_other_h": 0.0,
+        "heart_rate": 72.0,
+        "resting_heart_rate": 69.0,
+        "hrv_sdnn": 27.8579,
+        "sleeping_wrist_temperature": null,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 0
+      },
+      {
+        "date": "2026-11-27",
+        "watch_sleep_hours": 6.1228,
+        "sleep_core_h": 2.5189,
+        "sleep_deep_h": 1.5183,
+        "sleep_rem_h": 2.0856,
+        "sleep_other_h": 0.0,
+        "heart_rate": 72.0,
+        "resting_heart_rate": 66.0,
+        "hrv_sdnn": 32.85,
+        "sleeping_wrist_temperature": 35.3025,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
+      },
+      {
+        "date": "2026-11-28",
+        "watch_sleep_hours": 7.8336,
+        "sleep_core_h": 4.33,
+        "sleep_deep_h": 1.2014,
+        "sleep_rem_h": 2.3022,
+        "sleep_other_h": 0.0,
+        "heart_rate": 72.0,
+        "resting_heart_rate": 72.0,
+        "hrv_sdnn": 39.5015,
+        "sleeping_wrist_temperature": 35.6698,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
+      },
+      {
+        "date": "2026-11-29",
+        "watch_sleep_hours": 2.5028,
+        "sleep_core_h": 0.0,
+        "sleep_deep_h": 0.0,
+        "sleep_rem_h": 0.0,
+        "sleep_other_h": 2.5028,
+        "heart_rate": 70.0,
+        "resting_heart_rate": 64.0,
+        "hrv_sdnn": 37.8131,
+        "sleeping_wrist_temperature": 35.6373,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 1,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
+      },
+      {
+        "date": "2026-11-30",
+        "watch_sleep_hours": 8.6258,
+        "sleep_core_h": 4.6964,
+        "sleep_deep_h": 1.3853,
+        "sleep_rem_h": 2.5442,
+        "sleep_other_h": 0.0,
+        "heart_rate": 60.0,
+        "resting_heart_rate": null,
+        "hrv_sdnn": 45.7021,
+        "sleeping_wrist_temperature": 35.5902,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 0,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
       }
     ],
     "week": [
@@ -14247,6 +14383,40 @@
         "resting_heart_rate_n": 4,
         "hrv_sdnn_n": 5,
         "sleeping_wrist_temperature_n": 2
+      },
+      {
+        "date": "2026-11-23",
+        "watch_sleep_hours": 5.7728,
+        "sleep_core_h": 2.7807,
+        "sleep_deep_h": 1.0623,
+        "sleep_rem_h": 1.5127,
+        "sleep_other_h": 0.4171,
+        "heart_rate": 72.0,
+        "resting_heart_rate": 65.0,
+        "hrv_sdnn": 35.3316,
+        "sleeping_wrist_temperature": 35.6698,
+        "sleep_n": 6,
+        "heart_rate_n": 7,
+        "resting_heart_rate_n": 6,
+        "hrv_sdnn_n": 6,
+        "sleeping_wrist_temperature_n": 5
+      },
+      {
+        "date": "2026-11-30",
+        "watch_sleep_hours": 8.6258,
+        "sleep_core_h": 4.6964,
+        "sleep_deep_h": 1.3853,
+        "sleep_rem_h": 2.5442,
+        "sleep_other_h": 0.0,
+        "heart_rate": 60.0,
+        "resting_heart_rate": null,
+        "hrv_sdnn": 45.7021,
+        "sleeping_wrist_temperature": 35.5902,
+        "sleep_n": 1,
+        "heart_rate_n": 1,
+        "resting_heart_rate_n": 0,
+        "hrv_sdnn_n": 1,
+        "sleeping_wrist_temperature_n": 1
       }
     ],
     "month": [
@@ -14674,6 +14844,23 @@
         "resting_heart_rate_n": 4,
         "hrv_sdnn_n": 5,
         "sleeping_wrist_temperature_n": 2
+      },
+      {
+        "date": "2026-11-01",
+        "watch_sleep_hours": 6.1803,
+        "sleep_core_h": 3.0544,
+        "sleep_deep_h": 1.1084,
+        "sleep_rem_h": 1.66,
+        "sleep_other_h": 0.3575,
+        "heart_rate": 71.0,
+        "resting_heart_rate": 65.0,
+        "hrv_sdnn": 37.8131,
+        "sleeping_wrist_temperature": 35.6536,
+        "sleep_n": 7,
+        "heart_rate_n": 8,
+        "resting_heart_rate_n": 6,
+        "hrv_sdnn_n": 7,
+        "sleeping_wrist_temperature_n": 6
       }
     ],
     "year": [
@@ -14727,6 +14914,23 @@
         "resting_heart_rate_n": 292,
         "hrv_sdnn_n": 302,
         "sleeping_wrist_temperature_n": 261
+      },
+      {
+        "date": "2026-01-01",
+        "watch_sleep_hours": 6.1803,
+        "sleep_core_h": 3.0544,
+        "sleep_deep_h": 1.1084,
+        "sleep_rem_h": 1.66,
+        "sleep_other_h": 0.3575,
+        "heart_rate": 71.0,
+        "resting_heart_rate": 65.0,
+        "hrv_sdnn": 37.8131,
+        "sleeping_wrist_temperature": 35.6536,
+        "sleep_n": 7,
+        "heart_rate_n": 8,
+        "resting_heart_rate_n": 6,
+        "hrv_sdnn_n": 7,
+        "sleeping_wrist_temperature_n": 6
       }
     ]
   },
@@ -15460,6 +15664,14 @@
     "2025-12-04",
     "2025-12-05",
     "2025-12-06",
-    "2025-12-07"
+    "2025-12-07",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
   ]
 }

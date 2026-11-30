@@ -1,4 +1,4 @@
-const WEEK_BOUNDS = ["2021-05-31", "2026-11-23"];
+const WEEK_BOUNDS = ["2021-05-31", "2026-11-30"];
 'use strict';
 (() => {
   const button = document.getElementById('sections-toggle');

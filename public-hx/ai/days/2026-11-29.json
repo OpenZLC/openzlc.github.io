@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-29",
+  "source_week": "weeks/2026-11-23.html#day-2026-11-29",
+  "source_markdown": "weeks/2026-11-23.md",
+  "path_basis": "Site root",
+  "course_window_interpretation": "Overlapping windows are not evidence of administration.",
+  "course_windows": [],
+  "observation_date_actions": [],
+  "reporting_date_actions": [],
+  "bowel_count": {
+    "date": "2026-11-29",
+    "basis": "individual_entries",
+    "documented_count": 1,
+    "count_for_frequency": 1
+  },
+  "daily_rating": null
+}

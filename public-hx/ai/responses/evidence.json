@@ -1,5 +1,5 @@
 {
-"revision": "Revision 99",
+"revision": "Revision 102",
 "interpretation": "Grouped by exact source record and unambiguous treatment identity; otherwise by claim ID. Not a count of clinical episodes. The compact view prefers reviewed accounts; distinct original wording, timing, co-exposures and attribution remain in the linked evidence. No causal inference or new outcome classification.",
 "path_basis": "Site root",
 "groups": [

@@ -1,6 +1,6 @@
 # Clinical overview
 
-Revision 99 · Snapshot 2026-11-26
+Revision 102 · Snapshot 2026-11-30
 
 ## Patient overview
 
@@ -508,26 +508,11 @@ S2:8823-8839 · have baseline nape symptoms and some tingling, but will try micr
 
 ## Latest symptom documentation
 
-**2026-11-23** · `diary_logs:R70-D-2026-11-23`
+**2026-11-30** · `diary_logs:diary:47d1f3f531a80c36e3f6f0477bfed6f3`
 
-> 0.06 BM b3 pale orange, semi floating
-> 2.30 sleep
-> 9.15 wake
-> 9.15- mild fatigue: wrist nape brain; feel internal hammering/wiredness
-> 9.50-10.20 eat cocorice
-> 10.30- mild fatigue (wrist brain) continues
-> 14- nape clenching after speaking a few words to granny. no changes in neck posture; it was propped up as before.
-> 14.15 eat lunch + quince gummies
-> 15- pemy again, stronger tingling, some nape flare
-> 15.30- brain fatigue starting. i’m guessing this is due to a combination of exceeding overexentending yesterday, poor sleep, and the exertion and some speaking earlier today.
-> 15.50- pem/malaise/brain fatigue intensifying. think i’ll crash soon. it’s a sudden state change, everything is significantly worse, as if some dial was sharply adjusted. tingling is now slower and more burn-y, bit like lactate. brain slowed down, also burny. everything feels more fragile too, as in, i can feel that any sudden movement or effort would be punished more harshly, or that my brain and body would fall apart. brainstem and nape area more tender, pulsing with mild pain from the inside. sinus sensations and mild pressures more tender also. or perhaps i’m more sensitized and feel them stronger. some fatigue in wrists and triceps right now; besides the cns.
-> 17.45- pem receded a bit now.
-> 17.45-18.30 getting sudden strong back of head pain. weird kind of headache
-> 18.15 take aspirin 500mg
-> 19- wrist, nape, brain fatigue stronger again
-> 21 eat lunch
-> 22- still midly fatigue-y (wrist, nape, brain), but it’s not as intense now
-> 1.6
+> [2026-11-30T07:58:34+01:00] Brain burns / 1h50m ago
+> [2026-11-30T07:58:23+01:00] Wrist fatigue / 1h30m ago
+> [2026-11-30T07:59:17+01:00] Eat breakfast / 15m ago
 
 ## Recent symptoms in the patient’s words
 
@@ -590,6 +575,7 @@ Earlier dated assertions
 
 ### Treatment changes documented in the preceding 30 days
 
+- 2026-11-26 · Magnosolv · start 1 sachet (365 mg elemental magnesium) [`intervention_events:import:c0b52c125dcdf43076c39f3435e8e2ae`]
 - 2026-11-23 · Aspirin · administration 500 mg [`intervention_events:R70-A-105`]
 - 2026-11-21 · Aspirin · administration 500 mg [`intervention_events:R70-A-072`]
 - 2026-11-20 · Aspirin · administration 500 mg [`intervention_events:R70-A-053`]
@@ -599,5 +585,3 @@ Earlier dated assertions
 - 2026-11-03 · Thymogen · ran_out [`intervention_events:S2-L08942-E1`]
 - 2026-11-02 · Darvoni · ran_out [`intervention_events:S2-L08925-E1`]
 - 2026-11-02 · Velpanat · switch_reported [`intervention_events:S2-L08925-E2`]
-- 2026-10-28 · Aspirin · administration 500 mg [`intervention_events:PZ57-S2-8846-7e1ea408`]
-- 2026-10-27 · Clonazepam · considering_stop [`intervention_events:S2-L08839-E1`]

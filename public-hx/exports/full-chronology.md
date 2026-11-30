@@ -1,6 +1,6 @@
 # Event chronology
 
-Revision 99 · Snapshot 2026-11-26
+Revision 102 · Snapshot 2026-11-30
 
 ## 2021-06 · Vaccination and surgery
 
@@ -122,6 +122,18 @@ Source: reports:S4-R05 · S4-R05
 
 - [Cytokine assay panel for immune profile](../biomarkers.html#report-S4-R05)
 
+## 2023-12-22 · EBV antibody serology (NovaTec ELISA)
+
+Test
+
+VCA IgM 2.9 NTU (negative), VCA IgG 45.1 NTU and EBNA IgG 35.8 NTU (both positive). Laboratory interpretation: previous primary EBV infection, residual IgG antibodies.
+
+Specimen collection · clinical laboratory report
+
+Source: reports:report:296ba5c0af4e68d8177028fb080e3929 · report:296ba5c0af4e68d8177028fb080e3929
+
+- [EBV antibody serology (NovaTec ELISA)](../biomarkers.html#report-report:296ba5c0af4e68d8177028fb080e3929)
+
 ## 2024 · Abdominal ultrasound: right renal stone
 
 Test
@@ -208,6 +220,18 @@ Source: reports:S4-R08 · S4-R08, reports:S4-R09, S4-R09
 
 - [EBV DNA RT-PCR](../biomarkers.html#report-S4-R09)
 
+## 2024-04-10 · CBC, kidney and liver panel
+
+Test
+
+Urea 8.3 mmol/L flagged high; alkaline phosphatase 39 U/L flagged low. CBC, kidney and liver results available in the report.
+
+Specimen collection · clinical laboratory report
+
+Source: reports:report:c87274eacb647841fb669e90d9a7b4eb · report:c87274eacb647841fb669e90d9a7b4eb
+
+- [CBC, kidney and liver panel](../biomarkers.html#report-report:c87274eacb647841fb669e90d9a7b4eb)
+
 ## 2024-04-17 · NC protocol: rapid partial recovery after maraviroc
 
 Milestone
@@ -245,6 +269,18 @@ Specimen collection · clinical laboratory report
 Source: reports:S4-R11 · S4-R11
 
 - [Broad blood and urine panel](../biomarkers.html#report-S4-R11)
+
+## 2024-05-08 · Vitamin B6 (pyridoxal 5-phosphate)
+
+Test
+
+Pyridoxal 5-phosphate 86.4 µg/L (reference 5–50), flagged high.
+
+Specimen collection · clinical laboratory report
+
+Source: reports:report:d51565f707be2d9391ff4b6f04ef170f · report:d51565f707be2d9391ff4b6f04ef170f
+
+- [Vitamin B6 (pyridoxal 5-phosphate)](../biomarkers.html#report-report:d51565f707be2d9391ff4b6f04ef170f)
 
 ## In use by 2024-06-21 · Stopped 2024-07-10 · Alginite trial and suspected intolerance
 
@@ -597,15 +633,17 @@ first attack reported following day; later contemporaneous reports · Compared w
 
 Source: baseline_states:BL-13 · S1:17190–17190, S1:22457–22457, S1:23386–23386
 
-## 2025-03-07 · Urine culture
+## 2025-03-06 · Urine bacterial culture
 
 Test
 
-Patient reported a negative urine culture on 7 March 2025.
+No pathogenic bacteria grew in culture; no antibiotic or other bacterial growth-inhibiting substance reported in the urine specimen.
 
-patient reported result · Collection date, method and original report are unavailable. Distinguish the later molecular urine report S4-R24 from this culture.
+Specimen collection · clinical laboratory report
 
-Source: reported_investigations:INV-URINE-CX · S1:25935–25935, S3:174–174
+Source: reports:report:1a6aad99e6fa0feed3c5a1716d54834b · report:1a6aad99e6fa0feed3c5a1716d54834b
+
+- [Urine bacterial culture](../biomarkers.html#report-report:1a6aad99e6fa0feed3c5a1716d54834b)
 
 ## 2025-03-25 – 2025-04 · Neurology admission and post-discharge deterioration
 
@@ -1215,26 +1253,11 @@ Source: reported_investigations:INV-STOOL-INF · S3:173–173, S1:30936–30940,
 
 ## Latest symptom documentation
 
-**2026-11-23** · `diary_logs:R70-D-2026-11-23`
+**2026-11-30** · `diary_logs:diary:47d1f3f531a80c36e3f6f0477bfed6f3`
 
-> 0.06 BM b3 pale orange, semi floating
-> 2.30 sleep
-> 9.15 wake
-> 9.15- mild fatigue: wrist nape brain; feel internal hammering/wiredness
-> 9.50-10.20 eat cocorice
-> 10.30- mild fatigue (wrist brain) continues
-> 14- nape clenching after speaking a few words to granny. no changes in neck posture; it was propped up as before.
-> 14.15 eat lunch + quince gummies
-> 15- pemy again, stronger tingling, some nape flare
-> 15.30- brain fatigue starting. i’m guessing this is due to a combination of exceeding overexentending yesterday, poor sleep, and the exertion and some speaking earlier today.
-> 15.50- pem/malaise/brain fatigue intensifying. think i’ll crash soon. it’s a sudden state change, everything is significantly worse, as if some dial was sharply adjusted. tingling is now slower and more burn-y, bit like lactate. brain slowed down, also burny. everything feels more fragile too, as in, i can feel that any sudden movement or effort would be punished more harshly, or that my brain and body would fall apart. brainstem and nape area more tender, pulsing with mild pain from the inside. sinus sensations and mild pressures more tender also. or perhaps i’m more sensitized and feel them stronger. some fatigue in wrists and triceps right now; besides the cns.
-> 17.45- pem receded a bit now.
-> 17.45-18.30 getting sudden strong back of head pain. weird kind of headache
-> 18.15 take aspirin 500mg
-> 19- wrist, nape, brain fatigue stronger again
-> 21 eat lunch
-> 22- still midly fatigue-y (wrist, nape, brain), but it’s not as intense now
-> 1.6
+> [2026-11-30T07:58:34+01:00] Brain burns / 1h50m ago
+> [2026-11-30T07:58:23+01:00] Wrist fatigue / 1h30m ago
+> [2026-11-30T07:59:17+01:00] Eat breakfast / 15m ago
 
 ## Recent symptoms in the patient’s words
 
@@ -1297,6 +1320,7 @@ Earlier dated assertions
 
 ### Treatment changes documented in the preceding 30 days
 
+- 2026-11-26 · Magnosolv · start 1 sachet (365 mg elemental magnesium) [`intervention_events:import:c0b52c125dcdf43076c39f3435e8e2ae`]
 - 2026-11-23 · Aspirin · administration 500 mg [`intervention_events:R70-A-105`]
 - 2026-11-21 · Aspirin · administration 500 mg [`intervention_events:R70-A-072`]
 - 2026-11-20 · Aspirin · administration 500 mg [`intervention_events:R70-A-053`]
@@ -1306,5 +1330,3 @@ Earlier dated assertions
 - 2026-11-03 · Thymogen · ran_out [`intervention_events:S2-L08942-E1`]
 - 2026-11-02 · Darvoni · ran_out [`intervention_events:S2-L08925-E1`]
 - 2026-11-02 · Velpanat · switch_reported [`intervention_events:S2-L08925-E2`]
-- 2026-10-28 · Aspirin · administration 500 mg [`intervention_events:PZ57-S2-8846-7e1ea408`]
-- 2026-10-27 · Clonazepam · considering_stop [`intervention_events:S2-L08839-E1`]

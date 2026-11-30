@@ -1,15 +1,15 @@
 {
-  "revision_id": "Revision 99",
+  "revision_id": "Revision 102",
   "from": "2024-06-02",
-  "through": "2026-11-23",
+  "through": "2026-11-30",
   "unit": "bowel movements",
-  "diary_days": 821,
-  "denominator_days": 657,
-  "documented_movements": 531,
-  "per_diary_day": 0.8082191780821918,
-  "per_seven_diary_days": 5.657534246575342,
-  "days_zero_by_omission": 171,
-  "days_untracked": 149,
+  "diary_days": 828,
+  "denominator_days": 663,
+  "documented_movements": 536,
+  "per_diary_day": 0.808446455505279,
+  "per_seven_diary_days": 5.659125188536954,
+  "days_zero_by_omission": 173,
+  "days_untracked": 150,
   "days_unquantified": 10,
   "days_excluded_conflicting_counts": 5,
   "days": [
@@ -4938,6 +4938,48 @@
       "basis": "individual_entries",
       "documented_count": 1,
       "count_for_frequency": 1
+    },
+    {
+      "date": "2026-11-24",
+      "basis": "individual_entries",
+      "documented_count": 1,
+      "count_for_frequency": 1
+    },
+    {
+      "date": "2026-11-25",
+      "basis": "zero_by_omission",
+      "documented_count": null,
+      "count_for_frequency": 0
+    },
+    {
+      "date": "2026-11-26",
+      "basis": "individual_entries",
+      "documented_count": 1,
+      "count_for_frequency": 1
+    },
+    {
+      "date": "2026-11-27",
+      "basis": "individual_entries",
+      "documented_count": 2,
+      "count_for_frequency": 2
+    },
+    {
+      "date": "2026-11-28",
+      "basis": "zero_by_omission",
+      "documented_count": null,
+      "count_for_frequency": 0
+    },
+    {
+      "date": "2026-11-29",
+      "basis": "individual_entries",
+      "documented_count": 1,
+      "count_for_frequency": 1
+    },
+    {
+      "date": "2026-11-30",
+      "basis": "not_tracked",
+      "documented_count": null,
+      "count_for_frequency": null
     }
   ],
   "method": "In systematic S1/S2 diaries and their dated continuations a missing BM entry counts as zero according to the logging convention. The older 2024 S5 checklist did not systematically track bowel frequency: an omitted entry is unknown, not zero. A recorded daily total supersedes individual entries. Explicitly uncertain, untracked or conflicting counts are excluded. Dates with no diary are excluded and are never assigned zero.",

@@ -1,9 +1,73 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "basis": "Meal records in the 30 calendar days ending on the latest diary date.",
   "items": [
     {
       "evidence": [
+        {
+          "clock": "14:16",
+          "date": "2026-11-29",
+          "page": "weeks/2026-11-23.html#entry-705802c72428358ff7b84d",
+          "record_key": "diary_observations:observation:a9f5e4a163b421e68f2507f89aef8c23",
+          "role_basis": "diary meal label",
+          "wording": "eat lunch / 15 min ago"
+        },
+        {
+          "clock": "08:17",
+          "date": "2026-11-29",
+          "page": "weeks/2026-11-23.html#entry-d37c6828bc522c6fa0aa49",
+          "record_key": "diary_observations:observation:54dd46804cec61e28da997cb28d27233",
+          "role_basis": "diary meal label",
+          "wording": "eat lunch + bit of cocorice"
+        },
+        {
+          "clock": "16:43",
+          "date": "2026-11-28",
+          "page": "weeks/2026-11-23.html#entry-a52aee9891f6aaf2e93958",
+          "record_key": "diary_observations:observation:e069f6bf2103c4bd2b2a5a9f725a58e3",
+          "role_basis": "diary meal label",
+          "wording": "eat lunch / 15m ago"
+        },
+        {
+          "clock": "13:20",
+          "date": "2026-11-27",
+          "page": "weeks/2026-11-23.html#entry-287ebf4aee62d413a287cc",
+          "record_key": "diary_observations:observation:7abcbedef2ee95c9e76ace7546f2c37c",
+          "role_basis": "diary meal label",
+          "wording": "13.20 lunch"
+        },
+        {
+          "clock": "12:45",
+          "date": "2026-11-26",
+          "page": "weeks/2026-11-23.html#entry-8d16d9c5c8fa885e7e1ab3",
+          "record_key": "diary_observations:observation:323a2c59ede8dc13c10917ee6e8d249d",
+          "role_basis": "diary meal label",
+          "wording": "12.45 lunch"
+        },
+        {
+          "clock": "15:38",
+          "date": "2026-11-25",
+          "page": "weeks/2026-11-23.html#entry-fc643a1d3044c5fbf19c6e",
+          "record_key": "diary_observations:observation:161516ac7f2d5d4e7739aded87eb61be",
+          "role_basis": "diary meal label",
+          "wording": "Eat lunch 20m ago"
+        },
+        {
+          "clock": "00:03",
+          "date": "2026-11-25",
+          "page": "weeks/2026-11-23.html#entry-3db211c278c01bfbcecf82",
+          "record_key": "diary_observations:observation:f4def1a64c3aba602a20942fbbac494b",
+          "role_basis": "diary meal label",
+          "wording": "eat lunch [30 min ago]"
+        },
+        {
+          "clock": "18:36",
+          "date": "2026-11-24",
+          "page": "weeks/2026-11-23.html#entry-814929554d09dc3ff3511f",
+          "record_key": "diary_observations:observation:485e7db4775529521ef94a8bea1dd67a",
+          "role_basis": "diary meal label",
+          "wording": "Eat lunch [start 10m ago]"
+        },
         {
           "clock": "21:00",
           "date": "2026-11-23",
@@ -339,116 +403,12 @@
           "record_key": "diary_observations:S2-OBS-8901",
           "role_basis": "diary meal label",
           "wording": "0 eat lunch"
-        },
-        {
-          "clock": "17:52",
-          "date": "2026-10-31",
-          "page": "weeks/2026-10-26.html#entry-870752f558126aa424511a",
-          "record_key": "diary_observations:S2-OBS-8896",
-          "role_basis": "diary meal label",
-          "wording": "17.52 eat lunch"
-        },
-        {
-          "clock": "23:30",
-          "date": "2026-10-30",
-          "page": "weeks/2026-10-26.html#entry-dda7056d9fa6a174d79fb4",
-          "record_key": "diary_observations:S2-OBS-8885",
-          "role_basis": "diary meal label",
-          "wording": "23.30 eat lunch"
-        },
-        {
-          "clock": "18:30",
-          "date": "2026-10-30",
-          "page": "weeks/2026-10-26.html#entry-029ae4ec7ff70941893cf8",
-          "record_key": "diary_observations:S2-OBS-8881",
-          "role_basis": "diary meal label",
-          "wording": "18.30 eat lunch minus veggies"
-        },
-        {
-          "clock": "00:30",
-          "date": "2026-10-30",
-          "page": "weeks/2026-10-26.html#entry-36e720addd4d37f87fe59a",
-          "record_key": "diary_observations:S2-OBS-8873",
-          "role_basis": "diary meal label",
-          "wording": "0.30 eat lunch + gummies maybe had honey? some gut pain"
-        },
-        {
-          "clock": "19:15",
-          "date": "2026-10-29",
-          "page": "weeks/2026-10-26.html#entry-f90f5e5ff7f6eb8c8aeb0e",
-          "record_key": "diary_observations:S2-OBS-8867",
-          "role_basis": "diary meal label",
-          "wording": "19.15 eat lunch without veggies and maybe smaller portion"
-        },
-        {
-          "clock": "23:00",
-          "date": "2026-10-28",
-          "page": "weeks/2026-10-26.html#entry-a0833030820a76ec5f4338",
-          "record_key": "diary_observations:S2-OBS-8855",
-          "role_basis": "diary meal label",
-          "wording": "23 eat lunch smaller portion"
-        },
-        {
-          "clock": "17:00",
-          "date": "2026-10-28",
-          "page": "weeks/2026-10-26.html#entry-2a61f2abcf5a123823ac57",
-          "record_key": "diary_observations:S2-OBS-8852",
-          "role_basis": "diary meal label",
-          "wording": "17 eat lunch"
-        },
-        {
-          "clock": "02:45",
-          "date": "2026-10-28",
-          "page": "weeks/2026-10-26.html#entry-f357d3938abad9a06ae1b8",
-          "record_key": "diary_observations:S2-OBS-8845",
-          "role_basis": "diary meal label",
-          "wording": "2.45 eat lunch"
-        },
-        {
-          "clock": "21:00",
-          "date": "2026-10-27",
-          "page": "weeks/2026-10-26.html#entry-13eee8188fe13e291980f3",
-          "record_key": "diary_observations:S2-OBS-8842",
-          "role_basis": "diary meal label",
-          "wording": "21 eat lunch"
-        },
-        {
-          "clock": "02:30",
-          "date": "2026-10-27",
-          "page": "weeks/2026-10-26.html#entry-de3371b313fbf5cfb25b8b",
-          "record_key": "diary_observations:S2-OBS-8834",
-          "role_basis": "diary meal label",
-          "wording": "2.30 eat lunch"
-        },
-        {
-          "clock": "03:45",
-          "date": "2026-10-26",
-          "page": "weeks/2026-10-26.html#entry-06397d0928283cb7e2cc6e",
-          "record_key": "diary_observations:S2-OBS-8818",
-          "role_basis": "diary meal label",
-          "wording": "3.45 eat lunch"
-        },
-        {
-          "clock": "21:45",
-          "date": "2026-10-25",
-          "page": "weeks/2026-10-19.html#entry-8fb4325f556c2d5558806f",
-          "record_key": "diary_observations:S2-OBS-8811",
-          "role_basis": "diary meal label",
-          "wording": "21.45 eat lunch + duck leg"
-        },
-        {
-          "clock": "01:00",
-          "date": "2026-10-25",
-          "page": "weeks/2026-10-19.html#entry-01b8f0f9859993959d8775",
-          "record_key": "diary_observations:S2-OBS-8802",
-          "role_basis": "diary meal label",
-          "wording": "1 eat lunch + bit of duck leg"
         }
       ],
       "foods": "Usual lunch",
       "id": "lunch and supper:usual lunch",
-      "last_recorded": "2026-11-23",
-      "meal_count": 55,
+      "last_recorded": "2026-11-29",
+      "meal_count": 50,
       "meal_role": "Lunch and supper",
       "recipe_reference": {
         "as_of": "2026-11-16",
@@ -498,32 +458,52 @@
           }
         ]
       },
-      "recorded_days": 30,
+      "recorded_days": 29,
       "variation_counts": {
-        "duck leg": 3,
+        "cocorice": 1,
+        "duck leg": 1,
         "duck leg + baked apple": 1,
-        "gummies maybe had honey": 1,
         "gummies with cooked quince juice": 1,
-        "minus veggies": 1,
         "quince": 2,
         "quince gummies": 1,
-        "without gummies": 1,
-        "without veggies and maybe smaller portion": 1
+        "without gummies": 1
       },
       "variations": [
-        "duck leg",
         "quince",
+        "cocorice",
+        "duck leg",
         "duck leg + baked apple",
-        "gummies maybe had honey",
         "gummies with cooked quince juice",
-        "minus veggies",
         "quince gummies",
-        "without gummies",
-        "without veggies and maybe smaller portion"
+        "without gummies"
       ]
     },
     {
       "evidence": [
+        {
+          "clock": "20:05",
+          "date": "2026-11-29",
+          "page": "weeks/2026-11-23.html#entry-09ff69e96dc77791a1d37a",
+          "record_key": "diary_observations:observation:3fe80bb4172f37006b44198b474fc849",
+          "role_basis": "habitual breakfast dish, role inferred from repeated records",
+          "wording": "Eat cocorice"
+        },
+        {
+          "clock": "11:29",
+          "date": "2026-11-25",
+          "page": "weeks/2026-11-23.html#entry-2ed71d79354261fa21840c",
+          "record_key": "diary_observations:observation:e825861f95e5a48c59af653f1152f62a",
+          "role_basis": "habitual breakfast dish, role inferred from repeated records",
+          "wording": "eat cocorice / 15m ago"
+        },
+        {
+          "clock": "12:55",
+          "date": "2026-11-24",
+          "page": "weeks/2026-11-23.html#entry-1f6aaa7c11808dcb86aaa2",
+          "record_key": "diary_observations:observation:c2a523ed1ef8d5436590b8b066d47e50",
+          "role_basis": "habitual breakfast dish, role inferred from repeated records",
+          "wording": "eat cocorice"
+        },
         {
           "clock": "09:50",
           "date": "2026-11-23",
@@ -707,76 +687,12 @@
           "record_key": "diary_observations:S2-OBS-8905",
           "role_basis": "first documented main meal after waking",
           "wording": "14.15 eat cocorice, smaller portion"
-        },
-        {
-          "clock": "13:15",
-          "date": "2026-10-31",
-          "page": "weeks/2026-10-26.html#entry-10268f370a01616e529c26",
-          "record_key": "diary_observations:S2-OBS-8893",
-          "role_basis": "first documented main meal after waking",
-          "wording": "13.15 eat cocorice"
-        },
-        {
-          "clock": "14:00",
-          "date": "2026-10-30",
-          "page": "weeks/2026-10-26.html#entry-39ff0c20605607c1841a31",
-          "record_key": "diary_observations:S2-OBS-8878",
-          "role_basis": "first documented main meal after waking",
-          "wording": "14 eat cocorice"
-        },
-        {
-          "clock": "13:50",
-          "date": "2026-10-29",
-          "page": "weeks/2026-10-26.html#entry-47da6144e3a9447d919634",
-          "record_key": "diary_observations:S2-OBS-8864",
-          "role_basis": "first documented main meal after waking",
-          "wording": "13.50 eat cocorice"
-        },
-        {
-          "clock": "13:30",
-          "date": "2026-10-28",
-          "page": "weeks/2026-10-26.html#entry-fdcacc87a9b6c17fb9cc5f",
-          "record_key": "diary_observations:S2-OBS-8850",
-          "role_basis": "first documented main meal after waking",
-          "wording": "13.30 eat cocorice, kinda large portion"
-        },
-        {
-          "clock": "15:45",
-          "date": "2026-10-27",
-          "page": "weeks/2026-10-26.html#entry-f855366bfaf441ead6c577",
-          "record_key": "diary_observations:S2-OBS-8838",
-          "role_basis": "first documented main meal after waking",
-          "wording": "15.45 eat cocorice"
-        },
-        {
-          "clock": "21:00",
-          "date": "2026-10-26",
-          "page": "weeks/2026-10-26.html#entry-eac64d7c9c0fbc72cab7ec",
-          "record_key": "diary_observations:S2-OBS-8827",
-          "role_basis": "habitual breakfast dish, role inferred from repeated records",
-          "wording": "21 eat cocorice + gummies"
-        },
-        {
-          "clock": "16:30",
-          "date": "2026-10-26",
-          "page": "weeks/2026-10-26.html#entry-991f0ca03c533fbbd49a77",
-          "record_key": "diary_observations:S2-OBS-8822",
-          "role_basis": "first documented main meal after waking",
-          "wording": "16.30 eat bit of rice beef veggies + bit of cocorice"
-        },
-        {
-          "clock": "16:50",
-          "date": "2026-10-25",
-          "page": "weeks/2026-10-19.html#entry-0ebfb3aed9e738f7e7ac74",
-          "record_key": "diary_observations:S2-OBS-8808",
-          "role_basis": "first documented main meal after waking",
-          "wording": "16.50 eat cocorice"
         }
       ],
       "foods": "Cocorice",
       "id": "breakfast:cocorice",
-      "last_recorded": "2026-11-23",
-      "meal_count": 31,
+      "last_recorded": "2026-11-29",
+      "meal_count": 26,
       "meal_role": "Breakfast",
       "recipe_reference": {
         "as_of": "2026-11-16",
@@ -814,17 +730,161 @@
           }
         ]
       },
-      "recorded_days": 30,
+      "recorded_days": 26,
       "variation_counts": {
-        "gummies": 1,
-        "lunch": 2,
-        "rice beef veggies": 1
+        "lunch": 2
       },
       "variations": [
-        "lunch",
-        "gummies",
-        "rice beef veggies"
+        "lunch"
       ]
+    },
+    {
+      "evidence": [
+        {
+          "clock": "20:38",
+          "date": "2026-11-27",
+          "page": "weeks/2026-11-23.html#entry-fb15e750420a5c70bbdc26",
+          "record_key": "diary_observations:observation:411559df4205f1c87d5738a934fcdb98",
+          "role_basis": "diary meal label",
+          "wording": "Dinner"
+        },
+        {
+          "clock": "19:19",
+          "date": "2026-11-26",
+          "page": "weeks/2026-11-23.html#entry-295436b68232295928f977",
+          "record_key": "diary_observations:observation:eacca481df7c46895a994acdf137c09c",
+          "role_basis": "diary meal label",
+          "wording": "dinner"
+        }
+      ],
+      "foods": "Food unspecified",
+      "id": "dinner:food unspecified",
+      "last_recorded": "2026-11-27",
+      "meal_count": 2,
+      "meal_role": "Dinner",
+      "recorded_days": 2,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "07:44",
+          "date": "2026-11-30",
+          "page": "weeks/2026-11-30.html#entry-08cc71ee752d5ef2c18a19",
+          "record_key": "diary_observations:observation:608d8da788a51528ecc106e45854f913",
+          "role_basis": "diary meal label",
+          "wording": "Eat breakfast / 15m ago"
+        }
+      ],
+      "foods": "/ 15m ago",
+      "id": "breakfast:/ 15m ago",
+      "last_recorded": "2026-11-30",
+      "meal_count": 1,
+      "meal_role": "Breakfast",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "08:37",
+          "date": "2026-11-27",
+          "page": "weeks/2026-11-23.html#entry-b25a4834601270398523a5",
+          "record_key": "diary_observations:observation:404bc793fe50e0a30adc4a9414e00d52",
+          "role_basis": "diary meal label",
+          "wording": "eat breakfast / 20 min ago"
+        }
+      ],
+      "foods": "/ 20 min ago",
+      "id": "breakfast:/ 20 min ago",
+      "last_recorded": "2026-11-27",
+      "meal_count": 1,
+      "meal_role": "Breakfast",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "11:17",
+          "date": "2026-11-28",
+          "page": "weeks/2026-11-23.html#entry-71ddad3eaea80f25f7d693",
+          "record_key": "diary_observations:observation:27694d9065b2eacb54c407248c0ac66e",
+          "role_basis": "diary meal label",
+          "wording": "eat breakfast / 5 min ago"
+        }
+      ],
+      "foods": "/ 5 min ago",
+      "id": "breakfast:/ 5 min ago",
+      "last_recorded": "2026-11-28",
+      "meal_count": 1,
+      "meal_role": "Breakfast",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "09:04",
+          "date": "2026-11-26",
+          "page": "weeks/2026-11-23.html#entry-ae735096db5a93e317510f",
+          "record_key": "diary_observations:observation:07be2b784b825b38a71420be81afb0d6",
+          "role_basis": "diary meal label",
+          "wording": "eat breakfast"
+        }
+      ],
+      "foods": "Food unspecified",
+      "id": "breakfast:food unspecified",
+      "last_recorded": "2026-11-26",
+      "meal_count": 1,
+      "meal_role": "Breakfast",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "22:24",
+          "date": "2026-11-28",
+          "page": "weeks/2026-11-23.html#entry-9b10f800fcbfcdd87acb02",
+          "record_key": "diary_observations:observation:a024de2dd05e1822e3e76602a17fff06",
+          "role_basis": "diary meal label",
+          "wording": "eat dinner / 20 min ago"
+        }
+      ],
+      "foods": "/ 20 min ago",
+      "id": "dinner:/ 20 min ago",
+      "last_recorded": "2026-11-28",
+      "meal_count": 1,
+      "meal_role": "Dinner",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
+    },
+    {
+      "evidence": [
+        {
+          "clock": "21:38",
+          "date": "2026-11-25",
+          "page": "weeks/2026-11-23.html#entry-b6fc2da2390c52fd52c404",
+          "record_key": "diary_observations:observation:a7a622f26254fbc54b0a4513057fbfa9",
+          "role_basis": "diary meal label",
+          "wording": "Eat dinner 30m ago"
+        }
+      ],
+      "foods": "30m ago",
+      "id": "dinner:30m ago",
+      "last_recorded": "2026-11-25",
+      "meal_count": 1,
+      "meal_role": "Dinner",
+      "recorded_days": 1,
+      "variation_counts": {},
+      "variations": []
     },
     {
       "evidence": [
@@ -907,8 +967,8 @@
       "variations": []
     }
   ],
-  "latest_diary": "2026-11-23",
+  "latest_diary": "2026-11-30",
   "ranking": "Documented meal occasions; distinct dates shown separately. Snacks are listed separately.",
-  "revision_id": "Revision 99",
-  "window_start": "2026-10-25"
+  "revision_id": "Revision 102",
+  "window_start": "2026-11-01"
 }
