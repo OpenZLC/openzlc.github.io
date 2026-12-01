@@ -74,6 +74,7 @@
     if (!id) return;
     const target = document.getElementById(id);
     if (!target) return;
+    if (target.dataset.movedTo) {location.replace(target.dataset.movedTo);return;}
     if (target.closest('#bm-report-view')) {
       setView('reports');
       for (let node=target; node; node=node.parentElement) {

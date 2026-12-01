@@ -1,6 +1,6 @@
 {
   "scale": "Overall patient rating, 1–10",
-  "revision": "Revision 102",
+  "revision": "Revision 104",
   "mean_basis": "One value per unambiguously rated day. Missing and conflicting days excluded.",
   "week_starts": "Monday",
   "periods": {

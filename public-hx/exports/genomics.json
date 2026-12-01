@@ -1,0 +1,2185 @@
+{
+  "schema_version": 1,
+  "evidence_scope": "Secondary AI-assisted research interpretation, not a primary WGS callset. Null means not provided or unresolved. Genetic Genie profiles are existing records.",
+  "analyses": [
+    {
+      "id": "genomics-addendum-2026-12-01",
+      "title": "Genetic modifiers of postviral vulnerability",
+      "document_type": "AI-assisted WGS research addendum (expanded draft)",
+      "initial_date": "2026-11-30",
+      "expanded_date": "2026-12-01",
+      "collection_date": null,
+      "source_pages": 7,
+      "source_scope": "Selected findings and theoretical interpretation from supplied seven-page addendum; primary WGS, raw sequencing, 64-row ledger and other referenced reports were not supplied. No new raw-read analysis or functional testing.",
+      "sections": [
+        {
+          "id": "working-model",
+          "page": 1,
+          "title": "Working model and reported chronology",
+          "group": "Primary research priorities",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Working model: distinguish inherited differences in resistance to viral challenge (antigen presentation, target-specific immunity) from differences in resilience (neuronal activity regulation, mitochondrial reserve and recovery). Either may modify the transition to chronic illness; persistent infection is not required for the resilience hypothesis. No combined effect or patient-specific functional impairment has yet been demonstrated."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Reported chronology: longstanding photophobia/tinnitus; COVID in May 2023 followed by acquired disability, PEM and cognitive/sensory deterioration; further sustained worsening after reported NADH exposure in October 2024. Acute severity and exposure mechanisms are not established. [P1, P4]"
+            }
+          ]
+        },
+        {
+          "id": "immune-resistance",
+          "page": 1,
+          "title": "1 | Immune-response susceptibility",
+          "group": "Primary research priorities",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "HLA-C*04:01 — supported human association; chronicity hypothesis unconfirmed. The retained xHLA call [P2] matches an allele associated with acute COVID severity in SCOURGE (OR 1.14, 95% CI 1.05–1.25; 9,373 infected participants and 5,943 controls). A separate multicentre study also associated carriage with intubation, although effects varied across cohorts. Altered peptide presentation is a plausible mediator, not a measured clearance defect. Transfer to the patient’s 2023 infection or long COVID is unknown. [1–2]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "KIR–HLA — target-specific, not uniformly impaired. C2/C2 is strongly favored (not fully phased); KIR2DS1 is predicted and the KIR2DS4 deletion is read-supported, but absence of an intact copy is conditional. Existing reports describe KIR2DS1 tolerance and KIR2DL1 education. Newer human data show that the combined HLA-A/B/C signal-peptide repertoire predicts NKG2A-mediated education; inferred HLA-B −21T/T alone does not determine it. Thus test specific infected-target and missing-self responses rather than presume global NK suppression. [P2, 3]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "OAS1 — counterevidence to a specific adverse haplotype. rs10774671 G/A and rs1131454 G/G imply G–G and A–G at these two sites, not the A–A combination associated with lower transcript abundance. A–G has intermediate expression in the published model. The separate p.Leu139Phe allele remains functionally unresolved. No claim of normal or enhanced patient antiviral function follows. [P1, P3, 4]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "ME/CFS GWAS context. BTN2A2 rs9358913 G/G and ARFGEF2/CSE1L rs11482246 T/TA carry reported associated alleles; the latter retains manual indel status. These are modest population-level signals in the cited DecodeME preprint, not proven effector-gene defects. Do not add them to the HLA or rare-variant findings as a risk score. [P3, 5]"
+            }
+          ]
+        },
+        {
+          "id": "kcnt1",
+          "page": 1,
+          "title": "2 | Neuronal stress tolerance: KCNT1",
+          "group": "Primary research priorities",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "p.Arg262Trp (R262W), heterozygous, DP19/GQ99, conflicting ClinVar. The original report records an exact-allele clinical case with confounding findings, but no functional study of R262W. A different substitution at the same residue, R262Q, produced increased current and shifted activation in vitro. At 1:1 wild-type/mutant coexpression, activation midpoint shifted from +1.9 to −11.5 mV; not all current properties changed. This is a strong reason to test R262W, not to assume the same gain of function. [P1, 6]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "NADH correction: NAD+ and NADP+ potentiated wild-type Slack activity in excised patches, but NADH did not. The reported NADH-associated deterioration therefore motivates testing variant-specific metabolic sensitivity, not direct attribution to channel activation. Exposure, compartmental metabolism and network effects remain unmeasured. [P1, 7]"
+            }
+          ]
+        },
+        {
+          "id": "mitochondrial-recovery",
+          "page": 2,
+          "title": "3 | Mitochondrial and cellular recovery candidates",
+          "group": "Primary research priorities",
+          "blocks": [
+            {
+              "headers": [
+                "Patient finding [P1, P3]",
+                "Additional mechanistic rationale and uncertainty"
+              ],
+              "kind": "table",
+              "rows": [
+                [
+                  "SLC25A39 p.Thr130Ile (older p.Thr122Ile), DP25/GQ99; p.Phe239Leu, DP18/GQ99, AD8/10. Both het; phase unknown.",
+                  "Loss experiments link mitochondrial GSH import to iron–sulfur proteins, OXPHOS and metabolic-state-dependent fitness. SLC25A40 redundancy and feedback regulation may buffer partial defects. Normal whole-cell GSH would not exclude impaired mitochondrial import. Neither exact allele has demonstrated reduced transport. [8–10]"
+                ],
+                [
+                  "HSPD1 p.Glu335Lys Het, DP32; VUS.",
+                  "Hspd1 heterozygous knockout mice show delayed motor deficits, reduced ATP synthesis and complex III assembly defects. A partial proteostasis-reserve effect could converge with SLC25A39 on respiratory-chain function. Mouse dosage loss is not evidence that this missense allele impairs chaperoning. [11]"
+                ],
+                [
+                  "CACNA1A p.Arg2205Gln Het, DP26; VUS.",
+                  "CaV2.1 contributes to synaptic regulation; experimental lysosomal calcium-channel loss disrupts organelle fusion. Pre-existing sensory symptoms motivate a stress-recovery hypothesis. Neither neuronal excitability nor lysosomal dysfunction is established for this allele. [12]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "focused-tests",
+          "page": 2,
+          "title": "4 | Focused tests that could distinguish modifiers from bystanders",
+          "group": "Primary research priorities",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "First, computational/sequence prerequisites: confirm exact alleles, transcripts and local evidence; resolve SLC25A39 cis/trans phase using informative reads or targeted long-read/segregation if needed (prior exact-window review found no shared fragments). A trans result would refine the experimental genotype, not establish dysfunction. [P3]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "1. KCNT1: compare wild-type, R262W and 1:1 coexpression by patch clamp; assess current, gating, sodium dependence and separate NAD+/NADH responses. 2. SLC25A39: model the phased genotype; quantify mitochondrial isotope-labelled GSH uptake, GSH/GSSG, iron–sulfur enzymes and respiratory reserve under baseline and controlled metabolic stress. 3. CACNA1A/HSPD1: test channel/lysosomal fusion or chaperone/respiratory assembly, respectively, including recovery after stress. 4. HLA/KIR: confirm relevant types if necessary; compare receptor-defined NK subsets and antigen-specific T-cell responses against defined targets."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Discriminating result: reproducible genotype-dependent impairment, especially under stress, reversed by allele correction in matched cellular models. Normal results in relevant conditions lower priority; nonspecific abnormalities in patient cells alone cannot separate inherited susceptibility from acquired disease. These are specialist research assays, not routine clinical tests; no genotype-directed treatment or patient stress challenge is proposed."
+            }
+          ]
+        },
+        {
+          "id": "primary-references",
+          "page": 2,
+          "title": "Evidence register",
+          "group": "Evidence and limitations",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Patient sources: [P1] WGS_full_report_20261125_v2.txt, “Clinical context”, “Rare variants”, “Incidental findings”, “Medication-related findings”. [P2] KIR_HLA_clinical_report_v4.pdf, pp. 1–4 (PDF page numbering), and technical handoff §§4, 7, 9–11. [P3] PGS clinical report, “Disease-focused context”; technical report, “Separate targeted follow-up”. [P4] Sensory clinical interpretation, “Clinical relevance and next steps”."
+            },
+            {
+              "kind": "paragraph",
+              "text": "[1–2] SCOURGE HLA study (2023), PMID 37528566; multicentre HLA-C*04:01 study (2021), PMC8410317. [3–5] Lin et al., Nat Immunol (2026); OAS1, Nat Genet (2022); DecodeME (2025; preprint cited in P3). [6–7] Filareto et al., Front Cell Neurosci (2025), Fig. 1; Tamsett et al., J Neurosci (2009), Figs. 5–6. [8–10] Wang et al., Nature (2021); Shi et al., Nat Commun (2022); Liu et al., Science (2023). [11–12] Hspd1 mouse study (2013), PMID 23466696; Tian et al., PLoS Biol (2015). Scope: synthesis of the revised Pro interpretation, supplied source reports and cited literature. No new raw-read analysis or patient functional testing; all original technical dispositions remain unchanged."
+            }
+          ]
+        },
+        {
+          "id": "secondary-scope",
+          "page": 3,
+          "title": "Appendix A — purpose",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Purpose: preserve the nine previously omitted candidate groups (KCNH5, GRM1, CNTN5, SLC6A13, NNT, C4A/C4B, CLYBL, GRIN2A and TUFM) for future research. Inclusion reflects a reason to retain evidence, not a finding of increased individual risk. Original observations, new biological context and proposed tests are distinguished below. No new patient callset, RNA, protein or functional assay was examined."
+            }
+          ]
+        },
+        {
+          "id": "kcnh5",
+          "page": 3,
+          "title": "A1 | KCNH5 — neuronal excitability",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A1]: GRCh38 chr14:62707663 T>C, p.Ile938Val, GT 0/1, DP22; VUS. The WGS report retained it for epilepsy/developmental phenotype and segregation; no variant-specific mechanism was demonstrated. Exact transcript version, GQ, AD and frequency are not printed in the supplied summary."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [13]: Kv10.2 regulates somatodendritic electrical coupling. Human disease studies implicate missense changes in voltage-sensing/pore domains; p.Arg327His changes channel gating. That is evidence for other alleles, not Ile938Val. A subtle stress-dependent effect is speculative; neither gain nor loss of function can be assigned. Next: recover exact transcript/domain, population frequency and current allele evidence before considering heterozygous patch-clamp testing alongside KCNT1."
+            }
+          ]
+        },
+        {
+          "id": "grm1",
+          "page": 3,
+          "title": "A2 | GRM1 — glutamatergic regulation",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A1]: chr6:146434416 C>A, p.Pro1069Thr, VUS; phenotype conditional. The supplied text does not give GT, GQ, DP, AD, frequency or transcript version for this row. The report did not establish a GRM1-related neurological disorder."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [14]: mGluR1 signals through G proteins, phospholipase C and intracellular calcium. Altered signaling could affect neuronal adaptation, but no direction of effect, functional evidence or postviral association is established for this allele here. Next: recover allele-level data; only then consider ligand-response and signaling assays in the appropriate isoform."
+            }
+          ]
+        },
+        {
+          "id": "cntn5",
+          "page": 3,
+          "title": "A3 | CNTN5 — sensory circuitry / structural uncertainty",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A1]: DELLY INV00001975, chr11:99819752–99820579; registry CF-CNTN5-JUNCTION. Nine split fragments and six potentially overlapping pairs support one 3-to-3 junction; no reciprocal junction, 7 bp query gap. Nominal interval crosses 13 terminal coding bases in three transcripts. Full structure, phase and functional effect unresolved; do not count 15 independent molecules or infer a simple inversion/knockout."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [15]: Cntn5-null mice show disturbed auditory-brainstem synapse development and delayed auditory response latencies. This makes sensory-circuit vulnerability worth retaining given longstanding tinnitus and later sound intolerance [P1, P4]; the animal developmental phenotype is not proof of this patient’s altered auditory physiology. Next: resolve both breakpoints and transcript consequences with local assembly or targeted long reads; correlate with existing hearing records before functional studies."
+            }
+          ]
+        },
+        {
+          "id": "slc6a13",
+          "page": 3,
+          "title": "A4 | SLC6A13 — transport hypothesis, low priority",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A1]: chr12:259833 CA>C, p.Val74CysfsTer32 on an alternative transcript. Function unproven; GT, depth, quality, frequency and precise transcript are not supplied in the summary."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale/counterevidence [16]: GAT2 transports GABA and taurine, but mouse deletion studies localize it largely outside brain parenchyma and show altered tissue taurine, not a major synaptic GABA-inactivation role. Do not infer impaired central inhibition. Next: establish transcript relevance and true allele consequence before any transport experiment."
+            }
+          ]
+        },
+        {
+          "id": "nnt",
+          "page": 4,
+          "title": "A5 | NNT — mitochondrial NADPH and stress reserve",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A1]: chr5:43645469 C>G, p.Pro468Arg. Described as a single unclassified allele in a recessive disease gene, retained among uncertain/unclassified candidates. No patient NNT activity or adrenal phenotype established. Exact GT, transcript, DP, GQ, AD and population frequency are not printed in the supplied summary; do not assume pathogenic carrier status."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [17–18]: NNT uses the mitochondrial proton gradient to support NADPH production, supplying reducing equivalents for antioxidant systems, including glutathione recycling. Human NNT deficiency causes recessive glucocorticoid deficiency; knockdown experiments in adrenal cells demonstrate redox impairment. A partial-function allele could affect reserve under stress and converge with SLC25A39-mediated glutathione import, but this is a gene-level hypothesis. Neither redox deficit, adrenal dysfunction, nor interaction with the patient’s other alleles is established."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Discriminating test: recover exact annotation, frequency and read support; if credible, compare NNT activity, mitochondrial NADPH/redox state and recovery in matched cells under controlled stress. Check existing endocrine data if a specific adrenal-insufficiency question arises; biochemical abnormalities alone cannot attribute effects to Pro468Arg. Normal relevant allele-model function would lower its priority."
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "page": 4,
+          "title": "A6 | C4A/C4B — quantitative immune-response variation",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A2–A3]: C4Investigator, 25 Nov 2026, research-grade. Source BAM GRCh38, vendor-filtered/deduplicated; pinned commit a3bd9eb860bf9e7bb712554c61d8775e24eeeabb. Regional MHC read extraction yielded 525,280 pairs. Pileup-based result recovered after HTML export failure; numerical audit reproduced rounded calls from saved depth/count data, not a new specimen."
+            },
+            {
+              "headers": [
+                "Metric",
+                "Observed / reported",
+                "Interpretive limit"
+              ],
+              "kind": "table",
+              "rows": [
+                [
+                  "Total C4",
+                  "2 × 40 / 23 = 3.47826087; rounded 3",
+                  "0.021739 below 3.5; +0.625% crosses boundary. No calibrated CI."
+                ],
+                [
+                  "C4A / C4B",
+                  "2 / 1; exon 26 counts 18.8 / 8.0",
+                  "A-like fraction 70.15%; marker-derived, unphased."
+                ],
+                [
+                  "Long / short",
+                  "2 / 1; depth signals 29.4275 / 11",
+                  "HERV insertion status, not phased to A/B."
+                ],
+                [
+                  "Rodgers / Chido",
+                  "1 / 2; exon 28 counts 11 / 14",
+                  "Different marginals; recombination possible, not demonstrated."
+                ],
+                [
+                  "If total rounded to 4",
+                  "A/B 3/1; L/S 3/1; Rg/Ch 2/2",
+                  "Sensitivity illustration only, not another measured genotype."
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "text": "Technical qualifications: combined C4 median 40 (six DP rows, columns 17,500–20,000); TNXB MHC median 23 denominator; C4 MHC median 17 passes gate ≥6. E29_16 G39/T1/INS0 is a narrow insertion-marker observation. The unused mhc_c4_copy and c4_exon_del zeros are not biology. Nine of 21,058 symbol strings differ in an intron-9 reconstruction; original R results retained. No functional copy count or read-backed phase. DELLY’s coding mask means its earlier negative result cannot clear C4."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Modifier rationale: C4 dosage may influence classical/lectin complement capacity and immune-complex handling. Three copies occur in population cohorts; neither low activity nor an adverse direction for viral clearance/chronicity follows from this genotype. HLA and C4 lie in the MHC; do not count them as independent additive risk evidence without haplotype/LD analysis. Next: review existing C3/C4 and CH50 (AH50 if indicated); targeted ddPCR if exact copy number is consequential. Normal complement function would weaken a broad complement-deficit hypothesis, not exclude every context-dependent effect. [A2, A3, 19]"
+            }
+          ]
+        },
+        {
+          "id": "clybl",
+          "page": 5,
+          "title": "A7 | CLYBL — mitochondrial B12 handling and immunometabolism",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A4–A6]: rs117553493 C/C is the lead comparator (study contrast CC to CT; replication reported in UKB2). The preprint describes a blood cis-eQTL and candidate enhancer at this lead; the putamen analysis concerns other linked markers. Four supported shared-set genotypes lack alternate alleles associated with higher CLYBL expression in the reported model. No patient RNA, protein, B12 phenotype or haplotype phase was measured."
+            },
+            {
+              "headers": [
+                "rsID / GRCh38 chr13 POS",
+                "REF/ALT; final GT",
+                "GQ; DP / MIN; fragments",
+                "GWAS PIP T2 | T3"
+              ],
+              "kind": "table",
+              "rows": [
+                [
+                  "rs117553493 99911262",
+                  "C/T; C/C",
+                  "81; 31/28; C24",
+                  "Outside | Outside"
+                ],
+                [
+                  "rs9585273 99907535",
+                  "G/A; WITHHELD",
+                  "57; 21/21; G16",
+                  "0.515 | Excluded"
+                ],
+                [
+                  "rs9585274 99910510",
+                  "G/A; G/G",
+                  "34; 23/23; G17, DEL1",
+                  "0.134 | 0.28"
+                ],
+                [
+                  "rs79025431 99912382",
+                  "C/T; C/C",
+                  "72; 30/29; C21",
+                  "0.114 | 0.24"
+                ],
+                [
+                  "rs60217909 99913530",
+                  "C/T; C/C",
+                  "72; 29/26; C27",
+                  "0.051 | 0.10"
+                ],
+                [
+                  "rs79477241 99917322",
+                  "T/C; T/T",
+                  "44; 26/26; T18",
+                  "0.182 | 0.38"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "text": "Hold preserved: rs9585273 source suggests G/G, but overlaps the generic mapping-exclusion interval at chr13:99,907,535. Concordant reads do not remove the hold. This is not evidence of a deletion. At rs9585274, 17/18 qualifying observations support G (94.44%); the single deletion-bearing fragment does not establish a deletion call. [A5, A6]"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Fine-mapping: Table 2 is the five-variant full GWAS credible set. Table 3 refits 2,078 shared GWAS/eQTL variants and omits the highest-PIP member rs9585273. For its four shared variants the authors report colocalization PP.H4=0.994 with putamen CLYBL expression (GTEx v10). Do not combine or renormalize PIPs, treat four linked markers as four independent effects, or infer low patient expression. SuSiE compatibility with the nonadditive genotype-transition statistics and dosage LD was not verified. The separate Arg259-stop allele rs41281112 was outside the run; the paper reports no ME/CFS association for it. Its patient genotype is unknown."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional gene-level evidence [20]: experiments in CLYBL-deficient cells demonstrate accumulation of C5-pathway metabolites and disturbed mitochondrial cobalamin metabolism; itaconyl-CoA can inactivate the B12 cofactor of methylmalonyl-CoA mutase (MMUT). Itaconate is an immunomodulatory metabolite. This is a concrete route by which immune activation could interact with mitochondrial metabolism if relevant CLYBL function were reduced. However, even homozygous human CLYBL loss has been observed in apparently healthy people with lower circulating B12. The patient’s common tags are not a CLYBL knockout and do not establish this mechanism."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Research next step: resolve the existing map hold only if necessary; audit the allele-specific eQTL/LD and colocalization before testing expression. Existing B12, MMA and renal-function results can contextualize systemic B12 status, but cannot establish tissue-specific CLYBL effects. For research, measure CLYBL expression/activity and relevant metabolites in a validated genotype/allele-edited model, with controlled itaconate exposure and matched controls. Do not infer supplementation need or response from these markers."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Evidence level: plausible pathway hypothesis with preliminary, non-replicated-in-DecodeME association; no demonstrated patient metabolic defect. See next page for study-level counterevidence."
+            }
+          ]
+        },
+        {
+          "id": "grin2a",
+          "page": 6,
+          "title": "A8 | GRIN2A — glutamatergic signaling",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A4–A6]: rs74963073, chr16:10008215 C>T; C/C, GQ90, DP33/MIN_DP29, C21 qualifying fragments. Intronic association; author-reported enhancer context. Comparator CC to CT, reported replication in AoU. No patient nonreference allele at this site, gene-wide GRIN2A assessment, expression measurement or assigned receptor-function change."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [21]: GluN2A-containing NMDA receptors participate in calcium-dependent synaptic plasticity. This raises a neuronal adaptation hypothesis alongside GRM1 and channel candidates, but neither effector-gene assignment nor altered NMDA signaling is established. Verify enhancer/effector context and independent replication before allele-editing studies. No NMDA-directed treatment inference."
+            }
+          ]
+        },
+        {
+          "id": "tufm",
+          "page": 6,
+          "title": "A9 | TUFM — mitochondrial translation / innate immune signaling",
+          "group": "Secondary susceptibility candidates",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Original evidence [A4–A6]: SBK1-region rs76847656, chr16:28261692 T>C; T/T, GQ99, DP39/MIN_DP36, T27 fragments. Comparator TT to CT, replication reported in AoU. SBK1 is the nearest-gene label; SH2B1 and TUFM are regional hypotheses, with whole-blood cis-eQTLs reported for TUFM and CCDC101. Effect allele and slope were not independently verified. No TUFM coding variant or altered TUFM expression established by this run."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional rationale [22–23]: TUFM participates in mitochondrial protein translation. In cell experiments the NLRX1–TUFM complex promotes autophagy while limiting RIG-I-like receptor-induced type I interferon. Thus a real regulatory effect could influence both bioenergetics and antiviral responses; its net direction would depend on context. Neither diminished translation nor excessive viral immune suppression follows from T/T. First audit effect allele, tissue specificity, LD and competing effector genes; then consider expression/translation and IFN/autophagy assays in matched models if the signal holds."
+            }
+          ]
+        },
+        {
+          "id": "seven-leads",
+          "page": 6,
+          "title": "Seven lead markers from the same source study [A4–A6]",
+          "group": "Association study context",
+          "blocks": [
+            {
+              "headers": [
+                "Locus / marker",
+                "GRCh38 POS; REF/ALT",
+                "GT; GQ; DP/MIN",
+                "Fragments; contrast; replication"
+              ],
+              "kind": "table",
+              "rows": [
+                [
+                  "ETV5 rs115186419",
+                  "3:186075329 T/C",
+                  "T/T; 90; 33/30",
+                  "T26; TT→CT; AoU"
+                ],
+                [
+                  "CSMD1 rs73175505",
+                  "8:5338479 C/T",
+                  "C/C; 90; 34/32",
+                  "C26; CC→CT; UKB2"
+                ],
+                [
+                  "BICD1 rs261902",
+                  "12:32323793 A/G",
+                  "A/G; 99; 36/—",
+                  "A10/G16; AG→AA; AoU"
+                ],
+                [
+                  "CLYBL rs117553493",
+                  "13:99911262 C/T",
+                  "C/C; 81; 31/28",
+                  "C24; CC→CT; UKB2"
+                ],
+                [
+                  "RORA rs72741654",
+                  "15:61322139 C/T",
+                  "C/C; 63; 22/21",
+                  "C18; CC→CT; AoU"
+                ],
+                [
+                  "GRIN2A rs74963073",
+                  "16:10008215 C/T",
+                  "C/C; 90; 33/29",
+                  "C21; CC→CT; AoU"
+                ],
+                [
+                  "SBK1 rs76847656",
+                  "16:28261692 T/C",
+                  "T/T; 99; 39/36",
+                  "T27; TT→CT; AoU"
+                ]
+              ]
+            },
+            {
+              "kind": "paragraph",
+              "text": "All seven calls match the first genotype in the selected comparison; the paper estimates a lower probability for the second. These are comparator genotypes, not seven damaging mutations. BICD1 is the sole supported nonreference allele: vendor/gVCF concordance, AD13/23, common G AF0.823, intronic NM_001714.4 / ENST00000652176.1:c.1006-3668A>G, VEP MODIFIER. Broad candidate mask only (diagnostic); no blocking depth/map overlap. ETV5 intronic; CSMD1 nearest-gene label with an unidentified second credible-set member; RORA distinct severe-ME/CFS signal not in LD. No causal gene assignment or summed risk score. [A4–A6]"
+            }
+          ]
+        },
+        {
+          "id": "association-boundaries",
+          "page": 7,
+          "title": "Association evidence and technical boundaries [A4–A6]",
+          "group": "Evidence and limitations",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "Slaughter v2 is a preprint: UKB discovery 1,268 cases/113,132 controls; UKB2 319 cases, AoU 371 cases. No lead was significant in all three primary cohorts. Explicit PEM was not required by biobank phenotyping. The risk differences describe genotype transitions, not additive ORs or calibrated individual risks. DecodeME lookups were near-null: ETV5 RD −0.0014 (95% CI −0.0036,+0.0008), p=.23; CSMD1 +0.0004 (−0.0018,+0.0026), p=.72; BICD1 +0.0000 (−0.0029,+0.0029), p=.99; CLYBL −0.0002 (−0.0024,+0.0019), p=.85. Shared UKB controls and omitted age limit independence. FDR audit: displayed q-values match BH over 176 displayed rows; under one 670,243-test BH family with 176 rejections, largest rejected p ≤1.313×10⁻⁵; six displayed p-values exceed this. Export/selection definitions need reconciliation; not proof of invalidity."
+            },
+            {
+              "kind": "paragraph",
+              "text": "The bounded 12-site run used original GRCh38 gVCF, vendor SNP/indel VCFs, BAM and FASTA, bcftools 1.22/samtools 1.22.1; VEP116.3. All 12 REF checks and 52 commands completed; 11 supported GTs (10 reference, one nonreference), one hold. GQ≥20/DP≥10, explicit reference blocks, concordant vendor PASS for accepted SNP ALT, AD/fragment balance, MQ/BQ≥20 and three masks; all 11 pass GQ30. Aggregate dispositions replayed, not raw-read counts. Missing variant-only rows are not reference calls. Raw inputs/full 64-row table not supplied here; exact unreported GT/quality/AF/transcript fields remain unknown."
+            }
+          ]
+        },
+        {
+          "id": "research-order",
+          "page": 7,
+          "title": "Practical research order (not a disease-risk ranking)",
+          "group": "Evidence and limitations",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "First: retain primary KCNT1/SLC25A39/CACNA1A/HSPD1 and HLA/KIR priorities from pages 1–2. For secondary candidates, obtain existing WGS 64-row ledger and CNTN5 junction evidence before new sequencing. Consider CLYBL and TUFM for pathway-specific literature/association work, not confirmed deficiencies. Reconcile C4 only if functional evidence/decision warrants it. NNT and CNTN5 merit focused resolution; KCNH5 and GRM1 need exact-allele evidence; SLC6A13 is transcript-dependent and biologically weaker for central inhibition. GRIN2A requires replicated regulatory evidence. Normal targeted assays may lower priority; patient-cell abnormalities alone cannot prove inherited effects. No ad hoc multi-gene risk score or genotype-directed therapy."
+            }
+          ]
+        },
+        {
+          "id": "appendix-references",
+          "page": 7,
+          "title": "Patient-source register (additional to P1–P4)",
+          "group": "Evidence and limitations",
+          "blocks": [
+            {
+              "kind": "paragraph",
+              "text": "[A1] WGS_full_report_20261125_v2.txt: “Rare variants: principal clinical questions”, “Incidental findings and biological hypotheses”, “Other retained structural findings”, “Additional retained nuclear alleles”, “What remains unresolved”. Underlying register: 02_registers/nuclear/reconciled_nuclear_20261125.tsv (not supplied as a separate file); E5 structural register. [A2] C4 clinical report (sample identifier omitted).pdf, pp. 1–3. [A3] TECHNICAL_REPORT.md (C4Investigator), §§1, 3–5, 8. [A4] MECFS_clinical_report.md, §§1–3. [A5] MECFS_technical_report.md, §§1, 3–5. [A6] PRO_final_interpretation_original.pdf, pp. 1–3. Slaughter v2: doi:10.64898/2026.09.09.26362115 (as recorded in supplied reports; preprint)."
+            },
+            {
+              "kind": "paragraph",
+              "text": "Additional scientific references (gene-level, not patient validation)"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[13] KCNH5 disease and domain study, Neurology (2023). PMC9946193"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[14] NCBI Gene: GRM1; RefSeq curated function. Gene 2911"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[15] Toyoshima et al., CNTN5-deficient auditory pathways, Dev Biol (2009). PMID 19818338"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[16] GAT2 deletion alters liver and brain taurine, J Biol Chem (2012). PMID 22896705"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[17] NCBI Gene: NNT; RefSeq curated function. Gene 23530"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[18] Meimaridou et al., NNT and glucocorticoid deficiency, Nat Genet (2012). PMID 22634753"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[19] C4Investigator method and population context, HLA. PMID 37899688"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[20] Shen et al., CLYBL connects itaconate to vitamin B12, Cell (2017). PMID 29056341"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[21] NCBI Gene: GRIN2A; RefSeq curated function. Gene 2903"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[22] NCBI Gene: TUFM; RefSeq curated function. Gene 7284"
+            },
+            {
+              "kind": "paragraph",
+              "text": "[23] Lei et al., NLRX1–TUFM, IFN and autophagy, Immunity (2012). PMID 22749352"
+            },
+            {
+              "kind": "paragraph",
+              "text": "Scope: this appendix preserves the nine discussed secondary candidate groups and the related 12-site context. It does not promote other incidental, benign or downgraded original findings, repeat genome-wide work, or replace the complete WGS, C4, KIR/HLA, PGS, sensory or STR archives. New gene-level references are contextual, not an exhaustive current exact-allele literature or ClinVar reclassification."
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "section_id": "immune-resistance",
+          "gene": "HLA-C",
+          "kind": "hla_allele",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "HLA-C*04:01",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "hla-c-0401",
+          "status": "retained_call",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {
+            "context": "Acute severity association; chronicity unconfirmed.",
+            "method": "xHLA"
+          }
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "HLA-C",
+          "kind": "hla_group",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "C2/C2",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": "not fully phased",
+          "classification": null,
+          "id": "hla-c2",
+          "status": "strongly_favored",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "KIR2DS1",
+          "kind": "kir_prediction",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "kir2ds1",
+          "status": "predicted",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {
+            "finding": "KIR2DS1 predicted"
+          }
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "KIR2DS4",
+          "kind": "structural_finding",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "kir2ds4",
+          "status": "conditional",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {
+            "finding": "Deletion read-supported; absence of intact copy conditional"
+          }
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "HLA-B",
+          "kind": "hla_leader",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "−21T/T",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "hla-b-leader",
+          "status": "inferred",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "OAS1",
+          "kind": "snp",
+          "rsid": "rs10774671",
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "G/A",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs10774671",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "OAS1",
+          "kind": "snp",
+          "rsid": "rs1131454",
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "G/G",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs1131454",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {
+            "two_site_haplotypes_as_reported": [
+              "G–G",
+              "A–G"
+            ]
+          }
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "OAS1",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Leu139Phe",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "oas1-l139f",
+          "status": "function_unresolved",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "BTN2A2",
+          "kind": "gwas_marker",
+          "rsid": "rs9358913",
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "G/G",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs9358913",
+          "status": "reported_association_marker",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "immune-resistance",
+          "gene": "ARFGEF2/CSE1L",
+          "kind": "indel",
+          "rsid": "rs11482246",
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": "T/TA",
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs11482246",
+          "status": "manual_indel",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "kcnt1",
+          "gene": "KCNT1",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Arg262Trp",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": "heterozygous",
+          "dp": 19,
+          "gq": 99,
+          "min_dp": null,
+          "phase": null,
+          "classification": "conflicting ClinVar",
+          "id": "kcnt1-r262w",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            1
+          ],
+          "details": {
+            "alias": "R262W",
+            "function": "No exact-allele functional study reported"
+          }
+        },
+        {
+          "section_id": "mitochondrial-recovery",
+          "gene": "SLC25A39",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Thr130Ile",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": "heterozygous",
+          "dp": 25,
+          "gq": 99,
+          "min_dp": null,
+          "phase": "unknown",
+          "classification": null,
+          "id": "slc25a39-t130i",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            2
+          ],
+          "details": {
+            "older_protein_name": "p.Thr122Ile"
+          }
+        },
+        {
+          "section_id": "mitochondrial-recovery",
+          "gene": "SLC25A39",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Phe239Leu",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": "heterozygous",
+          "dp": 18,
+          "gq": 99,
+          "min_dp": null,
+          "phase": "unknown",
+          "classification": null,
+          "id": "slc25a39-f239l",
+          "status": "reported",
+          "allele_depth": [
+            8,
+            10
+          ],
+          "source_pages": [
+            2
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "mitochondrial-recovery",
+          "gene": "HSPD1",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Glu335Lys",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": "heterozygous",
+          "dp": 32,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": "VUS",
+          "id": "hspd1-e335k",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            2
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "mitochondrial-recovery",
+          "gene": "CACNA1A",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Arg2205Gln",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": "heterozygous",
+          "dp": 26,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": "VUS",
+          "id": "cacna1a-r2205q",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            2
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "kcnh5",
+          "gene": "KCNH5",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Ile938Val",
+          "chromosome": "14",
+          "position": 62707663,
+          "end_position": null,
+          "ref": "T",
+          "alt": "C",
+          "genotype": "0/1",
+          "zygosity": "heterozygous",
+          "dp": 22,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": "VUS",
+          "id": "kcnh5-i938v",
+          "status": "reported",
+          "allele_depth": null,
+          "source_pages": [
+            3
+          ],
+          "details": {
+            "reference_build": "GRCh38"
+          }
+        },
+        {
+          "section_id": "grm1",
+          "gene": "GRM1",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Pro1069Thr",
+          "chromosome": "6",
+          "position": 146434416,
+          "end_position": null,
+          "ref": "C",
+          "alt": "A",
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": "VUS",
+          "id": "grm1-p1069t",
+          "status": "phenotype_conditional",
+          "allele_depth": null,
+          "source_pages": [
+            3
+          ],
+          "details": {}
+        },
+        {
+          "section_id": "cntn5",
+          "gene": "CNTN5",
+          "kind": "structural_junction",
+          "rsid": null,
+          "protein": null,
+          "chromosome": "11",
+          "position": 99819752,
+          "end_position": 99820579,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "cntn5-junction",
+          "status": "structure_unresolved",
+          "allele_depth": null,
+          "source_pages": [
+            3
+          ],
+          "details": {
+            "caller_id": "DELLY INV00001975",
+            "nominal_terminal_coding_bases": 13,
+            "orientation": "3-to-3",
+            "phase": "unresolved",
+            "potentially_overlapping_pairs": 6,
+            "query_gap_bp": 7,
+            "reciprocal_junction": false,
+            "registry": "CF-CNTN5-JUNCTION",
+            "split_fragments": 9,
+            "transcripts_crossed": 3
+          }
+        },
+        {
+          "section_id": "slc6a13",
+          "gene": "SLC6A13",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Val74CysfsTer32",
+          "chromosome": "12",
+          "position": 259833,
+          "end_position": null,
+          "ref": "CA",
+          "alt": "C",
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "slc6a13-v74fs",
+          "status": "transcript_dependent",
+          "allele_depth": null,
+          "source_pages": [
+            3
+          ],
+          "details": {
+            "transcript": "alternative transcript; precise ID not supplied"
+          }
+        },
+        {
+          "section_id": "nnt",
+          "gene": "NNT",
+          "kind": "coding_allele",
+          "rsid": null,
+          "protein": "p.Pro468Arg",
+          "chromosome": "5",
+          "position": 43645469,
+          "end_position": null,
+          "ref": "C",
+          "alt": "G",
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": "unclassified",
+          "id": "nnt-p468r",
+          "status": "unclassified",
+          "allele_depth": null,
+          "source_pages": [
+            4
+          ],
+          "details": {
+            "finding": "Single unclassified allele in recessive disease gene; GT not supplied"
+          }
+        },
+        {
+          "section_id": "c4",
+          "gene": "C4A/C4B",
+          "kind": "copy_number_estimate",
+          "rsid": null,
+          "protein": null,
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "c4-copy-number",
+          "status": "threshold_sensitive",
+          "allele_depth": null,
+          "source_pages": [
+            4
+          ],
+          "details": {
+            "C4A": 2,
+            "C4B": 1,
+            "a_like_fraction_percent": 70.15,
+            "analysis_date": "2026-11-25",
+            "c4_mhc_median": 17,
+            "calibrated_ci": null,
+            "chido": 2,
+            "combined_c4_median": 40,
+            "commit": "a3bd9eb860bf9e7bb712554c61d8775e24eeeabb",
+            "distance_below_boundary": 0.021739,
+            "e29_16": {
+              "G": 39,
+              "INS": 0,
+              "T": 1
+            },
+            "exon26_counts": [
+              18.8,
+              8.0
+            ],
+            "exon28_counts": [
+              11,
+              14
+            ],
+            "intron9_differing_strings": 9,
+            "intron9_symbol_strings": 21058,
+            "long": 2,
+            "long_short_depth": [
+              29.4275,
+              11
+            ],
+            "method": "C4Investigator",
+            "mhc_gate_minimum": 6,
+            "percent_increase_crosses_boundary": 0.625,
+            "phase": "unphased",
+            "reference_build": "GRCh38",
+            "regional_mhc_pairs": 525280,
+            "rodgers": 1,
+            "sensitivity_illustration_only": {
+              "C4A": 3,
+              "C4B": 1,
+              "chido": 2,
+              "long": 3,
+              "rodgers": 2,
+              "short": 1,
+              "total": 4
+            },
+            "short": 1,
+            "tnxb_mhc_median": 23,
+            "total_rounded": 3,
+            "total_unrounded": 3.47826087,
+            "unused_zero_fields": [
+              "mhc_c4_copy",
+              "c4_exon_del"
+            ]
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs117553493",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99911262,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 31,
+          "gq": 81,
+          "min_dp": 28,
+          "phase": null,
+          "classification": null,
+          "id": "rs117553493",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            5,
+            6
+          ],
+          "details": {
+            "gwas_pip_table_2": null,
+            "gwas_pip_table_3": null,
+            "qualifying_fragments_as_reported": "C24",
+            "reference_build": "GRCh38",
+            "reported_replication": "UKB2",
+            "study_contrast": "CC→CT",
+            "table_2_disposition": "Outside",
+            "table_3_disposition": "Outside"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs9585273",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99907535,
+          "end_position": null,
+          "ref": "G",
+          "alt": "A",
+          "genotype": null,
+          "zygosity": null,
+          "dp": 21,
+          "gq": 57,
+          "min_dp": 21,
+          "phase": null,
+          "classification": null,
+          "id": "rs9585273",
+          "status": "withheld",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "gwas_pip_table_2": 0.515,
+            "gwas_pip_table_3": null,
+            "hold_reason": "Generic mapping-exclusion interval; not evidence of deletion",
+            "qualifying_fragments_as_reported": "G16",
+            "reference_build": "GRCh38",
+            "source_suggested_gt": "G/G",
+            "table_2_disposition": "Included",
+            "table_3_disposition": "Excluded"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs9585274",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99910510,
+          "end_position": null,
+          "ref": "G",
+          "alt": "A",
+          "genotype": "G/G",
+          "zygosity": null,
+          "dp": 23,
+          "gq": 34,
+          "min_dp": 23,
+          "phase": null,
+          "classification": null,
+          "id": "rs9585274",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "gwas_pip_table_2": 0.134,
+            "gwas_pip_table_3": 0.28,
+            "qualifying_fragments_as_reported": "G17, DEL1",
+            "reference_build": "GRCh38",
+            "table_2_disposition": "Included",
+            "table_3_disposition": "Included"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs79025431",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99912382,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 30,
+          "gq": 72,
+          "min_dp": 29,
+          "phase": null,
+          "classification": null,
+          "id": "rs79025431",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "gwas_pip_table_2": 0.114,
+            "gwas_pip_table_3": 0.24,
+            "qualifying_fragments_as_reported": "C21",
+            "reference_build": "GRCh38",
+            "table_2_disposition": "Included",
+            "table_3_disposition": "Included"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs60217909",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99913530,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 29,
+          "gq": 72,
+          "min_dp": 26,
+          "phase": null,
+          "classification": null,
+          "id": "rs60217909",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "gwas_pip_table_2": 0.051,
+            "gwas_pip_table_3": 0.1,
+            "qualifying_fragments_as_reported": "C27",
+            "reference_build": "GRCh38",
+            "table_2_disposition": "Included",
+            "table_3_disposition": "Included"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "gwas_marker",
+          "rsid": "rs79477241",
+          "protein": null,
+          "chromosome": "13",
+          "position": 99917322,
+          "end_position": null,
+          "ref": "T",
+          "alt": "C",
+          "genotype": "T/T",
+          "zygosity": null,
+          "dp": 26,
+          "gq": 44,
+          "min_dp": 26,
+          "phase": null,
+          "classification": null,
+          "id": "rs79477241",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "gwas_pip_table_2": 0.182,
+            "gwas_pip_table_3": 0.38,
+            "qualifying_fragments_as_reported": "T18",
+            "reference_build": "GRCh38",
+            "table_2_disposition": "Included",
+            "table_3_disposition": "Included"
+          }
+        },
+        {
+          "section_id": "clybl",
+          "gene": "CLYBL",
+          "kind": "coding_allele",
+          "rsid": "rs41281112",
+          "protein": "Arg259-stop",
+          "chromosome": null,
+          "position": null,
+          "end_position": null,
+          "ref": null,
+          "alt": null,
+          "genotype": null,
+          "zygosity": null,
+          "dp": null,
+          "gq": null,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs41281112",
+          "status": "outside_run_unknown",
+          "allele_depth": null,
+          "source_pages": [
+            5
+          ],
+          "details": {
+            "finding": "Outside bounded run; patient genotype unknown"
+          }
+        },
+        {
+          "section_id": "seven-leads",
+          "gene": "ETV5",
+          "kind": "gwas_marker",
+          "rsid": "rs115186419",
+          "protein": null,
+          "chromosome": "3",
+          "position": 186075329,
+          "end_position": null,
+          "ref": "T",
+          "alt": "C",
+          "genotype": "T/T",
+          "zygosity": null,
+          "dp": 33,
+          "gq": 90,
+          "min_dp": 30,
+          "phase": null,
+          "classification": null,
+          "id": "rs115186419",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "qualifying_fragments_as_reported": "T26",
+            "reference_build": "GRCh38",
+            "reported_replication": "AoU",
+            "study_contrast": "TT→CT"
+          }
+        },
+        {
+          "section_id": "seven-leads",
+          "gene": "CSMD1",
+          "kind": "gwas_marker",
+          "rsid": "rs73175505",
+          "protein": null,
+          "chromosome": "8",
+          "position": 5338479,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 34,
+          "gq": 90,
+          "min_dp": 32,
+          "phase": null,
+          "classification": null,
+          "id": "rs73175505",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "qualifying_fragments_as_reported": "C26",
+            "reference_build": "GRCh38",
+            "reported_replication": "UKB2",
+            "study_contrast": "CC→CT"
+          }
+        },
+        {
+          "section_id": "seven-leads",
+          "gene": "BICD1",
+          "kind": "gwas_marker",
+          "rsid": "rs261902",
+          "protein": null,
+          "chromosome": "12",
+          "position": 32323793,
+          "end_position": null,
+          "ref": "A",
+          "alt": "G",
+          "genotype": "A/G",
+          "zygosity": null,
+          "dp": 36,
+          "gq": 99,
+          "min_dp": null,
+          "phase": null,
+          "classification": null,
+          "id": "rs261902",
+          "status": "supported_nonreference",
+          "allele_depth": [
+            13,
+            23
+          ],
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "alternate_allele_frequency": 0.823,
+            "qualifying_fragments_as_reported": "A10/G16",
+            "reference_build": "GRCh38",
+            "reported_replication": "AoU",
+            "study_contrast": "AG→AA",
+            "transcript": "NM_001714.4 / ENST00000652176.1:c.1006-3668A>G",
+            "vendor_gvcf_concordant": true,
+            "vep_impact": "MODIFIER"
+          }
+        },
+        {
+          "section_id": "seven-leads",
+          "gene": "RORA",
+          "kind": "gwas_marker",
+          "rsid": "rs72741654",
+          "protein": null,
+          "chromosome": "15",
+          "position": 61322139,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 22,
+          "gq": 63,
+          "min_dp": 21,
+          "phase": null,
+          "classification": null,
+          "id": "rs72741654",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "qualifying_fragments_as_reported": "C18",
+            "reference_build": "GRCh38",
+            "reported_replication": "AoU",
+            "study_contrast": "CC→CT"
+          }
+        },
+        {
+          "section_id": "grin2a",
+          "gene": "GRIN2A",
+          "kind": "gwas_marker",
+          "rsid": "rs74963073",
+          "protein": null,
+          "chromosome": "16",
+          "position": 10008215,
+          "end_position": null,
+          "ref": "C",
+          "alt": "T",
+          "genotype": "C/C",
+          "zygosity": null,
+          "dp": 33,
+          "gq": 90,
+          "min_dp": 29,
+          "phase": null,
+          "classification": null,
+          "id": "rs74963073",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "qualifying_fragments_as_reported": "C21",
+            "reference_build": "GRCh38",
+            "reported_replication": "AoU",
+            "study_contrast": "CC→CT"
+          }
+        },
+        {
+          "section_id": "tufm",
+          "gene": "SBK1",
+          "kind": "gwas_marker",
+          "rsid": "rs76847656",
+          "protein": null,
+          "chromosome": "16",
+          "position": 28261692,
+          "end_position": null,
+          "ref": "T",
+          "alt": "C",
+          "genotype": "T/T",
+          "zygosity": null,
+          "dp": 39,
+          "gq": 99,
+          "min_dp": 36,
+          "phase": null,
+          "classification": null,
+          "id": "rs76847656",
+          "status": "supported_reference",
+          "allele_depth": null,
+          "source_pages": [
+            6
+          ],
+          "details": {
+            "qualifying_fragments_as_reported": "T27",
+            "reference_build": "GRCh38",
+            "regional_hypotheses": [
+              "SH2B1",
+              "TUFM"
+            ],
+            "reported_replication": "AoU",
+            "reported_whole_blood_cis_eqtls": [
+              "TUFM",
+              "CCDC101"
+            ],
+            "study_contrast": "TT→CT"
+          }
+        }
+      ]
+    }
+  ],
+  "consumer_profiles": [
+    {
+      "report_id": "report:513c897e57d98de9433573018f36230a",
+      "title": "Genetic Genie Detox Profile",
+      "report_date": "2026-11-25",
+      "collection_date": null,
+      "rows": [
+        {
+          "result_id": "result:32d2a71ad8debee9fba84d5d314d6169",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1799814",
+          "rsid": "rs1799814",
+          "gene_variation": "CYP1A1 C2453A",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:67be9826325364220e0737a0af6374fe",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4986883",
+          "rsid": "rs4986883",
+          "gene_variation": "CYP1A1 m3 T3205C",
+          "reported_alleles": "TT",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:e9fcf5bbf7eb35c30152d527de23ad89",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1048943",
+          "rsid": "rs1048943",
+          "gene_variation": "CYP1A1*2C A4889G",
+          "reported_alleles": "TT",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:fde2e80d95d785c5ec14e7438675134a",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs762551",
+          "rsid": "rs762551",
+          "gene_variation": "CYP1A2 164A>C",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:644373f844d337fb46ea602b45557153",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1056836",
+          "rsid": "rs1056836",
+          "gene_variation": "CYP1B1 L432V",
+          "reported_alleles": "GC",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:c14c78e4814074a4a2df9b62b61e7919",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1800440",
+          "rsid": "rs1800440",
+          "gene_variation": "CYP1B1 N453S",
+          "reported_alleles": "TT",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:051c98828a83460a3bd57847ac80d527",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs10012",
+          "rsid": "rs10012",
+          "gene_variation": "CYP1B1 R48G",
+          "reported_alleles": "GC",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:7ed01fa4f6373ae3ad24c241ebf5c2ea",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801272",
+          "rsid": "rs1801272",
+          "gene_variation": "CYP2A6*2 1799T>A",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:014fb03932da7f3d5203bbabc32cfbd7",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs568811809",
+          "rsid": "rs568811809",
+          "gene_variation": "CYP2A6*20",
+          "reported_alleles": "II",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:285c116521e6e024ff71b3f22bdb5720",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs12248560",
+          "rsid": "rs12248560",
+          "gene_variation": "CYP2C19*17",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:28f9c881e35f00b505960bf5b60b94e5",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1799853",
+          "rsid": "rs1799853",
+          "gene_variation": "CYP2C9*2 C430T",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:40045c127083586fec42e3a44cde185a",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1057910",
+          "rsid": "rs1057910",
+          "gene_variation": "CYP2C9*3 A1075C",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:4664014319ae60cde3e39ec00510bda1",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1065852",
+          "rsid": "rs1065852",
+          "gene_variation": "CYP2D6 100C>T",
+          "reported_alleles": "AA",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:ece8c7dec8601e8f4da10ffcb9c44180",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs16947",
+          "rsid": "rs16947",
+          "gene_variation": "CYP2D6 2850C>T",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:e9a77a4c3c905885819dcced639b72ba",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1135840",
+          "rsid": "rs1135840",
+          "gene_variation": "CYP2D6 S486T",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:24780358320cc4620c5a023f8cd7a822",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs55897648",
+          "rsid": "rs55897648",
+          "gene_variation": "CYP2E1*1B 10023G>A",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:cdaebc6e5b63f857c20f1d2f1c442e75",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs2070676",
+          "rsid": "rs2070676",
+          "gene_variation": "CYP2E1*1B 9896C>G",
+          "reported_alleles": "GC",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:0eeb0d3fbe1f1643f6e0e97ec4f0a383",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs6413419",
+          "rsid": "rs6413419",
+          "gene_variation": "CYP2E1*4 4768G>A",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:1e6ab610be6481aad6214de712bb6b0c",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs12721627",
+          "rsid": "rs12721627",
+          "gene_variation": "CYP3A4*16 T185S",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:99b544301485b01e92936acdd19ec469",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs2740574",
+          "rsid": "rs2740574",
+          "gene_variation": "CYP3A4*1B",
+          "reported_alleles": "TT",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:5718c3820d94227f8bd41b1cbe5768e4",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs55785340",
+          "rsid": "rs55785340",
+          "gene_variation": "CYP3A4*2 S222P",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:e82cc260722031e5618655e8b41dcb9a",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4986910",
+          "rsid": "rs4986910",
+          "gene_variation": "CYP3A4*3 M445T",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:3560384cc13fcc42ad3c96e43ce7b951",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1138272",
+          "rsid": "rs1138272",
+          "gene_variation": "GSTP1 A114V",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:7d7315a147f5e465049c183d7808d5ff",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1695",
+          "rsid": "rs1695",
+          "gene_variation": "GSTP1 I105V",
+          "reported_alleles": "AG",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:b2d2e74d33c7406fe313c2b7738d2a72",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4986782",
+          "rsid": "rs4986782",
+          "gene_variation": "NAT1 R187Q",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:d5c838beaf56486159026c1435bc3402",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1805158",
+          "rsid": "rs1805158",
+          "gene_variation": "NAT1 R64W",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:eb00862c10ce61497d7ef06757bc52b9",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1799931",
+          "rsid": "rs1799931",
+          "gene_variation": "NAT2 G286E",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:7e818e88bff1db39266f2cbfe1133820",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801280",
+          "rsid": "rs1801280",
+          "gene_variation": "NAT2 I114T",
+          "reported_alleles": "CC",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:ef363eea4d51bf8ea401abe296648021",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1208",
+          "rsid": "rs1208",
+          "gene_variation": "NAT2 K268R",
+          "reported_alleles": "GG",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:ef1f1cee4b00c53492e1b7d7444c7830",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1799930",
+          "rsid": "rs1799930",
+          "gene_variation": "NAT2 R197Q",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:1cdc561ee6d3bfeb7ce319103f63482c",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801279",
+          "rsid": "rs1801279",
+          "gene_variation": "NAT2 R64Q",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:4e2ec5860a9e6670a391aac7ee28d012",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4880",
+          "rsid": "rs4880",
+          "gene_variation": "SOD2 A16V",
+          "reported_alleles": "AG",
+          "vendor_classification": "+/-"
+        }
+      ]
+    },
+    {
+      "report_id": "report:a7e6f09fe5eee1f572acb5703912d17d",
+      "title": "Genetic Genie Methylation Profile",
+      "report_date": "2026-11-25",
+      "collection_date": null,
+      "rows": [
+        {
+          "result_id": "result:d9364f7a5c16b103676a2166fe7585e3",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs3741049",
+          "rsid": "rs3741049",
+          "gene_variation": "ACAT1-02",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:7892693bb9765b1fd6b88ea208e939d5",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs819147",
+          "rsid": "rs819147",
+          "gene_variation": "AHCY-01",
+          "reported_alleles": "CT",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:95492f687e0394e43e40005e320e8a4d",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs819134",
+          "rsid": "rs819134",
+          "gene_variation": "AHCY-02",
+          "reported_alleles": "GA",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:502ebb8fc47dacc60523eb332451ac8a",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs819171",
+          "rsid": "rs819171",
+          "gene_variation": "AHCY-19",
+          "reported_alleles": "CT",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:86ea581aca212ccb02428cb76d6517b0",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs567754",
+          "rsid": "rs567754",
+          "gene_variation": "BHMT-02",
+          "reported_alleles": "TT",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:a43bac560047e649a7953ae1c494e7b8",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs617219",
+          "rsid": "rs617219",
+          "gene_variation": "BHMT-04",
+          "reported_alleles": "CC",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:93728969bd73fdca7f829cf8e1bf37c7",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs651852",
+          "rsid": "rs651852",
+          "gene_variation": "BHMT-08",
+          "reported_alleles": "TT",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:5a7e67fdfd3ff4d01c93131bcc2a915d",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801181",
+          "rsid": "rs1801181",
+          "gene_variation": "CBS A360A",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:a97ba6bb4c7377b7192de448de833958",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs234706",
+          "rsid": "rs234706",
+          "gene_variation": "CBS C699T",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:c72366c34e7a15ca81e12490c9c55a9a",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs2298758",
+          "rsid": "rs2298758",
+          "gene_variation": "CBS N212N",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:d8fa94cd18ef5f2563a75e273313c5fd",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4633",
+          "rsid": "rs4633",
+          "gene_variation": "COMT H62H",
+          "reported_alleles": "TT",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:ec4b7a34b93c5443380c9c348c0b66c7",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs769224",
+          "rsid": "rs769224",
+          "gene_variation": "COMT P199P",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:20a3b57815ac64d75e15dcf0356ed954",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs4680",
+          "rsid": "rs4680",
+          "gene_variation": "COMT V158M",
+          "reported_alleles": "AA",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:15861ed008783d1624accca58c2bfee6",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs6323",
+          "rsid": "rs6323",
+          "gene_variation": "MAO-A R297R",
+          "reported_alleles": "TT",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:3fe7710d977e97476482d7b39f4e2a7c",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs2066470",
+          "rsid": "rs2066470",
+          "gene_variation": "MTHFR 03 P39P",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:c08fbbe8ad85950cf037eace31e6400b",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801131",
+          "rsid": "rs1801131",
+          "gene_variation": "MTHFR A1298C",
+          "reported_alleles": "TG",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:eaf4b1af59c40c183a273c305df66fcd",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801133",
+          "rsid": "rs1801133",
+          "gene_variation": "MTHFR C677T",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:79ef272faca83be3d67dd462a8158059",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1805087",
+          "rsid": "rs1805087",
+          "gene_variation": "MTR A2756G",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:c432239edfc961f5792ca591ac59b7c0",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1802059",
+          "rsid": "rs1802059",
+          "gene_variation": "MTRR A664A",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:a5b124a4ab5a2303579b273d2e7ae2c7",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1801394",
+          "rsid": "rs1801394",
+          "gene_variation": "MTRR A66G",
+          "reported_alleles": "GG",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:4fcb9132aa5581b3c499b51ad3a6df7e",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs10380",
+          "rsid": "rs10380",
+          "gene_variation": "MTRR H595Y",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:1633269af47083e89c98a8ace8300139",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs162036",
+          "rsid": "rs162036",
+          "gene_variation": "MTRR K350A",
+          "reported_alleles": "AA",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:47589d50b07b8b5be4e0397fd71cbc19",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs2287780",
+          "rsid": "rs2287780",
+          "gene_variation": "MTRR R415T",
+          "reported_alleles": "CC",
+          "vendor_classification": "-/-"
+        },
+        {
+          "result_id": "result:9bd8b4290027502aef858c983e33161d",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1979277",
+          "rsid": "rs1979277",
+          "gene_variation": "SHMT1 C1420T",
+          "reported_alleles": "GA",
+          "vendor_classification": "+/-"
+        },
+        {
+          "result_id": "result:e27cc1bcde26fad6a4d3eaa83ebcf779",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs1544410",
+          "rsid": "rs1544410",
+          "gene_variation": "VDR Bsm",
+          "reported_alleles": "TT",
+          "vendor_classification": "+/+"
+        },
+        {
+          "result_id": "result:74e4b509779b944f8c056c865cee2493",
+          "page": 1,
+          "biomarker_id": "biomarker:genetic:rs731236",
+          "rsid": "rs731236",
+          "gene_variation": "VDR Taq",
+          "reported_alleles": "GG",
+          "vendor_classification": "-/-"
+        }
+      ]
+    }
+  ],
+  "consumer_annotation_legend": [
+    {
+      "symbol": "+/+",
+      "meaning": "Homozygous — two copies of the vendor-designated allele"
+    },
+    {
+      "symbol": "+/-",
+      "meaning": "Heterozygous — one copy of the vendor-designated allele"
+    },
+    {
+      "symbol": "-/-",
+      "meaning": "Normal (vendor label) — no copies of the vendor-designated allele"
+    }
+  ],
+  "consumer_annotation_caution": "These are the vendor’s designations for diploid genotypes relative to its selected allele; sex-linked loci may use a different convention. The designated allele need not be the reference or a pathogenic allele. These symbols do not establish pathogenicity, enzyme activity or a clinical diagnosis."
+}

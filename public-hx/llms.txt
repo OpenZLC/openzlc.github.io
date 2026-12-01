@@ -1,6 +1,6 @@
 # Clinical record
 
-Snapshot Revision 102. Last diary entry 2026-11-30.
+Snapshot Revision 104. Last diary entry 2026-11-30.
 <!-- AI-INDEX-START -->
 ## Start here: small, static HTML evidence pages
 
@@ -21,6 +21,8 @@ Snapshot Revision 102. Last diary entry 2026-11-30.
 - [Regimen and scores](ai/measurements.html) — Dated confirmed stack and arithmetic means.
 - [Curated chronology](ai/chronology.html) — Significant events.
 - [Machine-readable catalogue](ai/catalog.json) — Stable IDs, aliases and relative links.
+
+- [Genomics directory](ai/genomics/index.html) — WGS research topics, selected genomic calls, and Genetic Genie. [Complete Markdown](exports/genomics.md).
 
 - [RNA sequencing directory](ai/rna/index.html) — Gene symbols, Ensembl IDs and curated panels.
 
@@ -51,6 +53,8 @@ For a first visit, start with the patient summary. For a specific question, read
 - [Treatment types and adverse responses](exports/treatment-responses.json) — Reviewed worsening, source and attribution for each intervention.
 - [Daily scores](exports/daily-scores.json) — Dated patient ratings.
 - [Laboratory results](exports/biomarkers.json) — Biomarker identities, individual results and available sample details.
+- [Genomics — Markdown](exports/genomics.md) — Complete WGS addendum narrative, selected findings, Genetic Genie profiles, legend and source context.
+- [Genomics — structured JSON](exports/genomics.json) — Normalized findings, original contextual sections and vendor annotations.
 - [Symptoms](symptoms.html) — Patient descriptions and links to dated occurrences.
 - [Interventions](interventions.html) — Products, course histories and reported effects. Each course has a Markdown dossier.
 - [October 2024 NADH episode](courses/44b32159-76c8-55fe-ac48-80f6c4554167.json) — Course-specific evidence before, during and after the recorded administrations.

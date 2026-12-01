@@ -1,6 +1,6 @@
 # Event chronology
 
-Revision 102 · Snapshot 2026-11-30
+Revision 104 · Snapshot 2026-12-01
 
 ## 2021-06 · Vaccination and surgery
 
@@ -1237,9 +1237,9 @@ Report date only · consumer genotype annotation
 
 Source: reports:report:513c897e57d98de9433573018f36230a · report:513c897e57d98de9433573018f36230a, reports:report:a7e6f09fe5eee1f572acb5703912d17d, report:a7e6f09fe5eee1f572acb5703912d17d
 
-- [Genetic Genie Detox Profile](../biomarkers.html#report-report:513c897e57d98de9433573018f36230a)
+- [Genetic results](../genomics.html#report-report:513c897e57d98de9433573018f36230a)
 
-- [Genetic Genie Methylation Profile](../biomarkers.html#report-report:a7e6f09fe5eee1f572acb5703912d17d)
+- [Genetic results](../genomics.html#report-report:a7e6f09fe5eee1f572acb5703912d17d)
 
 ## Event date unknown · Stool culture and organism-specific tests
 

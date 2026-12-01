@@ -1,6 +1,6 @@
 # Clinical overview
 
-Revision 102 · Snapshot 2026-11-30
+Revision 104 · Snapshot 2026-12-01
 
 ## Patient overview
 
