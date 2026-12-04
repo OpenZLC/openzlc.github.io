@@ -1,6 +1,6 @@
 # Clinical record
 
-Snapshot Revision 106. Last diary entry 2026-11-30.
+Snapshot Revision 108. Last diary entry 2026-11-30.
 <!-- AI-INDEX-START -->
 ## Start here: small, static HTML evidence pages
 
@@ -39,6 +39,7 @@ For a first visit, start with the patient summary. For a specific question, read
 - [Current stack](exports/current-stack.json) — Confirmed checkpoint plus subsequent reported regimen transitions, with doses, schedules and source IDs.
 - [Recent diet](exports/current-diet.json) — Meals documented in the 30 calendar days ending at the latest diary date, with dated sources.
 - [Bowel frequency](exports/bowel-frequency.json) — Recorded movements, days with coverage and rate denominators.
+- [Nocturnal emissions](exports/nocturnal-emissions.json) — Daily waking-date evidence, weekly and monthly counts, uncertain reports and coverage; voluntary activity excluded.
 - [Symptom patterns and sensory descriptions](symptom-patterns.html) — Recurring PEM presentations and subjective sensations, organized by symptoms, locations and dates.
 - [Symptom quality links · structured](exports/symptom-qualifiers.json) — Stable source occurrence IDs, region, sensory quality, review confidence and compatible identity links.
 - [PEM subtype and PENE historical-cluster evidence](exports/symptom-phenotypes.json) — Preserves retrospective reports without inventing dated crashes.

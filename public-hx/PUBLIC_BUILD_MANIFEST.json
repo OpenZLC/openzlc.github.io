@@ -4,7 +4,7 @@
   "source_database_included": false,
   "indexed_sensitive_activity_events_checked": 139,
   "redacted_text_files": 335,
-  "audited_text_files": 6478,
+  "audited_text_files": 6479,
   "self_stimulation_sources_whole_line_redacted": 167,
   "alias_counts_by_category": {
     "legacy_activity_labels": 108,

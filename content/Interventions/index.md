@@ -8,6 +8,10 @@
 ## Therapeutic approaches/protocols
 ### Misc
 - neuro-calming: [Neuropeptide Y (NPY)](Neuropeptide%20Y%20(NPY).md)
+- ultrasound therapy + ideally equiscope
+- peptide therapy: TODO which:
+	- pinealon + epitalon for sleep apparently
+	- 
 
 ### GI stabilization - Patrick Bayer's protocol
 ![[Tracker.base#Bayer]]
