@@ -137,3 +137,11 @@
 .bm-genetic-context .bm-meta-note{margin:.45rem 0;font-size:.85rem}
 .bm-vendor-background{margin:.75rem 0;padding:.55rem .75rem;border:1px solid var(--control-line);border-radius:.45rem;max-width:85ch}
 .bm-vendor-background p{margin:.3rem 0 .75rem;font-size:.9rem}.bm-vendor-background section{margin:.65rem 0}
+
+/* Recursive disclosure controls use the standard site button style. */
+.bm-expand-tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .65rem;align-items:center}
+.bm-expand-tools[hidden]{display:none!important}
+.bm-expand-tools button{color:var(--ink)}
+.bm-expand-scoped{margin:.55rem .65rem .15rem}
+.bm-expand-scoped button{padding:.28rem .6rem;font-size:.8rem}
+.bm-section>.bm-expand-scoped{margin-inline-start:.8rem}

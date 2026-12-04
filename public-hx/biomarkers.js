@@ -10,9 +10,50 @@
   const views = {markers: document.getElementById('bm-marker-view'), reports: document.getElementById('bm-report-view'), trends: document.getElementById('bm-trends-view')};
   const tabs = [...document.querySelectorAll('[data-bm-view]')];
   let beforeFiltering = null;
+  let activeView = 'markers';
+  const disclosureTools = document.getElementById('bm-expand-tools');
+
+  // Opening a parent reveals its nested results too. Hidden, filtered-out
+  // branches keep their existing state; manually closed details are not filters.
+  function setDisclosures(root, open) {
+    if (!root || root.closest('[hidden]')) return;
+    for (const detail of root.querySelectorAll('details')) {
+      if (!detail.closest('[hidden]') && detail.open !== open) detail.open = open;
+    }
+  }
+  function bindDisclosureTools(tools, getRoot) {
+    for (const button of tools.querySelectorAll('[data-bm-disclosure]')) {
+      button.addEventListener('click', () => {
+        setDisclosures(getRoot(), button.dataset.bmDisclosure === 'open');
+      });
+    }
+  }
+  if (disclosureTools) {
+    disclosureTools.hidden = false;
+    bindDisclosureTools(disclosureTools, () => views[activeView]);
+    // Scoped controls inside open panels/reports leave the parent and all
+    // unrelated branches alone. Avoid putting buttons inside clickable summaries.
+    const containers = document.querySelectorAll(
+      '#bm-marker-view .bm-panel, #bm-marker-view .bm-section, ' +
+      '#bm-report-view .bm-report-group, #bm-report-view .bm-report-card'
+    );
+    for (const container of containers) {
+      if (!container.querySelector('details')) continue;
+      const summary = container.querySelector(':scope > summary');
+      if (!summary) continue;
+      const tools = disclosureTools.cloneNode(true);
+      tools.removeAttribute('id');
+      tools.classList.add('bm-expand-scoped');
+      tools.setAttribute('aria-label', 'Expand or collapse this section');
+      summary.after(tools);
+      bindDisclosureTools(tools, () => container);
+    }
+  }
 
   function setView(view) {
     const active = views[view] ? view : 'markers';
+    activeView = active;
+    if (disclosureTools) disclosureTools.hidden = active === 'trends';
     Object.entries(views).forEach(([name, node]) => {node.hidden = name !== active;});
     tabs.forEach(tab => {tab.setAttribute('aria-selected', String(tab.dataset.bmView === active));});
   }

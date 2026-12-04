@@ -1,6 +1,6 @@
 # Event chronology
 
-Revision 104 · Snapshot 2026-12-01
+Revision 106 · Snapshot 2026-12-01
 
 ## 2021-06 · Vaccination and surgery
 
@@ -1272,7 +1272,7 @@ Selected distinct symptom descriptions recorded in the 30 days through the cutof
 
 ## Recorded treatment and symptom status
 
-The complete regimen supplied on 2026-11-20 lists 9 items. The user confirmed that other treatments had stopped by that date.
+Last complete confirmed regimen: 2026-11-20. Replayed documented changes through 2026-11-26; 10 items in the resulting reported regimen. This is not a new complete confirmation or proof of individual daily administrations.
 
 | Current treatment | Recorded dose | Timing |
 |---|---|---|
@@ -1285,6 +1285,7 @@ The complete regimen supplied on 2026-11-20 lists 9 items. The user confirmed th
 | Rupatadine | 10 mg | Dinner |
 | Extra salt | 1/2 tsp | Three times daily (remainder of timing cropped) |
 | Potassium chloride (NOW Foods Potassium Chloride Powder) | 1/2 tsp | Three times daily (remainder of timing cropped) |
+| Magnosolv (Magnosolv Granules (magnesium oxide + magnesium carbonate)) | 1 sachet (365 mg elemental magnesium) | Not recorded |
 
 Earlier dated assertions
 
