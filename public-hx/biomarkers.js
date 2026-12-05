@@ -13,20 +13,42 @@
   let activeView = 'markers';
   const disclosureTools = document.getElementById('bm-expand-tools');
 
-  // Opening a parent reveals its nested results too. Hidden, filtered-out
-  // branches keep their existing state; manually closed details are not filters.
-  function setDisclosures(root, open) {
-    if (!root || root.closest('[hidden]')) return;
-    for (const detail of root.querySelectorAll('details')) {
-      if (!detail.closest('[hidden]') && detail.open !== open) detail.open = open;
+  // Closed details are not filters. Only explicitly hidden branches are
+  // excluded. A mixed scope offers Expand all; a fully open scope offers
+  // Collapse all. Derive the action from the actual native disclosure state.
+  function eligibleDetails(root) {
+    return root ? [...root.querySelectorAll('details')].filter(detail => !detail.closest('[hidden]')) : [];
+  }
+  const disclosureBindings = [];
+  function syncDisclosures() {
+    for (const {button, getRoot} of disclosureBindings) {
+      const details = eligibleDetails(getRoot());
+      const collapse = details.length > 0 && details.every(detail => detail.open);
+      const action = collapse ? 'close' : 'open';
+      const label = collapse ? 'Collapse all' : 'Expand all';
+      const localized = window.pzLocalize?.text(label) ?? label;
+      button.disabled = details.length === 0;
+      button.dataset.bmDisclosure = action;
+      if (button.textContent !== localized) button.textContent = localized;
     }
   }
+  let disclosureFrame = null;
+  function scheduleDisclosureSync() {
+    if (disclosureFrame !== null) return;
+    disclosureFrame = requestAnimationFrame(() => {
+      disclosureFrame = null;
+      syncDisclosures();
+    });
+  }
   function bindDisclosureTools(tools, getRoot) {
-    for (const button of tools.querySelectorAll('[data-bm-disclosure]')) {
-      button.addEventListener('click', () => {
-        setDisclosures(getRoot(), button.dataset.bmDisclosure === 'open');
-      });
-    }
+    const button = tools.querySelector('[data-bm-disclosure]');
+    disclosureBindings.push({button, getRoot});
+    button.addEventListener('click', () => {
+      const details = eligibleDetails(getRoot());
+      const open = !details.every(detail => detail.open);
+      for (const detail of details) detail.open = open;
+      syncDisclosures();
+    });
   }
   if (disclosureTools) {
     disclosureTools.hidden = false;
@@ -50,12 +72,23 @@
     }
   }
 
+  // Native toggles are not bubbling events; capture and coalesce them.
+  document.addEventListener('toggle', event => {
+    if (event.target.matches('details') && event.target.closest('#bm-marker-view, #bm-report-view')) scheduleDisclosureSync();
+  }, true);
+
   function setView(view) {
     const active = views[view] ? view : 'markers';
     activeView = active;
-    if (disclosureTools) disclosureTools.hidden = active === 'trends';
     Object.entries(views).forEach(([name, node]) => {node.hidden = name !== active;});
     tabs.forEach(tab => {tab.setAttribute('aria-selected', String(tab.dataset.bmView === active));});
+    if (disclosureTools) {
+      disclosureTools.hidden = active === 'trends';
+      const anchor = active === 'markers' ? views.markers.querySelector(':scope > .bm-panel')
+        : active === 'reports' ? views.reports.querySelector('.bm-report-directory') : null;
+      if (anchor && disclosureTools.nextElementSibling !== anchor) anchor.before(disclosureTools);
+    }
+    syncDisclosures();
   }
   tabs.forEach(tab => tab.addEventListener('click', () => setView(tab.dataset.bmView)));
 
@@ -88,6 +121,7 @@
     if (!filtering) beforeFiltering = null;
     document.getElementById('bm-count').textContent = filtering
       ? matches.size + ' of ' + all.size + ' biomarkers and assay catalogues' : '';
+    syncDisclosures();
   }
 
   const trendEntries=[...document.querySelectorAll('[data-trend-marker]')];
@@ -135,6 +169,7 @@
         if (node.tagName==='DETAILS') node.open=true;
       }
     } else return;
+    syncDisclosures();
     requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
   }
   search.addEventListener('input',refresh);
